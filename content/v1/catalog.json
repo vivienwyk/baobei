@@ -1,0 +1,35 @@
+{
+ "version": 1,
+ "books": [
+  {
+   "id": "bao-and-bei",
+   "title": "바오와 베이",
+   "titleEn": "Bao and Bei",
+   "vocab": 300,
+   "price": 0,
+   "emoji": "🐰",
+   "rev": "e973f19f4f",
+   "file": "books/bao-and-bei.json"
+  },
+  {
+   "id": "first-day-at-school",
+   "title": "학교에 간 베이",
+   "titleEn": "Bei's First Day at School",
+   "vocab": 300,
+   "price": 10,
+   "emoji": "🏫",
+   "rev": "2efed6d8e8",
+   "file": "books/first-day-at-school.json"
+  },
+  {
+   "id": "the-book-world",
+   "title": "책 속의 세상",
+   "titleEn": "The World Inside a Book",
+   "vocab": 300,
+   "price": 10,
+   "emoji": "📖",
+   "rev": "064416ecb0",
+   "file": "books/the-book-world.json"
+  }
+ ]
+}
