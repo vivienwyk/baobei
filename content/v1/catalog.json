@@ -8,6 +8,11 @@
    "vocab": 300,
    "price": 0,
    "emoji": "🐰",
+   "tags": [
+    "friends",
+    "home",
+    "daily life"
+   ],
    "rev": "e973f19f4f",
    "file": "books/bao-and-bei.json"
   },
@@ -18,6 +23,11 @@
    "vocab": 300,
    "price": 10,
    "emoji": "🏫",
+   "tags": [
+    "school",
+    "friends",
+    "daily life"
+   ],
    "rev": "2efed6d8e8",
    "file": "books/first-day-at-school.json"
   },
@@ -28,6 +38,11 @@
    "vocab": 300,
    "price": 10,
    "emoji": "📖",
+   "tags": [
+    "fantasy",
+    "books",
+    "adventure"
+   ],
    "rev": "064416ecb0",
    "file": "books/the-book-world.json"
   }
