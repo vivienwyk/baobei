@@ -5,8 +5,9 @@
    "id": "bao-and-bei",
    "title": "바오와 베이",
    "titleEn": "Bao and Bei",
+   "level": 1,
    "vocab": 300,
-   "price": 0,
+   "price": 10,
    "emoji": "🐰",
    "tags": [
     "friends",
@@ -20,6 +21,7 @@
    "id": "first-day-at-school",
    "title": "학교에 간 베이",
    "titleEn": "Bei's First Day at School",
+   "level": 1,
    "vocab": 300,
    "price": 10,
    "emoji": "🏫",
@@ -35,6 +37,7 @@
    "id": "the-book-world",
    "title": "책 속의 세상",
    "titleEn": "The World Inside a Book",
+   "level": 1,
    "vocab": 300,
    "price": 10,
    "emoji": "📖",
@@ -43,8 +46,328 @@
     "books",
     "adventure"
    ],
-   "rev": "064416ecb0",
+   "rev": "8727d64e43",
    "file": "books/the-book-world.json"
+  },
+  {
+   "id": "snow-day",
+   "title": "눈 오는 날",
+   "titleEn": "A Snowy Day",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "⛄",
+   "tags": [
+    "seasons",
+    "friends",
+    "play"
+   ],
+   "rev": "7e025971ad",
+   "file": "books/snow-day.json"
+  },
+  {
+   "id": "market-day",
+   "title": "시장에 간 바오",
+   "titleEn": "Bao Goes to the Market",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "🛒",
+   "tags": [
+    "family",
+    "shopping",
+    "daily life"
+   ],
+   "rev": "a07cf486dd",
+   "file": "books/market-day.json"
+  },
+  {
+   "id": "beis-computer",
+   "title": "베이의 컴퓨터",
+   "titleEn": "Bei's Computer",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "💻",
+   "tags": [
+    "problem solving",
+    "friends",
+    "daily life"
+   ],
+   "rev": "2753468480",
+   "file": "books/beis-computer.json"
+  },
+  {
+   "id": "a-note-to-a-friend",
+   "title": "친구에게 쓴 글",
+   "titleEn": "A Note to a Friend",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "✉️",
+   "tags": [
+    "friends",
+    "feelings",
+    "writing"
+   ],
+   "rev": "10f0583fdd",
+   "file": "books/a-note-to-a-friend.json"
+  },
+  {
+   "id": "bao-exercises",
+   "title": "운동하는 바오",
+   "titleEn": "Bao Exercises",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "🏃",
+   "tags": [
+    "health",
+    "friends",
+    "daily life"
+   ],
+   "rev": "15138d9d07",
+   "file": "books/bao-exercises.json"
+  },
+  {
+   "id": "the-way-home",
+   "title": "집으로 가는 길",
+   "titleEn": "The Way Home",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "🏠",
+   "tags": [
+    "family",
+    "adventure",
+    "feelings"
+   ],
+   "rev": "120a1a25b3",
+   "file": "books/the-way-home.json"
+  },
+  {
+   "id": "the-teachers-story",
+   "title": "선생님의 이야기",
+   "titleEn": "The Teacher's Story",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "💧",
+   "tags": [
+    "school",
+    "stories",
+    "courage"
+   ],
+   "rev": "d68cbda566",
+   "file": "books/the-teachers-story.json"
+  },
+  {
+   "id": "building-a-house",
+   "title": "집을 짓는 날",
+   "titleEn": "Building a House",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "🔨",
+   "tags": [
+    "friends",
+    "teamwork",
+    "home"
+   ],
+   "rev": "c3399d6287",
+   "file": "books/building-a-house.json"
+  },
+  {
+   "id": "whats-your-name",
+   "title": "이름이 뭐예요?",
+   "titleEn": "What's Your Name?",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "👋",
+   "tags": [
+    "school",
+    "friends",
+    "culture"
+   ],
+   "rev": "bd237806ed",
+   "file": "books/whats-your-name.json"
+  },
+  {
+   "id": "bei-waits",
+   "title": "기다리는 베이",
+   "titleEn": "Bei Waits",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "⏰",
+   "tags": [
+    "friends",
+    "feelings",
+    "gifts"
+   ],
+   "rev": "e36d300d1a",
+   "file": "books/bei-waits.json"
+  },
+  {
+   "id": "grandmas-village",
+   "title": "할머니의 마을",
+   "titleEn": "Grandma's Village",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🏡",
+   "tags": [
+    "family",
+    "nature",
+    "travel"
+   ],
+   "rev": "18ba795f8b",
+   "file": "books/grandmas-village.json"
+  },
+  {
+   "id": "a-day-at-the-sea",
+   "title": "바다에 간 날",
+   "titleEn": "A Day at the Sea",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🌊",
+   "tags": [
+    "travel",
+    "nature",
+    "friends"
+   ],
+   "rev": "e6da9461cd",
+   "file": "books/a-day-at-the-sea.json"
+  },
+  {
+   "id": "a-rainy-day-song",
+   "title": "비 오는 날의 노래",
+   "titleEn": "A Rainy Day Song",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🌧️",
+   "tags": [
+    "music",
+    "friends",
+    "seasons"
+   ],
+   "rev": "dc76f21f06",
+   "file": "books/a-rainy-day-song.json"
+  },
+  {
+   "id": "beis-little-sibling",
+   "title": "베이의 동생",
+   "titleEn": "Bei's Little Sibling",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "👶",
+   "tags": [
+    "family",
+    "feelings",
+    "home"
+   ],
+   "rev": "1779c7d8f4",
+   "file": "books/beis-little-sibling.json"
+  },
+  {
+   "id": "baos-dream",
+   "title": "바오의 꿈",
+   "titleEn": "Bao's Dream",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "💭",
+   "tags": [
+    "dreams",
+    "family",
+    "school"
+   ],
+   "rev": "6232f5228b",
+   "file": "books/baos-dream.json"
+  },
+  {
+   "id": "the-drawing-contest",
+   "title": "그림 대회",
+   "titleEn": "The Drawing Contest",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🎨",
+   "tags": [
+    "art",
+    "school",
+    "friends"
+   ],
+   "rev": "f418d1c678",
+   "file": "books/the-drawing-contest.json"
+  },
+  {
+   "id": "cooking-with-dad",
+   "title": "아빠와 요리하기",
+   "titleEn": "Cooking with Dad",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🍳",
+   "tags": [
+    "food",
+    "family",
+    "home"
+   ],
+   "rev": "a25dd92e22",
+   "file": "books/cooking-with-dad.json"
+  },
+  {
+   "id": "the-first-movie",
+   "title": "처음 본 영화",
+   "titleEn": "The First Movie",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🎬",
+   "tags": [
+    "movies",
+    "friends",
+    "space"
+   ],
+   "rev": "68ac08cbba",
+   "file": "books/the-first-movie.json"
+  },
+  {
+   "id": "kids-who-protect-the-tree",
+   "title": "나무를 지키는 아이들",
+   "titleEn": "The Kids Who Protect the Tree",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🌳",
+   "tags": [
+    "nature",
+    "community",
+    "courage"
+   ],
+   "rev": "9136cb6cd0",
+   "file": "books/kids-who-protect-the-tree.json"
+  },
+  {
+   "id": "bei-wants-to-go-to-space",
+   "title": "우주에 가고 싶은 베이",
+   "titleEn": "Bei Wants to Go to Space",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🚀",
+   "tags": [
+    "space",
+    "dreams",
+    "science"
+   ],
+   "rev": "bb08f63801",
+   "file": "books/bei-wants-to-go-to-space.json"
   }
  ]
 }
