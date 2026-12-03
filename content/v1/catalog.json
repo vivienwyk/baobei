@@ -368,6 +368,164 @@
    ],
    "rev": "bb08f63801",
    "file": "books/bei-wants-to-go-to-space.json"
+  },
+  {
+   "id": "the-sound-at-night",
+   "title": "밤의 소리",
+   "titleEn": "The Sound at Night",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "🌙",
+   "tags": [
+    "funny",
+    "friends",
+    "home"
+   ],
+   "rev": "ee5ddbfdd3",
+   "file": "books/the-sound-at-night.json"
+  },
+  {
+   "id": "bao-goes-too-early",
+   "title": "너무 일찍 간 바오",
+   "titleEn": "Bao Goes Too Early",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "🐓",
+   "tags": [
+    "funny",
+    "school"
+   ],
+   "rev": "e59099319f",
+   "file": "books/bao-goes-too-early.json"
+  },
+  {
+   "id": "money-in-a-book",
+   "title": "책 속의 돈",
+   "titleEn": "Money in a Book",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "💰",
+   "tags": [
+    "funny",
+    "home",
+    "friends"
+   ],
+   "rev": "ab82f157e8",
+   "file": "books/money-in-a-book.json"
+  },
+  {
+   "id": "teacher-bao",
+   "title": "바오 선생님",
+   "titleEn": "Teacher Bao",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "🧑‍🏫",
+   "tags": [
+    "funny",
+    "school"
+   ],
+   "rev": "91b25443c0",
+   "file": "books/teacher-bao.json"
+  },
+  {
+   "id": "snowman-bao",
+   "title": "눈사람 바오",
+   "titleEn": "Snowman Bao",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "☃️",
+   "tags": [
+    "funny",
+    "seasons",
+    "friends"
+   ],
+   "rev": "b2e22468ee",
+   "file": "books/snowman-bao.json"
+  },
+  {
+   "id": "bao-drinks-coffee",
+   "title": "커피를 마신 바오",
+   "titleEn": "Bao Drinks Coffee",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "☕",
+   "tags": [
+    "funny",
+    "family",
+    "food"
+   ],
+   "rev": "d29e5d664c",
+   "file": "books/bao-drinks-coffee.json"
+  },
+  {
+   "id": "the-talking-tree",
+   "title": "말하는 나무",
+   "titleEn": "The Talking Tree",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🌲",
+   "tags": [
+    "funny",
+    "friends",
+    "nature"
+   ],
+   "rev": "f390c4b17c",
+   "file": "books/the-talking-tree.json"
+  },
+  {
+   "id": "bao-in-dads-clothes",
+   "title": "아빠 옷을 입은 바오",
+   "titleEn": "Bao in Dad's Clothes",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "👔",
+   "tags": [
+    "funny",
+    "family",
+    "school"
+   ],
+   "rev": "1b6a07e4e8",
+   "file": "books/bao-in-dads-clothes.json"
+  },
+  {
+   "id": "the-wrong-number",
+   "title": "잘못 걸린 전화",
+   "titleEn": "The Wrong Number",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "📞",
+   "tags": [
+    "funny",
+    "family",
+    "friends"
+   ],
+   "rev": "bf3cc312f2",
+   "file": "books/the-wrong-number.json"
+  },
+  {
+   "id": "the-singing-contest",
+   "title": "노래 대회",
+   "titleEn": "The Singing Contest",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🎤",
+   "tags": [
+    "funny",
+    "music",
+    "community"
+   ],
+   "rev": "89cac461c9",
+   "file": "books/the-singing-contest.json"
   }
  ]
 }
