@@ -526,6 +526,70 @@
    ],
    "rev": "89cac461c9",
    "file": "books/the-singing-contest.json"
+  },
+  {
+   "id": "the-story-of-hangeul",
+   "title": "한글 이야기",
+   "titleEn": "The Story of Hangeul",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "✍️",
+   "tags": [
+    "culture",
+    "history",
+    "Hangeul"
+   ],
+   "rev": "9f002ff72c",
+   "file": "books/the-story-of-hangeul.json"
+  },
+  {
+   "id": "beis-bitcoin-story",
+   "title": "베이의 비트코인 이야기",
+   "titleEn": "Bei's Bitcoin Story",
+   "level": 4,
+   "vocab": 1200,
+   "price": 40,
+   "emoji": "🪙",
+   "tags": [
+    "money",
+    "technology",
+    "friends"
+   ],
+   "rev": "93769a16aa",
+   "file": "books/beis-bitcoin-story.json"
+  },
+  {
+   "id": "how-ai-answers",
+   "title": "인공지능은 어떻게 대답해요?",
+   "titleEn": "How Does AI Answer?",
+   "level": 6,
+   "vocab": 1800,
+   "price": 60,
+   "emoji": "💬",
+   "tags": [
+    "science",
+    "technology",
+    "problem solving"
+   ],
+   "rev": "1c9ea70345",
+   "file": "books/how-ai-answers.json"
+  },
+  {
+   "id": "why-kimchi-is-common",
+   "title": "한국에서는 왜 김치를 자주 먹어요?",
+   "titleEn": "Why Is Kimchi So Common in Korea?",
+   "level": 7,
+   "vocab": 2100,
+   "price": 70,
+   "emoji": "🥬",
+   "tags": [
+    "culture",
+    "food",
+    "history"
+   ],
+   "rev": "9ae998f74e",
+   "file": "books/why-kimchi-is-common.json"
   }
  ]
 }
