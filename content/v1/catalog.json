@@ -590,6 +590,38 @@
    ],
    "rev": "9ae998f74e",
    "file": "books/why-kimchi-is-common.json"
+  },
+  {
+   "id": "bts-path",
+   "title": "방탄소년단 같은 팀에 들어가려면?",
+   "titleEn": "How Can I Join a Team Like BTS?",
+   "level": 5,
+   "vocab": 1500,
+   "price": 50,
+   "emoji": "🎤",
+   "tags": [
+    "music",
+    "teamwork",
+    "dreams"
+   ],
+   "rev": "1a4b2ef620",
+   "file": "books/bts-path.json"
+  },
+  {
+   "id": "blackpink-path",
+   "title": "블랙핑크 이야기",
+   "titleEn": "The BLACKPINK Story",
+   "level": 5,
+   "vocab": 1500,
+   "price": 50,
+   "emoji": "🎤",
+   "tags": [
+    "music",
+    "teamwork",
+    "culture"
+   ],
+   "rev": "68cc590a1d",
+   "file": "books/blackpink-path.json"
   }
  ]
 }
