@@ -1,6 +1,6 @@
 {
- "words": "0bb2df4292",
- "intros": "063e4d0427",
+ "words": "95dd8a277b",
+ "intros": "9015811e5c",
  "books": {
   "bao-and-bei": {
    "rev": "dc58dc1d2c",
@@ -47,7 +47,7 @@
    "title": "盖房子的日子"
   },
   "whats-your-name": {
-   "rev": "ab643a97b1",
+   "rev": "78a60637d1",
    "title": "你叫什么名字？"
   },
   "bei-waits": {
@@ -235,7 +235,7 @@
    "title": "王建建立的国家"
   },
   "history-030-dae-joyeong": {
-   "rev": "5f785adb18",
+   "rev": "723bb66a9d",
    "title": "大祚荣与渤海"
   },
   "history-070-kim-hong-do": {
@@ -403,7 +403,7 @@
    "title": "郑道传与新国家的事务"
   },
   "history-052-yi-bang-won": {
-   "rev": "9379083820",
+   "rev": "31eabcba17",
    "title": "李芳远与小木牌"
   },
   "history-053-hwang-hui": {
@@ -411,7 +411,7 @@
    "title": "黄喜担当的工作"
   },
   "history-054-sejo": {
-   "rev": "a10a63139f",
+   "rev": "fe43f9b0d8",
    "title": "世祖与两件物品"
   },
   "history-055-danjong": {
@@ -419,15 +419,15 @@
    "title": "端宗离开的那条江"
   },
   "history-056-seong-sam-mun": {
-   "rev": "dbe3c1870c",
+   "rev": "c9358ee2f4",
    "title": "两份记录中的成三问"
   },
   "history-057-yeonsan": {
-   "rev": "f74ec1aace",
+   "rev": "f9a190fd9a",
    "title": "燕山君这个名字"
   },
   "history-058-jo-gwang-jo": {
-   "rev": "c2ef32cf1f",
+   "rev": "334c850c3a",
    "title": "赵光祖改变的考试"
   },
   "history-059-yi-hwang": {
@@ -439,15 +439,15 @@
    "title": "李珥写的两篇文章"
   },
   "history-062-ryu-seong-ryong": {
-   "rev": "93e053b4c8",
+   "rev": "5326177f81",
    "title": "柳成龙在战后写的书"
   },
   "history-063-gwak-jae-u": {
-   "rev": "c7daaafe9e",
+   "rev": "551aa1475c",
    "title": "郭再祐与江边的村庄"
   },
   "history-064-gwanghae": {
-   "rev": "792eb60f56",
+   "rev": "432339264f",
    "title": "夹在两国之间的光海君"
   },
   "history-065-hwang-jini": {
@@ -455,39 +455,39 @@
    "title": "黄真伊与漫长的冬夜"
   },
   "history-066-yeongjo": {
-   "rev": "6ff7e5eb6f",
+   "rev": "0411ab1f0c",
    "title": "英祖与一匹布的差别"
   },
   "history-067-jeongjo": {
-   "rev": "36236a421e",
+   "rev": "1077016f62",
    "title": "正祖与城墙上的路"
   },
   "history-068-jeong-yak-yong": {
-   "rev": "9c7495149e",
+   "rev": "c2565e4a19",
    "title": "丁若镛与海边的书"
   },
   "history-069-heo-nanseolheon": {
-   "rev": "5060835832",
+   "rev": "8db80886c4",
    "title": "许兰雪轩的诗走过的路"
   },
   "history-071-daewongun": {
-   "rev": "111bf4eb11",
+   "rev": "11847e6ede",
    "title": "兴宣大院君与重建的门"
   },
   "history-072-gojong": {
-   "rev": "56fc0494ae",
+   "rev": "251af0e37e",
    "title": "高宗与国家的两个名字"
   },
   "history-073-myeongseong": {
-   "rev": "cc35bfe732",
+   "rev": "a3da95021b",
    "title": "明成皇后与一个时代的记录"
   },
   "history-074-jeon-bong-jun": {
-   "rev": "e9cbacd463",
+   "rev": "0ce0a97b86",
    "title": "全琫准与地图上的三个地方"
   },
   "history-075-kim-ok-gyun": {
-   "rev": "b63476f286",
+   "rev": "de62bd14ba",
    "title": "金玉均想要改变的国家"
   },
   "history-076-seo-jae-pil": {
@@ -495,55 +495,55 @@
    "title": "徐载弼和双语报纸"
   },
   "history-077-choe-ik-hyeon": {
-   "rev": "55504d12ed",
+   "rev": "16c43c9952",
    "title": "崔益铉的上疏和海那边的岛"
   },
   "history-078-min-yeong-hwan": {
-   "rev": "bf7f5711b6",
+   "rev": "1275d9eb6b",
    "title": "闵泳焕和国家的声音"
   },
   "history-079-yi-jun": {
-   "rev": "5164bcae40",
+   "rev": "a8ead2904b",
    "title": "李儁和会场外的声音"
   },
   "history-080-kim-jeong-ho": {
-   "rev": "585f0c35bb",
+   "rev": "c9d04621e6",
    "title": "金正浩和能折叠的地图"
   },
   "history-087-park-eun-sik": {
-   "rev": "a3dc258f92",
+   "rev": "65768a30d5",
    "title": "朴殷植留下的两部记录"
   },
   "history-088-son-byeong-hui": {
-   "rev": "1e9829fab4",
+   "rev": "32f2b0bab2",
    "title": "孙秉熙和共同签下的名字"
   },
   "history-089-han-yong-un": {
-   "rev": "031d9803ad",
+   "rev": "968cbb3819",
    "title": "韩龙云和两种声音"
   },
   "history-003-an-jung-geun": {
-   "rev": "5aa296d74d",
+   "rev": "415520c5f1",
    "title": "安重根和最后的书桌"
   },
   "history-004-yu-gwan-sun": {
-   "rev": "983bc2c696",
+   "rev": "702bd963fd",
    "title": "柳宽顺回到的集市"
   },
   "history-005-kim-gu": {
-   "rev": "2d2b8d2877",
+   "rev": "090a86e91f",
    "title": "金九和地图上的路"
   },
   "history-081-an-chang-ho": {
-   "rev": "c10d8b9a14",
+   "rev": "87f3a38e75",
    "title": "安昌浩和三个地方的教室"
   },
   "history-090-yun-dong-ju": {
-   "rev": "bafd20c939",
+   "rev": "621908e225",
    "title": "尹东柱交出的诗"
   },
   "history-082-yun-bong-gil": {
-   "rev": "ba8884ba3f",
+   "rev": "5885bd5ea8",
    "title": "尹奉吉的两个工作地"
   },
   "history-083-yi-bong-chang": {
@@ -555,51 +555,51 @@
    "title": "洪范图离开的地方和回来的地方"
   },
   "history-085-kim-jwa-jin": {
-   "rev": "94cca111b5",
+   "rev": "66f911e829",
    "title": "金佐镇和青山里之后的学校"
   },
   "history-086-sin-chae-ho": {
-   "rev": "6928e81643",
+   "rev": "d675bea2e4",
    "title": "申采浩与报纸背后的历史"
   },
   "history-091-yeo-un-hyeong": {
-   "rev": "e3ab20f88d",
+   "rev": "545573b52a",
    "title": "吕运亨与同坐一桌的位置"
   },
   "history-092-kim-maria": {
-   "rev": "d2cfb7c4b8",
+   "rev": "d60e794751",
    "title": "金玛丽亚与大海彼岸的教室"
   },
   "history-093-yi-hoe-yeong": {
-   "rev": "2643912c9a",
+   "rev": "5413e63ca8",
    "title": "李会荣离家创办的学校"
   },
   "history-094-yi-seung-man": {
-   "rev": "f3e7f08e26",
+   "rev": "ee2743660b",
    "title": "李承晚与选举总统的方法"
   },
   "history-100-jeon-tae-il": {
-   "rev": "59e1a697b5",
+   "rev": "33bbd9fa0e",
    "title": "全泰壹工作的一天"
   },
   "history-095-park-chung-hee": {
-   "rev": "250b5f005b",
+   "rev": "cd3b87ab7d",
    "title": "朴正熙时代的两份记录"
   },
   "history-096-chun-doo-hwan": {
-   "rev": "cc7a105785",
+   "rev": "b7fce2a625",
    "title": "全斗焕时代的照片与判决"
   },
   "history-097-kim-dae-jung": {
-   "rev": "9b2cbce542",
+   "rev": "1304c3444d",
    "title": "金大中的信和两把椅子"
   },
   "history-098-roh-moo-hyun": {
-   "rev": "27bd457cd5",
+   "rev": "d477eda3cc",
    "title": "卢武铉和让总统停职的投票"
   },
   "history-099-jeong-ju-yeong": {
-   "rev": "915945daf7",
+   "rev": "69cf089388",
    "title": "郑周永和将要造出船的海边"
   }
  }
