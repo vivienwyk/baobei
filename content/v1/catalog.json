@@ -832,38 +832,6 @@
    "file": "books/history-061-heo-jun.json"
   },
   {
-   "id": "history-040-kim-busik",
-   "title": "김부식의 역사책",
-   "titleEn": "Kim Bu-sik's History Book",
-   "level": 1,
-   "vocab": 300,
-   "price": 10,
-   "emoji": "📚",
-   "tags": [
-    "history",
-    "books",
-    "Goryeo"
-   ],
-   "rev": "7d03220f6c",
-   "file": "books/history-040-kim-busik.json"
-  },
-  {
-   "id": "history-043-iryeon",
-   "title": "일연이 쓴 이야기",
-   "titleEn": "The Stories Iryeon Wrote Down",
-   "level": 1,
-   "vocab": 300,
-   "price": 10,
-   "emoji": "📖",
-   "tags": [
-    "history",
-    "books",
-    "Goryeo"
-   ],
-   "rev": "6d49348e8d",
-   "file": "books/history-043-iryeon.json"
-  },
-  {
    "id": "history-033-hyecho",
    "title": "혜초가 간 곳",
    "titleEn": "Where Hyecho Went",
@@ -1120,6 +1088,38 @@
    "file": "books/history-020-jinheung.json"
   },
   {
+   "id": "history-040-kim-busik",
+   "title": "김부식의 역사책",
+   "titleEn": "Kim Bu-sik's History Book",
+   "level": 4,
+   "vocab": 1200,
+   "price": 40,
+   "emoji": "📚",
+   "tags": [
+    "history",
+    "books",
+    "Goryeo"
+   ],
+   "rev": "35fa612c8b",
+   "file": "books/history-040-kim-busik.json"
+  },
+  {
+   "id": "history-043-iryeon",
+   "title": "일연이 쓴 이야기",
+   "titleEn": "The Stories Iryeon Wrote Down",
+   "level": 4,
+   "vocab": 1200,
+   "price": 40,
+   "emoji": "📖",
+   "tags": [
+    "history",
+    "books",
+    "Goryeo"
+   ],
+   "rev": "831c4e2496",
+   "file": "books/history-043-iryeon.json"
+  },
+  {
    "id": "history-017-eulji",
    "title": "을지문덕과 살수",
    "titleEn": "Eulji Mundeok and the Salsu River",
@@ -1276,7 +1276,7 @@
     "religion",
     "early kingdoms"
    ],
-   "rev": "9f21369ad3",
+   "rev": "2629115db7",
    "file": "books/history-034-kim-daeseong.json"
   },
   {

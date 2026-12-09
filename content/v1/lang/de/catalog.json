@@ -210,14 +210,6 @@
    "rev": "c4937e7a91",
    "title": "Das Buch von Heo Jun"
   },
-  "history-040-kim-busik": {
-   "rev": "9507558fdb",
-   "title": "Das Geschichtsbuch von Kim Bu-sik"
-  },
-  "history-043-iryeon": {
-   "rev": "e4e28d08de",
-   "title": "Die Geschichten, die Iryeon aufschrieb"
-  },
   "history-033-hyecho": {
    "rev": "9fd5e89c0e",
    "title": "Wohin Hyecho reiste"
@@ -281,6 +273,14 @@
   "history-020-jinheung": {
    "rev": "13263a2ba9",
    "title": "König Jinheung auf dem Bukhansan"
+  },
+  "history-040-kim-busik": {
+   "rev": "6f274ad97a",
+   "title": "Das Geschichtsbuch von Kim Bu-sik"
+  },
+  "history-043-iryeon": {
+   "rev": "fedc4b2bfc",
+   "title": "Die Geschichten, die Iryeon aufschrieb"
   },
   "history-017-eulji": {
    "rev": "bb52f977c2",

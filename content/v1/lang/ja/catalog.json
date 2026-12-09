@@ -210,14 +210,6 @@
    "rev": "442b95a2ea",
    "title": "許浚の本"
   },
-  "history-040-kim-busik": {
-   "rev": "330f85b5d3",
-   "title": "金富軾の歴史書"
-  },
-  "history-043-iryeon": {
-   "rev": "8b201a4e46",
-   "title": "一然が書いた話"
-  },
   "history-033-hyecho": {
    "rev": "ebcd15279b",
    "title": "慧超が行った所"
@@ -281,6 +273,14 @@
   "history-020-jinheung": {
    "rev": "ffed43bc4c",
    "title": "北漢山で出会った真興王"
+  },
+  "history-040-kim-busik": {
+   "rev": "5291e7565d",
+   "title": "金富軾の歴史書"
+  },
+  "history-043-iryeon": {
+   "rev": "9a7a9b0bdc",
+   "title": "一然が書いた話"
   },
   "history-017-eulji": {
    "rev": "af53b89e1f",
