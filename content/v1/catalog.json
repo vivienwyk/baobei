@@ -536,9 +536,9 @@
    "price": 20,
    "emoji": "✍️",
    "tags": [
-    "culture",
     "history",
-    "Hangeul"
+    "Hangeul",
+    "Joseon"
    ],
    "rev": "9f002ff72c",
    "file": "books/the-story-of-hangeul.json"
@@ -622,6 +622,1782 @@
    ],
    "rev": "68cc590a1d",
    "file": "books/blackpink-path.json"
+  },
+  {
+   "id": "choosing-cosmetic-surgery",
+   "title": "성형 수술은 어떻게 선택해요?",
+   "titleEn": "How Do You Choose Cosmetic Surgery?",
+   "level": 10,
+   "vocab": 3000,
+   "price": 100,
+   "emoji": "🏥",
+   "tags": [
+    "health",
+    "culture",
+    "travel"
+   ],
+   "rev": "affb74bb8b",
+   "file": "books/choosing-cosmetic-surgery.json"
+  },
+  {
+   "id": "how-k-dramas-are-made",
+   "title": "한국 드라마는 어떻게 만들어요?",
+   "titleEn": "How Are Korean Dramas Made?",
+   "level": 10,
+   "vocab": 3000,
+   "price": 100,
+   "emoji": "📺",
+   "tags": [
+    "culture",
+    "technology",
+    "stories"
+   ],
+   "rev": "5577117da2",
+   "file": "books/how-k-dramas-are-made.json"
+  },
+  {
+   "id": "a-time-for-a-family",
+   "title": "저녁 6시에 누가 갈까요?",
+   "titleEn": "Who Can Be There at Six?",
+   "level": 10,
+   "vocab": 3000,
+   "price": 100,
+   "emoji": "🕕",
+   "tags": [
+    "family",
+    "work",
+    "daily life"
+   ],
+   "rev": "5d56de45a5",
+   "file": "books/a-time-for-a-family.json"
+  },
+  {
+   "id": "two-job-lists",
+   "title": "직업과 직장",
+   "titleEn": "Two Lists of Jobs",
+   "level": 8,
+   "vocab": 2400,
+   "price": 80,
+   "emoji": "📋",
+   "tags": [
+    "school",
+    "dreams",
+    "work"
+   ],
+   "rev": "27fcd10870",
+   "file": "books/two-job-lists.json"
+  },
+  {
+   "id": "three-presidential-headlines",
+   "title": "대통령이 자리를 떠난 날",
+   "titleEn": "The Day a President Left Office",
+   "level": 11,
+   "vocab": 3300,
+   "price": 110,
+   "emoji": "📰",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "53b8ee3a8e",
+   "file": "books/three-presidential-headlines.json"
+  },
+  {
+   "id": "two-lines-on-a-map",
+   "title": "지도 위의 두 선",
+   "titleEn": "Two Lines on a Map",
+   "level": 10,
+   "vocab": 3000,
+   "price": 100,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "travel",
+    "modern"
+   ],
+   "rev": "ab00d7d3f0",
+   "file": "books/two-lines-on-a-map.json"
+  },
+  {
+   "id": "a-school-open-day",
+   "title": "두 학교를 본 날",
+   "titleEn": "A Visit to Two Schools",
+   "level": 7,
+   "vocab": 2100,
+   "price": 70,
+   "emoji": "🏫",
+   "tags": [
+    "school",
+    "dreams",
+    "culture"
+   ],
+   "rev": "9456cfd450",
+   "file": "books/a-school-open-day.json"
+  },
+  {
+   "id": "a-bill-at-the-clinic",
+   "title": "병원에서 받은 종이",
+   "titleEn": "The Bill from the Clinic",
+   "level": 8,
+   "vocab": 2400,
+   "price": 80,
+   "emoji": "🩺",
+   "tags": [
+    "health",
+    "daily life",
+    "money"
+   ],
+   "rev": "90ee5282e0",
+   "file": "books/a-bill-at-the-clinic.json"
+  },
+  {
+   "id": "three-kinds-of-retirement-money",
+   "title": "민수의 세 가지 질문",
+   "titleEn": "Minsu's Three Questions",
+   "level": 9,
+   "vocab": 2700,
+   "price": 90,
+   "emoji": "🧾",
+   "tags": [
+    "money",
+    "family",
+    "work"
+   ],
+   "rev": "a701e38280",
+   "file": "books/three-kinds-of-retirement-money.json"
+  },
+  {
+   "id": "the-key-to-a-new-home",
+   "title": "새 집의 열쇠",
+   "titleEn": "The Key to a New Home",
+   "level": 9,
+   "vocab": 2700,
+   "price": 90,
+   "emoji": "🔑",
+   "tags": [
+    "home",
+    "money",
+    "daily life"
+   ],
+   "rev": "73097cede9",
+   "file": "books/the-key-to-a-new-home.json"
+  },
+  {
+   "id": "coffee-after-the-rain",
+   "title": "비 오는 날의 첫 만남",
+   "titleEn": "A First Meeting in the Rain",
+   "level": 9,
+   "vocab": 2700,
+   "price": 90,
+   "emoji": "☕",
+   "tags": [
+    "friends",
+    "feelings",
+    "daily life"
+   ],
+   "rev": "e44ce79d96",
+   "file": "books/coffee-after-the-rain.json"
+  },
+  {
+   "id": "history-002-sejong",
+   "title": "세종과 한글",
+   "titleEn": "Sejong and Hangul",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "✍️",
+   "tags": [
+    "history",
+    "Hangeul",
+    "Joseon"
+   ],
+   "rev": "f867bdc6ff",
+   "file": "books/history-002-sejong.json"
+  },
+  {
+   "id": "history-061-heo-jun",
+   "title": "허준의 책",
+   "titleEn": "Heo Jun's Book",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "📕",
+   "tags": [
+    "history",
+    "health",
+    "Joseon"
+   ],
+   "rev": "f3cf35c770",
+   "file": "books/history-061-heo-jun.json"
+  },
+  {
+   "id": "history-040-kim-busik",
+   "title": "김부식의 역사책",
+   "titleEn": "Kim Bu-sik's History Book",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "📚",
+   "tags": [
+    "history",
+    "books",
+    "Goryeo"
+   ],
+   "rev": "7d03220f6c",
+   "file": "books/history-040-kim-busik.json"
+  },
+  {
+   "id": "history-043-iryeon",
+   "title": "일연이 쓴 이야기",
+   "titleEn": "The Stories Iryeon Wrote Down",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "📖",
+   "tags": [
+    "history",
+    "books",
+    "Goryeo"
+   ],
+   "rev": "6d49348e8d",
+   "file": "books/history-043-iryeon.json"
+  },
+  {
+   "id": "history-033-hyecho",
+   "title": "혜초가 간 곳",
+   "titleEn": "Where Hyecho Went",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "travel",
+    "early kingdoms"
+   ],
+   "rev": "6a234c36b8",
+   "file": "books/history-033-hyecho.json"
+  },
+  {
+   "id": "history-010-shin-saimdang",
+   "title": "돈 속의 신사임당",
+   "titleEn": "Shin Saimdang on the Banknote",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🎨",
+   "tags": [
+    "history",
+    "art",
+    "Joseon"
+   ],
+   "rev": "0dfaeef776",
+   "file": "books/history-010-shin-saimdang.json"
+  },
+  {
+   "id": "history-001-yi-sun-sin",
+   "title": "이순신이 쓴 글",
+   "titleEn": "What Yi Sun-sin Wrote",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🌊",
+   "tags": [
+    "history",
+    "writing",
+    "Joseon"
+   ],
+   "rev": "f4a4f11b08",
+   "file": "books/history-001-yi-sun-sin.json"
+  },
+  {
+   "id": "history-007-wang-geon",
+   "title": "왕건이 세운 나라",
+   "titleEn": "The Kingdom Wang Geon Founded",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "📚",
+   "tags": [
+    "history",
+    "politics",
+    "Goryeo"
+   ],
+   "rev": "4dcded9e72",
+   "file": "books/history-007-wang-geon.json"
+  },
+  {
+   "id": "history-030-dae-joyeong",
+   "title": "대조영과 발해",
+   "titleEn": "Dae Jo-yeong and Balhae",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "politics",
+    "early kingdoms"
+   ],
+   "rev": "1fcfa6a2e6",
+   "file": "books/history-030-dae-joyeong.json"
+  },
+  {
+   "id": "history-070-kim-hong-do",
+   "title": "김홍도의 그림",
+   "titleEn": "Kim Hong-do's Painting",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🎨",
+   "tags": [
+    "history",
+    "art",
+    "Joseon"
+   ],
+   "rev": "f47577be0c",
+   "file": "books/history-070-kim-hong-do.json"
+  },
+  {
+   "id": "history-006-dangun",
+   "title": "단군과 곰 이야기",
+   "titleEn": "Dangun and the Story of the Bear",
+   "level": 3,
+   "vocab": 900,
+   "price": 30,
+   "emoji": "🐻",
+   "tags": [
+    "history",
+    "myths",
+    "early kingdoms"
+   ],
+   "rev": "30386f338b",
+   "file": "books/history-006-dangun.json"
+  },
+  {
+   "id": "history-011-jumong",
+   "title": "물을 건넌 주몽",
+   "titleEn": "Jumong Crosses the River",
+   "level": 3,
+   "vocab": 900,
+   "price": 30,
+   "emoji": "🏹",
+   "tags": [
+    "history",
+    "myths",
+    "early kingdoms"
+   ],
+   "rev": "505c7a41e8",
+   "file": "books/history-011-jumong.json"
+  },
+  {
+   "id": "history-012-onjo",
+   "title": "온조가 찾은 땅",
+   "titleEn": "The Land Onjo Chose",
+   "level": 3,
+   "vocab": 900,
+   "price": 30,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "myths",
+    "early kingdoms"
+   ],
+   "rev": "680b235f03",
+   "file": "books/history-012-onjo.json"
+  },
+  {
+   "id": "history-013-hyeokgeose",
+   "title": "박혁거세와 여섯 마을",
+   "titleEn": "Bak Hyeokgeose and the Six Villages",
+   "level": 3,
+   "vocab": 900,
+   "price": 30,
+   "emoji": "🐎",
+   "tags": [
+    "history",
+    "myths",
+    "early kingdoms"
+   ],
+   "rev": "14b1083334",
+   "file": "books/history-013-hyeokgeose.json"
+  },
+  {
+   "id": "history-014-suro",
+   "title": "김수로와 하늘에서 온 알",
+   "titleEn": "Kim Suro and the Eggs from the Sky",
+   "level": 3,
+   "vocab": 900,
+   "price": 30,
+   "emoji": "🥚",
+   "tags": [
+    "history",
+    "myths",
+    "early kingdoms"
+   ],
+   "rev": "f4e9626ddb",
+   "file": "books/history-014-suro.json"
+  },
+  {
+   "id": "history-008-gwanggaeto",
+   "title": "돌에 남은 광개토대왕 이야기",
+   "titleEn": "King Gwanggaeto's Story in Stone",
+   "level": 4,
+   "vocab": 1200,
+   "price": 40,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "writing",
+    "early kingdoms"
+   ],
+   "rev": "1c320506e2",
+   "file": "books/history-008-gwanggaeto.json"
+  },
+  {
+   "id": "history-015-geunchogo",
+   "title": "근초고왕과 바닷길",
+   "titleEn": "King Geunchogo and the Sea Route",
+   "level": 4,
+   "vocab": 1200,
+   "price": 40,
+   "emoji": "⛵",
+   "tags": [
+    "history",
+    "war",
+    "early kingdoms"
+   ],
+   "rev": "dd162dc2bf",
+   "file": "books/history-015-geunchogo.json"
+  },
+  {
+   "id": "history-016-jangsu",
+   "title": "장수왕이 옮긴 도시",
+   "titleEn": "How King Jangsu Moved the Capital",
+   "level": 4,
+   "vocab": 1200,
+   "price": 40,
+   "emoji": "🏛️",
+   "tags": [
+    "history",
+    "politics",
+    "early kingdoms"
+   ],
+   "rev": "3db5b44c92",
+   "file": "books/history-016-jangsu.json"
+  },
+  {
+   "id": "history-019-seondeok",
+   "title": "선덕여왕과 첨성대",
+   "titleEn": "Queen Seondeok and Cheomseongdae",
+   "level": 4,
+   "vocab": 1200,
+   "price": 40,
+   "emoji": "🌌",
+   "tags": [
+    "history",
+    "science",
+    "early kingdoms"
+   ],
+   "rev": "26a6530da2",
+   "file": "books/history-019-seondeok.json"
+  },
+  {
+   "id": "history-020-jinheung",
+   "title": "북한산에서 만난 진흥왕",
+   "titleEn": "Meeting King Jinheung on Bukhansan",
+   "level": 4,
+   "vocab": 1200,
+   "price": 40,
+   "emoji": "⛰️",
+   "tags": [
+    "history",
+    "war",
+    "early kingdoms"
+   ],
+   "rev": "ae26d9e20d",
+   "file": "books/history-020-jinheung.json"
+  },
+  {
+   "id": "history-017-eulji",
+   "title": "을지문덕과 살수",
+   "titleEn": "Eulji Mundeok and the Salsu River",
+   "level": 5,
+   "vocab": 1500,
+   "price": 50,
+   "emoji": "🌊",
+   "tags": [
+    "history",
+    "war",
+    "early kingdoms"
+   ],
+   "rev": "e04d10044f",
+   "file": "books/history-017-eulji.json"
+  },
+  {
+   "id": "history-018-yeon",
+   "title": "연개소문과 고구려의 두 싸움",
+   "titleEn": "Yeon Gaesomun and Goguryeo's Two Struggles",
+   "level": 5,
+   "vocab": 1500,
+   "price": 50,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "war",
+    "early kingdoms"
+   ],
+   "rev": "1748525833",
+   "file": "books/history-018-yeon.json"
+  },
+  {
+   "id": "history-022-kim-yu-sin",
+   "title": "김유신이 간 길",
+   "titleEn": "The Road Kim Yu-sin Took",
+   "level": 5,
+   "vocab": 1500,
+   "price": 50,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "war",
+    "early kingdoms"
+   ],
+   "rev": "dddf1615ce",
+   "file": "books/history-022-kim-yu-sin.json"
+  },
+  {
+   "id": "history-024-gyebaek",
+   "title": "계백이 지킨 길",
+   "titleEn": "The Road Gyebaek Defended",
+   "level": 5,
+   "vocab": 1500,
+   "price": 50,
+   "emoji": "🛡️",
+   "tags": [
+    "history",
+    "war",
+    "early kingdoms"
+   ],
+   "rev": "a87f77c580",
+   "file": "books/history-024-gyebaek.json"
+  },
+  {
+   "id": "history-025-uija",
+   "title": "의자왕의 처음과 마지막",
+   "titleEn": "The Beginning and End of King Uija's Reign",
+   "level": 5,
+   "vocab": 1500,
+   "price": 50,
+   "emoji": "📖",
+   "tags": [
+    "history",
+    "war",
+    "early kingdoms"
+   ],
+   "rev": "423fbfcc68",
+   "file": "books/history-025-uija.json"
+  },
+  {
+   "id": "history-021-kim-chun-chu",
+   "title": "김춘추의 두 이름",
+   "titleEn": "Kim Chun-chu's Two Names",
+   "level": 6,
+   "vocab": 1800,
+   "price": 60,
+   "emoji": "📖",
+   "tags": [
+    "history",
+    "diplomacy",
+    "early kingdoms"
+   ],
+   "rev": "6c430165f3",
+   "file": "books/history-021-kim-chun-chu.json"
+  },
+  {
+   "id": "history-023-munmu",
+   "title": "문무왕과 바다",
+   "titleEn": "King Munmu and the Sea",
+   "level": 6,
+   "vocab": 1800,
+   "price": 60,
+   "emoji": "🌊",
+   "tags": [
+    "history",
+    "war",
+    "early kingdoms"
+   ],
+   "rev": "d775264cd0",
+   "file": "books/history-023-munmu.json"
+  },
+  {
+   "id": "history-026-wonhyo",
+   "title": "원효가 마신 물",
+   "titleEn": "The Water Wonhyo Drank",
+   "level": 6,
+   "vocab": 1800,
+   "price": 60,
+   "emoji": "🥣",
+   "tags": [
+    "history",
+    "religion",
+    "early kingdoms"
+   ],
+   "rev": "2a0850acbc",
+   "file": "books/history-026-wonhyo.json"
+  },
+  {
+   "id": "history-027-uisang",
+   "title": "의상이 그린 한 줄",
+   "titleEn": "Uisang's Single Line",
+   "level": 6,
+   "vocab": 1800,
+   "price": 60,
+   "emoji": "✍️",
+   "tags": [
+    "history",
+    "religion",
+    "early kingdoms"
+   ],
+   "rev": "0a95dcab81",
+   "file": "books/history-027-uisang.json"
+  },
+  {
+   "id": "history-034-kim-daeseong",
+   "title": "김대성과 두 곳",
+   "titleEn": "Kim Daeseong and Two Sacred Sites",
+   "level": 6,
+   "vocab": 1800,
+   "price": 60,
+   "emoji": "⛰️",
+   "tags": [
+    "history",
+    "religion",
+    "early kingdoms"
+   ],
+   "rev": "9f21369ad3",
+   "file": "books/history-034-kim-daeseong.json"
+  },
+  {
+   "id": "history-009-jang-yeong-sil",
+   "title": "장영실의 물로 움직이는 시계",
+   "titleEn": "Jang Yeong-sil's Water-Powered Clock",
+   "level": 7,
+   "vocab": 2100,
+   "price": 70,
+   "emoji": "⏳",
+   "tags": [
+    "history",
+    "science",
+    "Joseon"
+   ],
+   "rev": "7db107450a",
+   "file": "books/history-009-jang-yeong-sil.json"
+  },
+  {
+   "id": "history-028-jang-bogo",
+   "title": "장보고가 지킨 바닷길",
+   "titleEn": "The Sea Routes Jang Bogo Protected",
+   "level": 7,
+   "vocab": 2100,
+   "price": 70,
+   "emoji": "⛵",
+   "tags": [
+    "history",
+    "travel",
+    "early kingdoms"
+   ],
+   "rev": "aa7f86a242",
+   "file": "books/history-028-jang-bogo.json"
+  },
+  {
+   "id": "history-029-choe-chi-won",
+   "title": "최치원이 남긴 글",
+   "titleEn": "The Writings Choe Chiwon Left",
+   "level": 7,
+   "vocab": 2100,
+   "price": 70,
+   "emoji": "📖",
+   "tags": [
+    "history",
+    "writing",
+    "early kingdoms"
+   ],
+   "rev": "c5f0b3b33d",
+   "file": "books/history-029-choe-chi-won.json"
+  },
+  {
+   "id": "history-031-gungye",
+   "title": "궁예의 나라와 세 이름",
+   "titleEn": "Gungye's Kingdom and Its Three Names",
+   "level": 7,
+   "vocab": 2100,
+   "price": 70,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "politics",
+    "early kingdoms"
+   ],
+   "rev": "37b9d26272",
+   "file": "books/history-031-gungye.json"
+  },
+  {
+   "id": "history-032-gyeonhwon",
+   "title": "견훤이 바꾼 편",
+   "titleEn": "Why Gyeon Hwon Changed Sides",
+   "level": 7,
+   "vocab": 2100,
+   "price": 70,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "politics",
+    "early kingdoms"
+   ],
+   "rev": "0a3dac7227",
+   "file": "books/history-032-gyeonhwon.json"
+  },
+  {
+   "id": "history-035-balhae-mun",
+   "title": "발해 문왕이 옮긴 도시",
+   "titleEn": "How King Mun Moved Balhae's Capital",
+   "level": 8,
+   "vocab": 2400,
+   "price": 80,
+   "emoji": "🏛️",
+   "tags": [
+    "history",
+    "politics",
+    "early kingdoms"
+   ],
+   "rev": "41380e0d39",
+   "file": "books/history-035-balhae-mun.json"
+  },
+  {
+   "id": "history-036-gwangjong",
+   "title": "광종이 바꾼 두 가지",
+   "titleEn": "Two Changes Under King Gwangjong",
+   "level": 8,
+   "vocab": 2400,
+   "price": 80,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "politics",
+    "Goryeo"
+   ],
+   "rev": "929c579ebc",
+   "file": "books/history-036-gwangjong.json"
+  },
+  {
+   "id": "history-037-seo-hui",
+   "title": "서희가 찾은 길",
+   "titleEn": "The Route Seo Hui Found",
+   "level": 8,
+   "vocab": 2400,
+   "price": 80,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "diplomacy",
+    "Goryeo"
+   ],
+   "rev": "ab13f3ffaa",
+   "file": "books/history-037-seo-hui.json"
+  },
+  {
+   "id": "history-038-gang-gam-chan",
+   "title": "강감찬과 두 해",
+   "titleEn": "Gang Gam-chan and the Two Years",
+   "level": 8,
+   "vocab": 2400,
+   "price": 80,
+   "emoji": "📅",
+   "tags": [
+    "history",
+    "war",
+    "Goryeo"
+   ],
+   "rev": "fdfc068d9b",
+   "file": "books/history-038-gang-gam-chan.json"
+  },
+  {
+   "id": "history-039-yun-gwan",
+   "title": "윤관과 아홉 성",
+   "titleEn": "Yun Gwan and the Nine Fortresses",
+   "level": 8,
+   "vocab": 2400,
+   "price": 80,
+   "emoji": "🏰",
+   "tags": [
+    "history",
+    "war",
+    "Goryeo"
+   ],
+   "rev": "306c84f864",
+   "file": "books/history-039-yun-gwan.json"
+  },
+  {
+   "id": "history-041-myo-cheong",
+   "title": "묘청과 두 도시",
+   "titleEn": "Myo Cheong and Two Cities",
+   "level": 9,
+   "vocab": 2700,
+   "price": 90,
+   "emoji": "🏛️",
+   "tags": [
+    "history",
+    "politics",
+    "Goryeo"
+   ],
+   "rev": "ed811cbda2",
+   "file": "books/history-041-myo-cheong.json"
+  },
+  {
+   "id": "history-042-jinul",
+   "title": "지눌의 두 가지 공부",
+   "titleEn": "Jinul's Two Ways of Learning",
+   "level": 9,
+   "vocab": 2700,
+   "price": 90,
+   "emoji": "📖",
+   "tags": [
+    "history",
+    "religion",
+    "Goryeo"
+   ],
+   "rev": "7297e445f5",
+   "file": "books/history-042-jinul.json"
+  },
+  {
+   "id": "history-044-gongmin",
+   "title": "공민왕과 두 가지 변화",
+   "titleEn": "King Gongmin and Two Changes",
+   "level": 9,
+   "vocab": 2700,
+   "price": 90,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "politics",
+    "Goryeo"
+   ],
+   "rev": "9e8246b245",
+   "file": "books/history-044-gongmin.json"
+  },
+  {
+   "id": "history-045-choe-yeong",
+   "title": "최영과 돌아온 군대",
+   "titleEn": "Choe Yeong and the Returning Army",
+   "level": 9,
+   "vocab": 2700,
+   "price": 90,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "war",
+    "Goryeo"
+   ],
+   "rev": "d0c7d67ca8",
+   "file": "books/history-045-choe-yeong.json"
+  },
+  {
+   "id": "history-046-jeong-mong-ju",
+   "title": "정몽주가 지키려던 것",
+   "titleEn": "What Jeong Mong-ju Sought to Protect",
+   "level": 9,
+   "vocab": 2700,
+   "price": 90,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "writing",
+    "Goryeo"
+   ],
+   "rev": "2cb76ae2aa",
+   "file": "books/history-046-jeong-mong-ju.json"
+  },
+  {
+   "id": "history-047-choe-mu-seon",
+   "title": "최무선과 진포의 준비",
+   "titleEn": "Choe Mu-seon and the Road to Jinpo",
+   "level": 10,
+   "vocab": 3000,
+   "price": 100,
+   "emoji": "⚓",
+   "tags": [
+    "history",
+    "science",
+    "Goryeo"
+   ],
+   "rev": "da8cd56f30",
+   "file": "books/history-047-choe-mu-seon.json"
+  },
+  {
+   "id": "history-048-mun-ik-jeom",
+   "title": "문익점의 씨에서 옷까지",
+   "titleEn": "From Mun Ik-jeom's Seeds to Cloth",
+   "level": 10,
+   "vocab": 3000,
+   "price": 100,
+   "emoji": "🧵",
+   "tags": [
+    "history",
+    "science",
+    "Goryeo"
+   ],
+   "rev": "39f132e339",
+   "file": "books/history-048-mun-ik-jeom.json"
+  },
+  {
+   "id": "history-049-manjeok",
+   "title": "만적이 바라던 자유",
+   "titleEn": "The Freedom Manjeok Sought",
+   "level": 10,
+   "vocab": 3000,
+   "price": 100,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "politics",
+    "Goryeo"
+   ],
+   "rev": "a4c12f52ec",
+   "file": "books/history-049-manjeok.json"
+  },
+  {
+   "id": "history-050-yi-seong-gye",
+   "title": "이성계가 걸은 두 길",
+   "titleEn": "The Two Routes of Yi Seong-gye",
+   "level": 10,
+   "vocab": 3000,
+   "price": 100,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "politics",
+    "Joseon"
+   ],
+   "rev": "8570245e91",
+   "file": "books/history-050-yi-seong-gye.json"
+  },
+  {
+   "id": "history-051-jeong-do-jeon",
+   "title": "정도전과 새 나라의 일",
+   "titleEn": "Jeong Do-jeon and the Work of a New State",
+   "level": 10,
+   "vocab": 3000,
+   "price": 100,
+   "emoji": "📚",
+   "tags": [
+    "history",
+    "politics",
+    "Joseon"
+   ],
+   "rev": "bb040f3bed",
+   "file": "books/history-051-jeong-do-jeon.json"
+  },
+  {
+   "id": "history-052-yi-bang-won",
+   "title": "이방원과 작은 나무 조각",
+   "titleEn": "Yi Bang-won and a Small Wooden Tag",
+   "level": 11,
+   "vocab": 3300,
+   "price": 110,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "politics",
+    "Joseon"
+   ],
+   "rev": "6b5d93306e",
+   "file": "books/history-052-yi-bang-won.json"
+  },
+  {
+   "id": "history-053-hwang-hui",
+   "title": "황희가 맡은 일",
+   "titleEn": "The Work Hwang Hui Took On",
+   "level": 11,
+   "vocab": 3300,
+   "price": 110,
+   "emoji": "📚",
+   "tags": [
+    "history",
+    "money",
+    "Joseon"
+   ],
+   "rev": "4267786330",
+   "file": "books/history-053-hwang-hui.json"
+  },
+  {
+   "id": "history-054-sejo",
+   "title": "세조와 두 물건",
+   "titleEn": "King Sejo and Two Objects",
+   "level": 11,
+   "vocab": 3300,
+   "price": 110,
+   "emoji": "📚",
+   "tags": [
+    "history",
+    "politics",
+    "Joseon"
+   ],
+   "rev": "df6818aed8",
+   "file": "books/history-054-sejo.json"
+  },
+  {
+   "id": "history-055-danjong",
+   "title": "단종이 떠난 강",
+   "titleEn": "Danjong and the River in Yeongwol",
+   "level": 11,
+   "vocab": 3300,
+   "price": 110,
+   "emoji": "🌊",
+   "tags": [
+    "history",
+    "politics",
+    "Joseon"
+   ],
+   "rev": "f972d5713a",
+   "file": "books/history-055-danjong.json"
+  },
+  {
+   "id": "history-056-seong-sam-mun",
+   "title": "두 기록 속의 성삼문",
+   "titleEn": "Seong Sam-mun in Two Records",
+   "level": 11,
+   "vocab": 3300,
+   "price": 110,
+   "emoji": "✍️",
+   "tags": [
+    "history",
+    "writing",
+    "Joseon"
+   ],
+   "rev": "bd065151fc",
+   "file": "books/history-056-seong-sam-mun.json"
+  },
+  {
+   "id": "history-057-yeonsan",
+   "title": "연산군이라는 이름",
+   "titleEn": "Why the Name Yeonsangun Ends Differently",
+   "level": 12,
+   "vocab": 3600,
+   "price": 120,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "politics",
+    "Joseon"
+   ],
+   "rev": "2f119e6e87",
+   "file": "books/history-057-yeonsan.json"
+  },
+  {
+   "id": "history-058-jo-gwang-jo",
+   "title": "조광조가 바꾼 시험",
+   "titleEn": "The Exam Jo Gwang-jo Changed",
+   "level": 12,
+   "vocab": 3600,
+   "price": 120,
+   "emoji": "✍️",
+   "tags": [
+    "history",
+    "school",
+    "Joseon"
+   ],
+   "rev": "222bc8d5e7",
+   "file": "books/history-058-jo-gwang-jo.json"
+  },
+  {
+   "id": "history-059-yi-hwang",
+   "title": "이황이 왕에게 준 그림",
+   "titleEn": "The Diagrams Yi Hwang Gave a King",
+   "level": 12,
+   "vocab": 3600,
+   "price": 120,
+   "emoji": "📖",
+   "tags": [
+    "history",
+    "books",
+    "Joseon"
+   ],
+   "rev": "415dbbefad",
+   "file": "books/history-059-yi-hwang.json"
+  },
+  {
+   "id": "history-060-yi-i",
+   "title": "이이가 쓴 두 가지 글",
+   "titleEn": "Two Kinds of Writing by Yi I",
+   "level": 12,
+   "vocab": 3600,
+   "price": 120,
+   "emoji": "📚",
+   "tags": [
+    "history",
+    "books",
+    "Joseon"
+   ],
+   "rev": "81cecdf0a3",
+   "file": "books/history-060-yi-i.json"
+  },
+  {
+   "id": "history-062-ryu-seong-ryong",
+   "title": "류성룡이 전쟁 뒤에 쓴 책",
+   "titleEn": "The Book Ryu Seong-ryong Wrote After the War",
+   "level": 12,
+   "vocab": 3600,
+   "price": 120,
+   "emoji": "📚",
+   "tags": [
+    "history",
+    "books",
+    "Joseon"
+   ],
+   "rev": "820fee5505",
+   "file": "books/history-062-ryu-seong-ryong.json"
+  },
+  {
+   "id": "history-063-gwak-jae-u",
+   "title": "곽재우와 강 주변의 마을",
+   "titleEn": "Gwak Jae-u and the Villages by the River",
+   "level": 13,
+   "vocab": 3900,
+   "price": 130,
+   "emoji": "🌊",
+   "tags": [
+    "history",
+    "war",
+    "Joseon"
+   ],
+   "rev": "df1904cd0f",
+   "file": "books/history-063-gwak-jae-u.json"
+  },
+  {
+   "id": "history-064-gwanghae",
+   "title": "광해군과 두 나라 사이",
+   "titleEn": "Gwanghaegun Between Two Powers",
+   "level": 13,
+   "vocab": 3900,
+   "price": 130,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "diplomacy",
+    "Joseon"
+   ],
+   "rev": "6977ac2ac1",
+   "file": "books/history-064-gwanghae.json"
+  },
+  {
+   "id": "history-065-hwang-jini",
+   "title": "황진이와 긴 겨울밤",
+   "titleEn": "Hwang Jini and a Long Winter Night",
+   "level": 13,
+   "vocab": 3900,
+   "price": 130,
+   "emoji": "🌙",
+   "tags": [
+    "history",
+    "writing",
+    "Joseon"
+   ],
+   "rev": "6cbc47e967",
+   "file": "books/history-065-hwang-jini.json"
+  },
+  {
+   "id": "history-066-yeongjo",
+   "title": "영조와 한 필의 차이",
+   "titleEn": "King Yeongjo and the Difference of One Bolt",
+   "level": 13,
+   "vocab": 3900,
+   "price": 130,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "money",
+    "Joseon"
+   ],
+   "rev": "7cfec71c37",
+   "file": "books/history-066-yeongjo.json"
+  },
+  {
+   "id": "history-067-jeongjo",
+   "title": "정조와 성 위의 길",
+   "titleEn": "King Jeongjo and the Road on the Wall",
+   "level": 13,
+   "vocab": 3900,
+   "price": 130,
+   "emoji": "🏯",
+   "tags": [
+    "history",
+    "politics",
+    "Joseon"
+   ],
+   "rev": "5783585748",
+   "file": "books/history-067-jeongjo.json"
+  },
+  {
+   "id": "history-068-jeong-yak-yong",
+   "title": "정약용과 바다 앞의 책",
+   "titleEn": "Jeong Yak-yong and the Book by the Sea",
+   "level": 14,
+   "vocab": 4200,
+   "price": 140,
+   "emoji": "📚",
+   "tags": [
+    "history",
+    "books",
+    "Joseon"
+   ],
+   "rev": "fa386632ac",
+   "file": "books/history-068-jeong-yak-yong.json"
+  },
+  {
+   "id": "history-069-heo-nanseolheon",
+   "title": "허난설헌의 시가 간 길",
+   "titleEn": "How Heo Nanseolheon's Poems Traveled",
+   "level": 14,
+   "vocab": 4200,
+   "price": 140,
+   "emoji": "✍️",
+   "tags": [
+    "history",
+    "writing",
+    "Joseon"
+   ],
+   "rev": "e7ce0d4069",
+   "file": "books/history-069-heo-nanseolheon.json"
+  },
+  {
+   "id": "history-071-daewongun",
+   "title": "흥선대원군과 다시 세운 문",
+   "titleEn": "Heungseon Daewongun and the Gate Rebuilt",
+   "level": 14,
+   "vocab": 4200,
+   "price": 140,
+   "emoji": "🏛️",
+   "tags": [
+    "history",
+    "politics",
+    "Joseon"
+   ],
+   "rev": "707f3975e7",
+   "file": "books/history-071-daewongun.json"
+  },
+  {
+   "id": "history-072-gojong",
+   "title": "고종과 나라의 두 이름",
+   "titleEn": "Gojong and His Country's Two Names",
+   "level": 14,
+   "vocab": 4200,
+   "price": 140,
+   "emoji": "📷",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "8b3c628777",
+   "file": "books/history-072-gojong.json"
+  },
+  {
+   "id": "history-073-myeongseong",
+   "title": "명성황후와 한 시대의 기록",
+   "titleEn": "Empress Myeongseong and the Records of an Era",
+   "level": 14,
+   "vocab": 4200,
+   "price": 140,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "politics",
+    "Joseon"
+   ],
+   "rev": "07c54fe05a",
+   "file": "books/history-073-myeongseong.json"
+  },
+  {
+   "id": "history-074-jeon-bong-jun",
+   "title": "전봉준과 지도 위의 세 곳",
+   "titleEn": "Jeon Bong-jun and Three Places on the Map",
+   "level": 15,
+   "vocab": 4500,
+   "price": 150,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "politics",
+    "Joseon"
+   ],
+   "rev": "d9774c13ca",
+   "file": "books/history-074-jeon-bong-jun.json"
+  },
+  {
+   "id": "history-075-kim-ok-gyun",
+   "title": "김옥균이 바꾸려던 나라",
+   "titleEn": "The Country Kim Ok-gyun Wanted to Change",
+   "level": 15,
+   "vocab": 4500,
+   "price": 150,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "politics",
+    "Joseon"
+   ],
+   "rev": "8349e9e18c",
+   "file": "books/history-075-kim-ok-gyun.json"
+  },
+  {
+   "id": "history-076-seo-jae-pil",
+   "title": "서재필과 두 언어의 신문",
+   "titleEn": "Seo Jae-pil and the Bilingual Newspaper",
+   "level": 15,
+   "vocab": 4500,
+   "price": 150,
+   "emoji": "📰",
+   "tags": [
+    "history",
+    "writing",
+    "modern"
+   ],
+   "rev": "f1d5b53806",
+   "file": "books/history-076-seo-jae-pil.json"
+  },
+  {
+   "id": "history-077-choe-ik-hyeon",
+   "title": "최익현의 글과 바다 건너 섬",
+   "titleEn": "Choe Ik-hyeon and the Island Across the Sea",
+   "level": 15,
+   "vocab": 4500,
+   "price": 150,
+   "emoji": "✍️",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "fb6633c142",
+   "file": "books/history-077-choe-ik-hyeon.json"
+  },
+  {
+   "id": "history-078-min-yeong-hwan",
+   "title": "민영환과 나라의 목소리",
+   "titleEn": "Min Yeong-hwan and His Country's Voice",
+   "level": 15,
+   "vocab": 4500,
+   "price": 150,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "diplomacy",
+    "modern"
+   ],
+   "rev": "d7e2447b41",
+   "file": "books/history-078-min-yeong-hwan.json"
+  },
+  {
+   "id": "history-079-yi-jun",
+   "title": "이준과 회의장 밖의 목소리",
+   "titleEn": "Yi Jun and a Voice Outside the Conference",
+   "level": 16,
+   "vocab": 4800,
+   "price": 160,
+   "emoji": "📰",
+   "tags": [
+    "history",
+    "diplomacy",
+    "modern"
+   ],
+   "rev": "a181b04cb3",
+   "file": "books/history-079-yi-jun.json"
+  },
+  {
+   "id": "history-080-kim-jeong-ho",
+   "title": "김정호와 접히는 지도",
+   "titleEn": "Kim Jeong-ho and the Map That Folds",
+   "level": 16,
+   "vocab": 4800,
+   "price": 160,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "science",
+    "Joseon"
+   ],
+   "rev": "38332e52dd",
+   "file": "books/history-080-kim-jeong-ho.json"
+  },
+  {
+   "id": "history-087-park-eun-sik",
+   "title": "박은식이 남긴 두 기록",
+   "titleEn": "Two Historical Accounts by Park Eun-sik",
+   "level": 16,
+   "vocab": 4800,
+   "price": 160,
+   "emoji": "📚",
+   "tags": [
+    "history",
+    "books",
+    "modern"
+   ],
+   "rev": "38f4bb848d",
+   "file": "books/history-087-park-eun-sik.json"
+  },
+  {
+   "id": "history-088-son-byeong-hui",
+   "title": "손병희와 함께 쓴 이름",
+   "titleEn": "Son Byeong-hui and a Shared Declaration",
+   "level": 16,
+   "vocab": 4800,
+   "price": 160,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "7dd873aa56",
+   "file": "books/history-088-son-byeong-hui.json"
+  },
+  {
+   "id": "history-089-han-yong-un",
+   "title": "한용운과 두 가지 목소리",
+   "titleEn": "Han Yong-un and Two Ways to Speak",
+   "level": 16,
+   "vocab": 4800,
+   "price": 160,
+   "emoji": "📖",
+   "tags": [
+    "history",
+    "writing",
+    "modern"
+   ],
+   "rev": "4ad9bf4812",
+   "file": "books/history-089-han-yong-un.json"
+  },
+  {
+   "id": "history-003-an-jung-geun",
+   "title": "안중근과 마지막 책상",
+   "titleEn": "An Jung-geun and His Last Desk",
+   "level": 17,
+   "vocab": 5100,
+   "price": 170,
+   "emoji": "📖",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "74adc12cb1",
+   "file": "books/history-003-an-jung-geun.json"
+  },
+  {
+   "id": "history-004-yu-gwan-sun",
+   "title": "유관순이 돌아온 시장",
+   "titleEn": "The Market Yu Gwan-sun Came Home To",
+   "level": 17,
+   "vocab": 5100,
+   "price": 170,
+   "emoji": "🏘️",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "5b3c4e2d26",
+   "file": "books/history-004-yu-gwan-sun.json"
+  },
+  {
+   "id": "history-005-kim-gu",
+   "title": "김구와 지도 위의 길",
+   "titleEn": "Kim Gu and a Road on the Map",
+   "level": 17,
+   "vocab": 5100,
+   "price": 170,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "b4ff39c3e4",
+   "file": "books/history-005-kim-gu.json"
+  },
+  {
+   "id": "history-081-an-chang-ho",
+   "title": "안창호와 세 곳의 교실",
+   "titleEn": "An Chang-ho and Three Places to Learn",
+   "level": 17,
+   "vocab": 5100,
+   "price": 170,
+   "emoji": "📚",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "be4835bfe2",
+   "file": "books/history-081-an-chang-ho.json"
+  },
+  {
+   "id": "history-090-yun-dong-ju",
+   "title": "윤동주가 건넨 시",
+   "titleEn": "The Poems Yun Dong-ju Passed On",
+   "level": 17,
+   "vocab": 5100,
+   "price": 170,
+   "emoji": "🌙",
+   "tags": [
+    "history",
+    "writing",
+    "modern"
+   ],
+   "rev": "1bb6d68ce5",
+   "file": "books/history-090-yun-dong-ju.json"
+  },
+  {
+   "id": "history-082-yun-bong-gil",
+   "title": "윤봉길의 두 일터",
+   "titleEn": "Yun Bong-gil and His Two Places of Work",
+   "level": 18,
+   "vocab": 5400,
+   "price": 180,
+   "emoji": "🌱",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "1968ea3c9b",
+   "file": "books/history-082-yun-bong-gil.json"
+  },
+  {
+   "id": "history-083-yi-bong-chang",
+   "title": "이봉창과 두 나라의 역",
+   "titleEn": "Yi Bong-chang and the Stations in Two Countries",
+   "level": 18,
+   "vocab": 5400,
+   "price": 180,
+   "emoji": "🚉",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "ed40967ac7",
+   "file": "books/history-083-yi-bong-chang.json"
+  },
+  {
+   "id": "history-084-hong-beom-do",
+   "title": "홍범도가 떠난 곳과 돌아온 곳",
+   "titleEn": "The Places Hong Beom-do Left and Returned To",
+   "level": 18,
+   "vocab": 5400,
+   "price": 180,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "war",
+    "modern"
+   ],
+   "rev": "3a75752c0b",
+   "file": "books/history-084-hong-beom-do.json"
+  },
+  {
+   "id": "history-085-kim-jwa-jin",
+   "title": "김좌진과 청산리 뒤의 학교",
+   "titleEn": "Kim Jwa-jin and a School After Cheongsanri",
+   "level": 18,
+   "vocab": 5400,
+   "price": 180,
+   "emoji": "🏫",
+   "tags": [
+    "history",
+    "war",
+    "modern"
+   ],
+   "rev": "391bf99025",
+   "file": "books/history-085-kim-jwa-jin.json"
+  },
+  {
+   "id": "history-086-sin-chae-ho",
+   "title": "신채호와 신문 뒤의 역사",
+   "titleEn": "Sin Chae-ho and the History Behind the Newspaper",
+   "level": 18,
+   "vocab": 5400,
+   "price": 180,
+   "emoji": "📰",
+   "tags": [
+    "history",
+    "writing",
+    "modern"
+   ],
+   "rev": "f892c8ecbb",
+   "file": "books/history-086-sin-chae-ho.json"
+  },
+  {
+   "id": "history-091-yeo-un-hyeong",
+   "title": "여운형과 함께 앉을 자리",
+   "titleEn": "Yeo Un-hyeong and a Place at the Table",
+   "level": 19,
+   "vocab": 5700,
+   "price": 190,
+   "emoji": "🤝",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "9958f012b8",
+   "file": "books/history-091-yeo-un-hyeong.json"
+  },
+  {
+   "id": "history-092-kim-maria",
+   "title": "김마리아와 바다 건너의 교실",
+   "titleEn": "Kim Maria and Classrooms Across the Sea",
+   "level": 19,
+   "vocab": 5700,
+   "price": 190,
+   "emoji": "📚",
+   "tags": [
+    "history",
+    "school",
+    "modern"
+   ],
+   "rev": "331ea5e212",
+   "file": "books/history-092-kim-maria.json"
+  },
+  {
+   "id": "history-093-yi-hoe-yeong",
+   "title": "이회영이 집을 떠나 세운 학교",
+   "titleEn": "The School Yi Hoe-yeong Left Home to Build",
+   "level": 19,
+   "vocab": 5700,
+   "price": 190,
+   "emoji": "🏫",
+   "tags": [
+    "history",
+    "school",
+    "modern"
+   ],
+   "rev": "ec27adda56",
+   "file": "books/history-093-yi-hoe-yeong.json"
+  },
+  {
+   "id": "history-094-yi-seung-man",
+   "title": "이승만과 대통령을 뽑는 법",
+   "titleEn": "Syngman Rhee and the Rules for Electing a President",
+   "level": 19,
+   "vocab": 5700,
+   "price": 190,
+   "emoji": "🗳️",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "5a61765834",
+   "file": "books/history-094-yi-seung-man.json"
+  },
+  {
+   "id": "history-100-jeon-tae-il",
+   "title": "전태일이 일한 하루",
+   "titleEn": "A Day at Jeon Tae-il's Workplace",
+   "level": 19,
+   "vocab": 5700,
+   "price": 190,
+   "emoji": "🧵",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "cf14a6c966",
+   "file": "books/history-100-jeon-tae-il.json"
+  },
+  {
+   "id": "history-095-park-chung-hee",
+   "title": "박정희 시대의 두 기록",
+   "titleEn": "Two Records of the Park Chung-hee Era",
+   "level": 20,
+   "vocab": 6000,
+   "price": 200,
+   "emoji": "🏭",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "9478dd8f71",
+   "file": "books/history-095-park-chung-hee.json"
+  },
+  {
+   "id": "history-096-chun-doo-hwan",
+   "title": "전두환 시대의 사진과 판결",
+   "titleEn": "Photographs and a Verdict from the Chun Doo-hwan Era",
+   "level": 20,
+   "vocab": 6000,
+   "price": 200,
+   "emoji": "⚖️",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "83fe126fcb",
+   "file": "books/history-096-chun-doo-hwan.json"
+  },
+  {
+   "id": "history-097-kim-dae-jung",
+   "title": "김대중의 편지와 두 개의 의자",
+   "titleEn": "Kim Dae-jung's Letters and Two Chairs",
+   "level": 20,
+   "vocab": 6000,
+   "price": 200,
+   "emoji": "✉️",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "bbf4d99445",
+   "file": "books/history-097-kim-dae-jung.json"
+  },
+  {
+   "id": "history-098-roh-moo-hyun",
+   "title": "노무현과 대통령을 멈춘 표",
+   "titleEn": "Roh Moo-hyun and the Vote That Suspended a President",
+   "level": 20,
+   "vocab": 6000,
+   "price": 200,
+   "emoji": "🗳️",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "ddd78e600b",
+   "file": "books/history-098-roh-moo-hyun.json"
+  },
+  {
+   "id": "history-099-jeong-ju-yeong",
+   "title": "정주영과 배가 나올 바닷가",
+   "titleEn": "Chung Ju-yung and the Coast That Built Ships",
+   "level": 20,
+   "vocab": 6000,
+   "price": 200,
+   "emoji": "🚢",
+   "tags": [
+    "history",
+    "money",
+    "modern"
+   ],
+   "rev": "1da384aed0",
+   "file": "books/history-099-jeong-ju-yeong.json"
   }
  ]
 }
