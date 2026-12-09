@@ -1,4 +1,606 @@
 {
- "words": "f4f60c7b9d",
- "intros": "d5116550ad"
+ "words": "c683008b75",
+ "intros": "0e0c11bfa6",
+ "books": {
+  "bao-and-bei": {
+   "rev": "0930298fae",
+   "title": "Bao und Bei"
+  },
+  "first-day-at-school": {
+   "rev": "ab2469ca0b",
+   "title": "Beis erster Schultag"
+  },
+  "the-book-world": {
+   "rev": "3ff6d5d090",
+   "title": "Die Welt im Buch"
+  },
+  "snow-day": {
+   "rev": "06eff6dcb4",
+   "title": "Ein Schneetag"
+  },
+  "market-day": {
+   "rev": "2c441402d3",
+   "title": "Bao geht auf den Markt"
+  },
+  "beis-computer": {
+   "rev": "effa622f9d",
+   "title": "Beis Computer"
+  },
+  "a-note-to-a-friend": {
+   "rev": "57385532f5",
+   "title": "Eine Nachricht an einen Freund"
+  },
+  "bao-exercises": {
+   "rev": "382f2e3de2",
+   "title": "Bao treibt Sport"
+  },
+  "the-way-home": {
+   "rev": "fbb83ab98f",
+   "title": "Der Weg nach Hause"
+  },
+  "the-teachers-story": {
+   "rev": "7a6b8e552f",
+   "title": "Die Geschichte der Lehrerin"
+  },
+  "building-a-house": {
+   "rev": "0b0e8232e9",
+   "title": "Ein Haus bauen"
+  },
+  "whats-your-name": {
+   "rev": "235f805362",
+   "title": "Wie heißt du?"
+  },
+  "bei-waits": {
+   "rev": "3f3d55a94b",
+   "title": "Bei wartet"
+  },
+  "grandmas-village": {
+   "rev": "9171aba1c3",
+   "title": "Omas Dorf"
+  },
+  "a-day-at-the-sea": {
+   "rev": "0b0a81387e",
+   "title": "Ein Tag am Meer"
+  },
+  "a-rainy-day-song": {
+   "rev": "205e561029",
+   "title": "Ein Lied für Regentage"
+  },
+  "beis-little-sibling": {
+   "rev": "a54d802aaf",
+   "title": "Beis Geschwisterchen"
+  },
+  "baos-dream": {
+   "rev": "2bea43519a",
+   "title": "Baos Traum"
+  },
+  "the-drawing-contest": {
+   "rev": "765be0967b",
+   "title": "Der Malwettbewerb"
+  },
+  "cooking-with-dad": {
+   "rev": "e6dfa761ea",
+   "title": "Kochen mit Papa"
+  },
+  "the-first-movie": {
+   "rev": "5d0858712c",
+   "title": "Der erste Film"
+  },
+  "kids-who-protect-the-tree": {
+   "rev": "87c7dd82b7",
+   "title": "Die Kinder, die den Baum beschützen"
+  },
+  "bei-wants-to-go-to-space": {
+   "rev": "bcc59d2226",
+   "title": "Bei will ins Weltall"
+  },
+  "the-sound-at-night": {
+   "rev": "4d1aab7043",
+   "title": "Das Geräusch in der Nacht"
+  },
+  "bao-goes-too-early": {
+   "rev": "10686ec925",
+   "title": "Bao ist zu früh"
+  },
+  "money-in-a-book": {
+   "rev": "9a12bdae4f",
+   "title": "Geld im Buch"
+  },
+  "teacher-bao": {
+   "rev": "fc34bfa159",
+   "title": "Lehrer Bao"
+  },
+  "snowman-bao": {
+   "rev": "d8a28d9d5e",
+   "title": "Schneemann Bao"
+  },
+  "bao-drinks-coffee": {
+   "rev": "c16515d906",
+   "title": "Bao trinkt Kaffee"
+  },
+  "the-talking-tree": {
+   "rev": "704a1a2add",
+   "title": "Der sprechende Baum"
+  },
+  "bao-in-dads-clothes": {
+   "rev": "d9d9a8d796",
+   "title": "Bao in Papas Kleidern"
+  },
+  "the-wrong-number": {
+   "rev": "92c5c9ca36",
+   "title": "Falsch verbunden"
+  },
+  "the-singing-contest": {
+   "rev": "f4ef0739ae",
+   "title": "Der Gesangswettbewerb"
+  },
+  "the-story-of-hangeul": {
+   "rev": "ed59a169f1",
+   "title": "Die Geschichte von Hangeul"
+  },
+  "beis-bitcoin-story": {
+   "rev": "9c67501ed1",
+   "title": "Beis Bitcoin-Geschichte"
+  },
+  "how-ai-answers": {
+   "rev": "d76ce06dc8",
+   "title": "Wie antwortet KI?"
+  },
+  "why-kimchi-is-common": {
+   "rev": "f7a65bf32a",
+   "title": "Warum isst man in Korea so oft Kimchi?"
+  },
+  "bts-path": {
+   "rev": "d122dc2016",
+   "title": "Wie komme ich in ein Team wie BTS?"
+  },
+  "blackpink-path": {
+   "rev": "35665fa3b9",
+   "title": "Die Geschichte von BLACKPINK"
+  },
+  "choosing-cosmetic-surgery": {
+   "rev": "f32e9fc41b",
+   "title": "Wie wählt man eine Schönheitsoperation aus?"
+  },
+  "how-k-dramas-are-made": {
+   "rev": "120c0c5da5",
+   "title": "Wie entstehen koreanische Serien?"
+  },
+  "a-time-for-a-family": {
+   "rev": "95bf5efdb0",
+   "title": "Wer geht um 6 Uhr abends?"
+  },
+  "two-job-lists": {
+   "rev": "0c47496c21",
+   "title": "Beruf und Arbeitsplatz"
+  },
+  "three-presidential-headlines": {
+   "rev": "cb12335552",
+   "title": "Der Tag, an dem ein Präsident sein Amt verließ"
+  },
+  "two-lines-on-a-map": {
+   "rev": "eeaed29e2e",
+   "title": "Zwei Linien auf einer Karte"
+  },
+  "a-school-open-day": {
+   "rev": "4a48eb3958",
+   "title": "Ein Tag, zwei Schulen"
+  },
+  "a-bill-at-the-clinic": {
+   "rev": "10ec02fe70",
+   "title": "Das Blatt aus der Arztpraxis"
+  },
+  "three-kinds-of-retirement-money": {
+   "rev": "90d628cebb",
+   "title": "Minsus drei Fragen"
+  },
+  "the-key-to-a-new-home": {
+   "rev": "adf69a10b0",
+   "title": "Der Schlüssel zur neuen Wohnung"
+  },
+  "coffee-after-the-rain": {
+   "rev": "e8b7d8e3e2",
+   "title": "Das erste Treffen im Regen"
+  },
+  "history-002-sejong": {
+   "rev": "445ac003a3",
+   "title": "Sejong und Hangul"
+  },
+  "history-061-heo-jun": {
+   "rev": "c4937e7a91",
+   "title": "Das Buch von Heo Jun"
+  },
+  "history-040-kim-busik": {
+   "rev": "9507558fdb",
+   "title": "Das Geschichtsbuch von Kim Bu-sik"
+  },
+  "history-043-iryeon": {
+   "rev": "e4e28d08de",
+   "title": "Die Geschichten, die Iryeon aufschrieb"
+  },
+  "history-033-hyecho": {
+   "rev": "9fd5e89c0e",
+   "title": "Wohin Hyecho reiste"
+  },
+  "history-010-shin-saimdang": {
+   "rev": "5dea72df52",
+   "title": "Shin Saimdang auf dem Geldschein"
+  },
+  "history-001-yi-sun-sin": {
+   "rev": "c983621844",
+   "title": "Was Yi Sun-sin schrieb"
+  },
+  "history-007-wang-geon": {
+   "rev": "f783c072fe",
+   "title": "Das Reich, das Wang Geon gründete"
+  },
+  "history-030-dae-joyeong": {
+   "rev": "0025563072",
+   "title": "Dae Jo-yeong und Balhae"
+  },
+  "history-070-kim-hong-do": {
+   "rev": "ded34d30b8",
+   "title": "Das Bild von Kim Hong-do"
+  },
+  "history-006-dangun": {
+   "rev": "9f075dbf9d",
+   "title": "Dangun und die Geschichte vom Bären"
+  },
+  "history-011-jumong": {
+   "rev": "aa819ac135",
+   "title": "Jumong überquert das Wasser"
+  },
+  "history-012-onjo": {
+   "rev": "04efffaa8c",
+   "title": "Das Land, das Onjo fand"
+  },
+  "history-013-hyeokgeose": {
+   "rev": "572e9e96c2",
+   "title": "Bak Hyeokgeose und die sechs Dörfer"
+  },
+  "history-014-suro": {
+   "rev": "87dea6a83e",
+   "title": "Kim Suro und die Eier vom Himmel"
+  },
+  "history-008-gwanggaeto": {
+   "rev": "da63e4f200",
+   "title": "König Gwanggaetos Geschichte im Stein"
+  },
+  "history-015-geunchogo": {
+   "rev": "c5136cd156",
+   "title": "König Geunchogo und der Seeweg"
+  },
+  "history-016-jangsu": {
+   "rev": "d03491b0c8",
+   "title": "Wie König Jangsu die Hauptstadt verlegte"
+  },
+  "history-019-seondeok": {
+   "rev": "f97341a853",
+   "title": "Königin Seondeok und Cheomseongdae"
+  },
+  "history-020-jinheung": {
+   "rev": "13263a2ba9",
+   "title": "König Jinheung auf dem Bukhansan"
+  },
+  "history-017-eulji": {
+   "rev": "bb52f977c2",
+   "title": "Eulji Mundeok und der Salsu"
+  },
+  "history-018-yeon": {
+   "rev": "04cd0b4f67",
+   "title": "Yeon Gaesomun und die zwei Kämpfe von Goguryeo"
+  },
+  "history-022-kim-yu-sin": {
+   "rev": "8794126834",
+   "title": "Der Weg von Kim Yu-sin"
+  },
+  "history-024-gyebaek": {
+   "rev": "96d6c3b6e8",
+   "title": "Der Weg, den Gyebaek verteidigte"
+  },
+  "history-025-uija": {
+   "rev": "88eebeda96",
+   "title": "Anfang und Ende von König Uija"
+  },
+  "history-021-kim-chun-chu": {
+   "rev": "097ca9c3fb",
+   "title": "Die zwei Namen von Kim Chun-chu"
+  },
+  "history-023-munmu": {
+   "rev": "3ff345ff24",
+   "title": "König Munmu und das Meer"
+  },
+  "history-026-wonhyo": {
+   "rev": "1192bb5976",
+   "title": "Das Wasser, das Wonhyo trank"
+  },
+  "history-027-uisang": {
+   "rev": "725078d91a",
+   "title": "Die eine Linie von Uisang"
+  },
+  "history-034-kim-daeseong": {
+   "rev": "16bcd5424c",
+   "title": "Kim Daeseong und zwei Orte"
+  },
+  "history-009-jang-yeong-sil": {
+   "rev": "65537d2a3a",
+   "title": "Jang Yeong-sils Wasseruhr"
+  },
+  "history-028-jang-bogo": {
+   "rev": "4f7e6eb15d",
+   "title": "Die Seewege, die Jang Bogo schützte"
+  },
+  "history-029-choe-chi-won": {
+   "rev": "4435ef948c",
+   "title": "Die Schriften von Choe Chiwon"
+  },
+  "history-031-gungye": {
+   "rev": "277f8d560f",
+   "title": "Gungyes Reich und seine drei Namen"
+  },
+  "history-032-gyeonhwon": {
+   "rev": "82233d1239",
+   "title": "Warum Gyeon Hwon die Seite wechselte"
+  },
+  "history-035-balhae-mun": {
+   "rev": "3afb349a4a",
+   "title": "Wie König Mun Balhaes Hauptstadt verlegte"
+  },
+  "history-036-gwangjong": {
+   "rev": "e2a0bf8367",
+   "title": "Zwei Veränderungen unter König Gwangjong"
+  },
+  "history-037-seo-hui": {
+   "rev": "d3ee2b873c",
+   "title": "Der Weg, den Seo Hui fand"
+  },
+  "history-038-gang-gam-chan": {
+   "rev": "26fac0aacb",
+   "title": "Gang Gam-chan und die zwei Jahre"
+  },
+  "history-039-yun-gwan": {
+   "rev": "6fcbd4fa3b",
+   "title": "Yun Gwan und die neun Festungen"
+  },
+  "history-041-myo-cheong": {
+   "rev": "b1dfd0f00d",
+   "title": "Myo Cheong und zwei Städte"
+  },
+  "history-042-jinul": {
+   "rev": "6a57f7dac8",
+   "title": "Jinuls zwei Wege des Lernens"
+  },
+  "history-044-gongmin": {
+   "rev": "aa58d9dce6",
+   "title": "König Gongmin und zwei Veränderungen"
+  },
+  "history-045-choe-yeong": {
+   "rev": "abbfde2d1f",
+   "title": "Choe Yeong und das Heer, das umkehrte"
+  },
+  "history-046-jeong-mong-ju": {
+   "rev": "d908cf824f",
+   "title": "Was Jeong Mong-ju schützen wollte"
+  },
+  "history-047-choe-mu-seon": {
+   "rev": "3267533f31",
+   "title": "Choe Mu-seon und die Vorbereitung auf Jinpo"
+  },
+  "history-048-mun-ik-jeom": {
+   "rev": "71c78e5187",
+   "title": "Von Mun Ik-jeoms Samen bis zur Kleidung"
+  },
+  "history-049-manjeok": {
+   "rev": "7e7f5362e7",
+   "title": "Die Freiheit, die Manjeok wollte"
+  },
+  "history-050-yi-seong-gye": {
+   "rev": "5b5d9908ff",
+   "title": "Die zwei Wege des Yi Seong-gye"
+  },
+  "history-051-jeong-do-jeon": {
+   "rev": "0a3b9c0ede",
+   "title": "Jeong Do-jeon und die Arbeit eines neuen Staates"
+  },
+  "history-052-yi-bang-won": {
+   "rev": "0d3cff15ad",
+   "title": "Yi Bang-won und ein kleines Holzstück"
+  },
+  "history-053-hwang-hui": {
+   "rev": "43cf76caa8",
+   "title": "Die Aufgaben von Hwang Hui"
+  },
+  "history-054-sejo": {
+   "rev": "c6cfdf827a",
+   "title": "König Sejo und zwei Gegenstände"
+  },
+  "history-055-danjong": {
+   "rev": "73e2700ede",
+   "title": "Danjong und der Fluss in Yeongwol"
+  },
+  "history-056-seong-sam-mun": {
+   "rev": "eab51a8563",
+   "title": "Seong Sam-mun in zwei Aufzeichnungen"
+  },
+  "history-057-yeonsan": {
+   "rev": "603cd42f1b",
+   "title": "Der Name Yeonsangun"
+  },
+  "history-058-jo-gwang-jo": {
+   "rev": "b5895ee7a0",
+   "title": "Die Prüfung, die Jo Gwang-jo veränderte"
+  },
+  "history-059-yi-hwang": {
+   "rev": "4e39f0ca45",
+   "title": "Die Bilder, die Yi Hwang einem König gab"
+  },
+  "history-060-yi-i": {
+   "rev": "2f095f050c",
+   "title": "Zwei Arten von Schriften von Yi I"
+  },
+  "history-062-ryu-seong-ryong": {
+   "rev": "9eb197b8ac",
+   "title": "Das Buch, das Ryu Seong-ryong nach dem Krieg schrieb"
+  },
+  "history-063-gwak-jae-u": {
+   "rev": "9fbfdc65bf",
+   "title": "Gwak Jae-u und die Dörfer am Fluss"
+  },
+  "history-064-gwanghae": {
+   "rev": "926697ced0",
+   "title": "Gwanghaegun zwischen zwei Mächten"
+  },
+  "history-065-hwang-jini": {
+   "rev": "d3fb3ac610",
+   "title": "Hwang Jini und eine lange Winternacht"
+  },
+  "history-066-yeongjo": {
+   "rev": "451a643239",
+   "title": "König Yeongjo und der Unterschied eines Ballens"
+  },
+  "history-067-jeongjo": {
+   "rev": "2d04069d4f",
+   "title": "König Jeongjo und der Weg auf der Mauer"
+  },
+  "history-068-jeong-yak-yong": {
+   "rev": "1862361bf9",
+   "title": "Jeong Yak-yong und das Buch am Meer"
+  },
+  "history-069-heo-nanseolheon": {
+   "rev": "53657ab183",
+   "title": "Wie die Gedichte von Heo Nanseolheon reisten"
+  },
+  "history-071-daewongun": {
+   "rev": "749f24c94a",
+   "title": "Heungseon Daewongun und das wiederaufgebaute Tor"
+  },
+  "history-072-gojong": {
+   "rev": "467ea61687",
+   "title": "Gojong und die zwei Namen seines Landes"
+  },
+  "history-073-myeongseong": {
+   "rev": "fe476c3929",
+   "title": "Kaiserin Myeongseong und die Aufzeichnungen einer Epoche"
+  },
+  "history-074-jeon-bong-jun": {
+   "rev": "203c37512f",
+   "title": "Jeon Bong-jun und drei Orte auf der Karte"
+  },
+  "history-075-kim-ok-gyun": {
+   "rev": "1107932475",
+   "title": "Das Land, das Kim Ok-gyun verändern wollte"
+  },
+  "history-076-seo-jae-pil": {
+   "rev": "328c82d230",
+   "title": "Seo Jae-pil und die Zeitung in zwei Sprachen"
+  },
+  "history-077-choe-ik-hyeon": {
+   "rev": "ca0afc3cc7",
+   "title": "Choe Ik-hyeons Schriften und die Insel jenseits des Meeres"
+  },
+  "history-078-min-yeong-hwan": {
+   "rev": "f20853c850",
+   "title": "Min Yeong-hwan und die Stimme seines Landes"
+  },
+  "history-079-yi-jun": {
+   "rev": "9df8551706",
+   "title": "Yi Jun und eine Stimme vor dem Konferenzsaal"
+  },
+  "history-080-kim-jeong-ho": {
+   "rev": "96be9b2ca4",
+   "title": "Kim Jeong-ho und die faltbare Karte"
+  },
+  "history-087-park-eun-sik": {
+   "rev": "ff928e153a",
+   "title": "Zwei Berichte von Park Eun-sik"
+  },
+  "history-088-son-byeong-hui": {
+   "rev": "ad83c14d97",
+   "title": "Son Byeong-hui und die gemeinsamen Namen"
+  },
+  "history-089-han-yong-un": {
+   "rev": "2dca6dbef6",
+   "title": "Han Yong-un und zwei Stimmen"
+  },
+  "history-003-an-jung-geun": {
+   "rev": "e7a8f56bd0",
+   "title": "An Jung-geun und der letzte Schreibtisch"
+  },
+  "history-004-yu-gwan-sun": {
+   "rev": "bafcbb032d",
+   "title": "Der Markt, zu dem Yu Gwan-sun zurückkehrte"
+  },
+  "history-005-kim-gu": {
+   "rev": "17a9c0c16d",
+   "title": "Kim Gu und ein Weg auf der Karte"
+  },
+  "history-081-an-chang-ho": {
+   "rev": "3d05764ccc",
+   "title": "An Chang-ho und drei Orte zum Lernen"
+  },
+  "history-090-yun-dong-ju": {
+   "rev": "986a9981ed",
+   "title": "Die Gedichte, die Yun Dong-ju weitergab"
+  },
+  "history-082-yun-bong-gil": {
+   "rev": "8d3f02ba33",
+   "title": "Yun Bong-gil und seine zwei Wirkungsorte"
+  },
+  "history-083-yi-bong-chang": {
+   "rev": "0a6fbccd03",
+   "title": "Yi Bong-chang und die Bahnhöfe in zwei Ländern"
+  },
+  "history-084-hong-beom-do": {
+   "rev": "5c671d56b8",
+   "title": "Wo Hong Beom-do fortging und wohin er zurückkehrte"
+  },
+  "history-085-kim-jwa-jin": {
+   "rev": "d7de0b4167",
+   "title": "Kim Jwa-jin und die Schule nach Cheongsanri"
+  },
+  "history-086-sin-chae-ho": {
+   "rev": "0debc7b6b8",
+   "title": "Sin Chae-ho und die Geschichte hinter der Zeitung"
+  },
+  "history-091-yeo-un-hyeong": {
+   "rev": "02ed431854",
+   "title": "Yeo Un-hyeong und ein Platz am gemeinsamen Tisch"
+  },
+  "history-092-kim-maria": {
+   "rev": "d989abe11a",
+   "title": "Kim Maria und Klassenzimmer jenseits des Meeres"
+  },
+  "history-093-yi-hoe-yeong": {
+   "rev": "e36945589b",
+   "title": "Die Schule, für die Yi Hoe-yeong sein Zuhause verließ"
+  },
+  "history-094-yi-seung-man": {
+   "rev": "15a9f2aae0",
+   "title": "Syngman Rhee und die Wahl des Präsidenten"
+  },
+  "history-100-jeon-tae-il": {
+   "rev": "42bf7cf0d3",
+   "title": "Ein Arbeitstag von Jeon Tae-il"
+  },
+  "history-095-park-chung-hee": {
+   "rev": "8af16da167",
+   "title": "Zwei Aufzeichnungen aus der Park-Chung-hee-Zeit"
+  },
+  "history-096-chun-doo-hwan": {
+   "rev": "0a320841de",
+   "title": "Fotos und ein Urteil aus der Chun-Doo-hwan-Zeit"
+  },
+  "history-097-kim-dae-jung": {
+   "rev": "cf4a30af25",
+   "title": "Kim Dae-jungs Briefe und zwei Stühle"
+  },
+  "history-098-roh-moo-hyun": {
+   "rev": "7dc7f7c739",
+   "title": "Roh Moo-hyun und die Abstimmung, die einen Präsidenten stoppte"
+  },
+  "history-099-jeong-ju-yeong": {
+   "rev": "c89839a3c0",
+   "title": "Chung Ju-yung und die Küste, an der Schiffe entstehen sollten"
+  }
+ }
 }
