@@ -3,15 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  var dirs = {"de": "de/", "ja": "ja/", "zh-Hans": "zh-hans/", "zh-Hant": "zh-hant/"};
+  var pick = null;
+  try { pick = localStorage.getItem("lang"); } catch (e) {}
+  if (!pick) {
+    var list = navigator.languages || [navigator.language || ""];
+    for (var i = 0; i < list.length && !pick; i++) {
+      var l = String(list[i]).toLowerCase();
+      if (l.indexOf("en") === 0) pick = "en";
+      else if (l.indexOf("de") === 0) pick = "de";
+      else if (l.indexOf("ja") === 0) pick = "ja";
+      else if (l.indexOf("zh") === 0) pick = /hant|-tw|-hk|-mo/.test(l) ? "zh-Hant" : "zh-Hans";
+    }
+  }
+  if (pick && dirs[pick]) location.replace(dirs[pick] + location.hash);
+})();
+</script>
 <title>Baobei: Learn Korean</title>
-<meta name="description" content="Learn the most common Korean words with pictures, example sentences and spelling, a few at a time. Free for iPhone.">
+<meta name="description" content="Learn the most common Korean words with pictures, example sentences, spelling and short stories, a few at a time. Free for iPhone and iPad.">
 <meta property="og:title" content="Baobei: Learn Korean">
-<meta property="og:description" content="Learn the most common Korean words with pictures, example sentences and spelling, a few at a time.">
+<meta property="og:description" content="Learn the most common Korean words with pictures, example sentences, spelling and short stories, a few at a time. Free for iPhone and iPad.">
 <meta property="og:image" content="https://baobeilanguages.com/img/icon.png">
+<meta property="og:locale" content="en_US">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <meta name="apple-itunes-app" content="app-id=6840520117">
 <link rel="canonical" href="https://baobeilanguages.com/">
+<link rel="alternate" hreflang="en" href="https://baobeilanguages.com/">
+<link rel="alternate" hreflang="de" href="https://baobeilanguages.com/de/">
+<link rel="alternate" hreflang="zh-Hans" href="https://baobeilanguages.com/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://baobeilanguages.com/zh-hant/">
+<link rel="alternate" hreflang="ja" href="https://baobeilanguages.com/ja/">
+<link rel="alternate" hreflang="x-default" href="https://baobeilanguages.com/">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,6 +48,16 @@
     <a href="#support">Support</a>
     <a href="privacy.html">Privacy</a>
   </nav>
+  <details class="lang">
+    <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.95a15.7 15.7 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.9 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.84 2h2.95c.32 1.25.78 2.45 1.38 3.56A8 8 0 0 1 5.1 16zm2.95-8H5.1a8 8 0 0 1 4.33-3.56A15.7 15.7 0 0 0 8.05 8zM12 19.96A14.1 14.1 0 0 1 10.09 16h3.82A14.1 14.1 0 0 1 12 19.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>English</span></summary>
+    <ul>
+      <li><a href="./" lang="en" hreflang="en" data-lang="en" aria-current="true">English</a></li>
+      <li><a href="de/" lang="de" hreflang="de" data-lang="de">Deutsch</a></li>
+      <li><a href="zh-hans/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-Hans">简体中文</a></li>
+      <li><a href="zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li>
+      <li><a href="ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li>
+    </ul>
+  </details>
 </header>
 
 <section class="wrap hero">
@@ -33,19 +68,20 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.77-.41 6.87 1.15 9.12.76 1.1 1.67 2.33 2.86 2.29 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.22.87-1.27 1.23-2.5 1.25-2.57-.03-.01-2.39-.92-2.4-3.65zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.75-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg>
       <span><small>Download on the</small>App Store</span>
     </a>
-    <p class="note">Free for iPhone · No ads · No account needed</p>
+    <p class="note"><span class="nb">Free for iPhone and iPad</span> · <span class="nb">No ads</span> · <span class="nb">Sign‑in optional</span></p>
   </div>
   <img class="art" src="img/baobei.png" alt="Little Bao and Little Bei in hanbok holding a Korean flag">
 </section>
 
 <section class="wrap">
   <div class="shots" aria-label="App screenshots">
-    <img src="img/1_home.jpg" alt="Learn page with carrots for each learning phase">
-    <img src="img/2_picture_match.jpg" alt="Match Korean words to pictures">
-    <img src="img/3_sentence_fill.jpg" alt="Fill in the blank in an example sentence">
-    <img src="img/4_spelling.jpg" alt="Spell the Korean word letter by letter">
-    <img src="img/5_my_korea.jpg" alt="Map of Korea with the regions you have unlocked">
-    <img src="img/6_region_story.jpg" alt="A short Korean story about a region">
+    <img src="img/shots/en/1_channel.jpg" alt="A short Korean story in Baobei Channel, with the meaning of a tapped word" width="600" height="1304" loading="lazy">
+    <img src="img/shots/en/2_home.jpg" alt="Learn page with carrots for each learning phase" width="600" height="1304" loading="lazy">
+    <img src="img/shots/en/3_picture_match.jpg" alt="Match Korean words to pictures" width="600" height="1304" loading="lazy">
+    <img src="img/shots/en/4_sentence.jpg" alt="Fill in the blank in an example sentence" width="600" height="1304" loading="lazy">
+    <img src="img/shots/en/5_spelling.jpg" alt="Spell the Korean word letter by letter" width="600" height="1304" loading="lazy">
+    <img src="img/shots/en/6_streak.jpg" alt="Streak page with the daily goal and a calendar" width="600" height="1304" loading="lazy">
+    <img src="img/shots/en/7_map.jpg" alt="Map of Korea with the regions you have unlocked" width="600" height="1304" loading="lazy">
   </div>
 </section>
 
@@ -60,37 +96,52 @@
     <div class="feature">
       <div class="emoji">🖼️</div>
       <h3>Pictures and sentences</h3>
-      <p>Concrete words come with a picture. Others come with simple example sentences that only use words you already know.</p>
+      <p>Everyday words come with a picture, and every word has three example sentences that use words you already know.</p>
     </div>
     <div class="feature">
       <div class="emoji">✍️</div>
       <h3>Spell it yourself</h3>
-      <p>Build each word from Hangul letters, then hear the whole sentence read aloud.</p>
+      <p>Build each word from Hangeul letters, then hear the whole sentence read aloud.</p>
     </div>
     <div class="feature">
       <div class="emoji">🔁</div>
       <h3>Reviews at the right time</h3>
-      <p>Words come back after 1, 2, 4, 7 days and up to 90 days, just before you would forget them.</p>
+      <p>Words come back after 1, 2, 4 and 7 days and up to 90 days, just before you would forget them.</p>
     </div>
     <div class="feature">
-      <div class="emoji">🔥</div>
-      <h3>Keep your streak</h3>
-      <p>See every day you practiced on a calendar, with rings that show how long you studied.</p>
+      <div class="emoji">📚</div>
+      <h3>Stories at your level</h3>
+      <p>More than 150 short Korean stories, written for each level. Tap any word to hear it and see what it means.</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">🐰</div>
+      <h3>Daily goal and streak</h3>
+      <p>Set a daily goal and watch the rabbit badge fill up as you practice. A calendar and a chart show your practice time.</p>
     </div>
     <div class="feature">
       <div class="emoji">🗺️</div>
       <h3>Unlock Korea</h3>
       <p>Spend the coins you earn on land across Korea and read short stories about each place.</p>
     </div>
+    <div class="feature">
+      <div class="emoji">🔤</div>
+      <h3>Start from Hangeul</h3>
+      <p>Hangeul lessons and an alphabet chart with sound. Already know some Korean? A short level test lets you skip ahead.</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">📱</div>
+      <h3>Your language, your devices</h3>
+      <p>Use the app in English, German, Japanese or Chinese. Sign in with Apple or Google to sync between iPhone and iPad, if you like.</p>
+    </div>
   </div>
 </section>
 
 <section class="wrap section faq" id="support">
   <h2>Support</h2>
-  <p>Found a bug, have an idea, or need help? Email <a href="mailto:support@baobeilanguages.com">support@baobeilanguages.com</a>. You can also use <em>Profile → Send Feedback</em> in the app, which adds your app and iOS version automatically.</p>
+  <p>Found a bug, have an idea, or need help? Email <a href="mailto:support@baobeilanguages.com">support@baobeilanguages.com</a>. You can also use <em>Send Feedback</em> in the app’s Settings (the gear at the top right of Profile), which adds your app and iOS version automatically.</p>
   <details>
     <summary>Where is my progress saved?</summary>
-    <p>Only on your iPhone. If you delete the app, your progress is deleted too.</p>
+    <p>On your device. If you sign in with Apple or Google under <em>Settings → Sync progress</em>, your progress is also saved online and stays the same on your iPhone and iPad. Without signing in, deleting the app deletes your progress.</p>
   </details>
   <details>
     <summary>I already know some Korean. Do I have to start at Level 1?</summary>
@@ -98,15 +149,23 @@
   </details>
   <details>
     <summary>Why are there no words to review right now?</summary>
-    <p>Each word comes back for review when it is due. The Review tab shows when the next words are ready. Until then you can keep learning new words, or practice all your review words without coins.</p>
+    <p>Each word comes back for review when it is due. The Review tab shows when the next words are ready. Until then you can keep learning new words.</p>
+  </details>
+  <details>
+    <summary>How do I change the app’s language?</summary>
+    <p>Go to <em>Settings → Language</em>. Settings is the gear at the top right of Profile. By default the app follows your device’s language.</p>
   </details>
   <details>
     <summary>How do I start over?</summary>
-    <p>Go to <em>Profile → Reset all progress</em>. This cannot be undone.</p>
+    <p>Go to <em>Settings → Reset all progress</em>. If you are signed in, this also resets your progress on your other devices. This cannot be undone.</p>
+  </details>
+  <details>
+    <summary>How do I delete my account?</summary>
+    <p>Go to <em>Settings → Sync progress → Delete account</em>. Your account and the online copy of your progress are deleted right away.</p>
   </details>
   <details>
     <summary>Does Baobei collect my data?</summary>
-    <p>No. There are no accounts, ads or tracking. Read the <a href="privacy.html">privacy policy</a>.</p>
+    <p>There are no ads, no analytics and no tracking. Signing in is optional; if you sign in, your progress is stored online so it can sync. Read the <a href="privacy.html">privacy policy</a>.</p>
   </details>
 </section>
 
@@ -117,5 +176,16 @@
     <a href="mailto:support@baobeilanguages.com">Contact</a>
   </div>
 </footer>
+<script>
+document.querySelectorAll("[data-lang]").forEach(function (a) {
+  a.addEventListener("click", function () {
+    try { localStorage.setItem("lang", a.getAttribute("data-lang")); } catch (e) {}
+  });
+});
+document.addEventListener("click", function (e) {
+  var m = document.querySelector(".lang[open]");
+  if (m && !m.contains(e.target)) m.removeAttribute("open");
+});
+</script>
 </body>
 </html>

@@ -5,11 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Baobei Privacy Policy</title>
 <link rel="canonical" href="https://baobeilanguages.com/privacy.html">
+<link rel="alternate" hreflang="en" href="https://baobeilanguages.com/privacy.html">
+<link rel="alternate" hreflang="de" href="https://baobeilanguages.com/de/privacy.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://baobeilanguages.com/zh-hans/privacy.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://baobeilanguages.com/zh-hant/privacy.html">
+<link rel="alternate" hreflang="ja" href="https://baobeilanguages.com/ja/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://baobeilanguages.com/privacy.html">
+<link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="wrap top">
+  <img src="img/icon.png" alt="">
+  <a class="home" href="./">Baobei: Learn Korean</a>
+  <details class="lang">
+    <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.95a15.7 15.7 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.9 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.84 2h2.95c.32 1.25.78 2.45 1.38 3.56A8 8 0 0 1 5.1 16zm2.95-8H5.1a8 8 0 0 1 4.33-3.56A15.7 15.7 0 0 0 8.05 8zM12 19.96A14.1 14.1 0 0 1 10.09 16h3.82A14.1 14.1 0 0 1 12 19.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>English</span></summary>
+    <ul>
+      <li><a href="privacy.html" lang="en" hreflang="en" data-lang="en" aria-current="true">English</a></li>
+      <li><a href="de/privacy.html" lang="de" hreflang="de" data-lang="de">Deutsch</a></li>
+      <li><a href="zh-hans/privacy.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-Hans">简体中文</a></li>
+      <li><a href="zh-hant/privacy.html" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li>
+      <li><a href="ja/privacy.html" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li>
+    </ul>
+  </details>
+</header>
 <main>
-  <p class="back"><a href="./">Baobei: Learn Korean</a></p>
   <h1>Privacy Policy</h1>
   <p class="date">Effective date: December 10, 2026</p>
 
@@ -62,5 +82,16 @@
   <h2>Contact</h2>
   <p>Questions about privacy? Email <a href="mailto:support@baobeilanguages.com">support@baobeilanguages.com</a>.</p>
 </main>
+<script>
+document.querySelectorAll("[data-lang]").forEach(function (a) {
+  a.addEventListener("click", function () {
+    try { localStorage.setItem("lang", a.getAttribute("data-lang")); } catch (e) {}
+  });
+});
+document.addEventListener("click", function (e) {
+  var m = document.querySelector(".lang[open]");
+  if (m && !m.contains(e.target)) m.removeAttribute("open");
+});
+</script>
 </body>
 </html>
