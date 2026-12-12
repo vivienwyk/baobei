@@ -2428,7 +2428,7 @@
     "politics",
     "early kingdoms"
    ],
-   "rev": "ae33cde4f2",
+   "rev": "19c15a2222",
    "file": "books/history-102-three-kingdoms.json"
   },
   {
@@ -2444,7 +2444,7 @@
     "diplomacy",
     "early kingdoms"
    ],
-   "rev": "714e5d51e7",
+   "rev": "3dd6cd0fe7",
    "file": "books/history-103-silla-balhae.json"
   },
   {
@@ -2460,7 +2460,7 @@
     "politics",
     "Goryeo"
    ],
-   "rev": "f784c17e03",
+   "rev": "1a04ca437c",
    "file": "books/history-104-goryeo-begins.json"
   },
   {
@@ -2476,7 +2476,7 @@
     "money",
     "Goryeo"
    ],
-   "rev": "07713ffec1",
+   "rev": "285cf6f574",
    "file": "books/history-105-goryeo-trade.json"
   },
   {
@@ -2492,7 +2492,7 @@
     "war",
     "Goryeo"
    ],
-   "rev": "3487c0b211",
+   "rev": "677bd5b955",
    "file": "books/history-106-goryeo-and-mongols.json"
   },
   {
@@ -2508,7 +2508,7 @@
     "writing",
     "Joseon"
    ],
-   "rev": "18334582f2",
+   "rev": "8d9e59f76c",
    "file": "books/history-107-joseon-and-hangeul.json"
   },
   {
@@ -2524,7 +2524,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "97adc3be63",
+   "rev": "7332c97855",
    "file": "books/history-108-joseon-status.json"
   },
   {
@@ -2540,7 +2540,7 @@
     "diplomacy",
     "Joseon"
    ],
-   "rev": "322f7126fa",
+   "rev": "abeeb2a584",
    "file": "books/history-109-joseon-between-wars.json"
   },
   {
@@ -2556,7 +2556,7 @@
     "money",
     "Joseon"
    ],
-   "rev": "effbe92c17",
+   "rev": "9cfde8303d",
    "file": "books/history-110-joseon-fields-and-markets.json"
   },
   {
@@ -2572,7 +2572,7 @@
     "science",
     "Joseon"
    ],
-   "rev": "4c4a6bac92",
+   "rev": "6c83bfcb05",
    "file": "books/history-111-joseon-home-and-table.json"
   },
   {
@@ -2588,7 +2588,7 @@
     "diplomacy",
     "Joseon"
    ],
-   "rev": "61a699dff7",
+   "rev": "f12092f67d",
    "file": "books/history-112-joseon-opens-ports.json"
   },
   {
@@ -2604,7 +2604,7 @@
     "politics",
     "modern"
    ],
-   "rev": "81d4914cc1",
+   "rev": "2b8abb9350",
    "file": "books/history-113-korean-empire.json"
   },
   {
@@ -2620,7 +2620,7 @@
     "politics",
     "modern"
    ],
-   "rev": "3b132f7897",
+   "rev": "d3042a835b",
    "file": "books/history-114-colonial-korea.json"
   },
   {
@@ -2636,7 +2636,7 @@
     "war",
     "modern"
    ],
-   "rev": "1014b2f552",
+   "rev": "2b19b45abe",
    "file": "books/history-115-liberation-and-division.json"
   },
   {
@@ -2652,7 +2652,7 @@
     "money",
     "modern"
    ],
-   "rev": "cf2c6cf374",
+   "rev": "3b4533bef6",
    "file": "books/history-116-factories-and-exports.json"
   },
   {
@@ -2668,7 +2668,7 @@
     "politics",
     "modern"
    ],
-   "rev": "6f44b0f44a",
+   "rev": "eaa9858192",
    "file": "books/history-117-from-april-to-june.json"
   },
   {
@@ -2684,7 +2684,7 @@
     "science",
     "modern"
    ],
-   "rev": "0e1acd4ebc",
+   "rev": "17879db997",
    "file": "books/history-118-apartment-kitchens.json"
   },
   {
@@ -2700,7 +2700,7 @@
     "diplomacy",
     "modern"
    ],
-   "rev": "834db575ff",
+   "rev": "54458af36b",
    "file": "books/history-119-south-korea-world.json"
   }
  ]
