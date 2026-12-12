@@ -2702,6 +2702,326 @@
    ],
    "rev": "54458af36b",
    "file": "books/history-119-south-korea-world.json"
+  },
+  {
+   "id": "village-001",
+   "title": "같은 책 두 권",
+   "titleEn": "Two Copies of the Same Book",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "📕",
+   "tags": [
+    "village",
+    "funny",
+    "family"
+   ],
+   "rev": "a6c82bc51d",
+   "file": "books/village-001.json"
+  },
+  {
+   "id": "village-002",
+   "title": "먼저 들은 이야기",
+   "titleEn": "The First Audience",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "👏",
+   "tags": [
+    "village",
+    "funny",
+    "friends"
+   ],
+   "rev": "1bfa675c29",
+   "file": "books/village-002.json"
+  },
+  {
+   "id": "village-003",
+   "title": "없어진 그릇 한 개",
+   "titleEn": "The Missing Dish",
+   "level": 3,
+   "vocab": 900,
+   "price": 30,
+   "emoji": "🥣",
+   "tags": [
+    "village",
+    "funny",
+    "work"
+   ],
+   "rev": "3ea7fda67b",
+   "file": "books/village-003.json"
+  },
+  {
+   "id": "village-004",
+   "title": "책 대신 나온 빵",
+   "titleEn": "Bread in the Book Bag",
+   "level": 4,
+   "vocab": 1200,
+   "price": 40,
+   "emoji": "🥖",
+   "tags": [
+    "village",
+    "funny",
+    "friends"
+   ],
+   "rev": "e0cd25a985",
+   "file": "books/village-004.json"
+  },
+  {
+   "id": "village-005",
+   "title": "받는 이름이 없는 편지",
+   "titleEn": "The Letter with No Name",
+   "level": 5,
+   "vocab": 1500,
+   "price": 50,
+   "emoji": "✉️",
+   "tags": [
+    "village",
+    "friends",
+    "work"
+   ],
+   "rev": "16bf5d8898",
+   "file": "books/village-005.json"
+  },
+  {
+   "id": "village-006",
+   "title": "한쪽만 온 소리",
+   "titleEn": "The Sound from One Side",
+   "level": 6,
+   "vocab": 1800,
+   "price": 60,
+   "emoji": "🔔",
+   "tags": [
+    "village",
+    "funny",
+    "friends"
+   ],
+   "rev": "c2e1bd3ac3",
+   "file": "books/village-006.json"
+  },
+  {
+   "id": "village-007",
+   "title": "베이의 앞치마",
+   "titleEn": "Bei's Apron",
+   "level": 7,
+   "vocab": 2100,
+   "price": 70,
+   "emoji": "🧵",
+   "tags": [
+    "village",
+    "funny",
+    "work"
+   ],
+   "rev": "a6f3012b1c",
+   "file": "books/village-007.json"
+  },
+  {
+   "id": "village-008",
+   "title": "내 자전거야",
+   "titleEn": "It's My Bicycle",
+   "level": 8,
+   "vocab": 2400,
+   "price": 80,
+   "emoji": "🚲",
+   "tags": [
+    "village",
+    "friends",
+    "work"
+   ],
+   "rev": "9df9958b1d",
+   "file": "books/village-008.json"
+  },
+  {
+   "id": "village-009",
+   "title": "바오의 매운 점심",
+   "titleEn": "Bao's Spicy Lunch",
+   "level": 9,
+   "vocab": 2700,
+   "price": 90,
+   "emoji": "🌶️",
+   "tags": [
+    "village",
+    "friends",
+    "work"
+   ],
+   "rev": "0f84f39b00",
+   "file": "books/village-009.json"
+  },
+  {
+   "id": "village-010",
+   "title": "그림을 사러 온 가게 주인",
+   "titleEn": "The Shopkeeper Who Came for the Picture",
+   "level": 10,
+   "vocab": 3000,
+   "price": 100,
+   "emoji": "🖼️",
+   "tags": [
+    "village",
+    "work",
+    "friends"
+   ],
+   "rev": "f5759511a4",
+   "file": "books/village-010.json"
+  },
+  {
+   "id": "village-011",
+   "title": "한 자리만 남은 배",
+   "titleEn": "The Last Seat on the Boat",
+   "level": 11,
+   "vocab": 3300,
+   "price": 110,
+   "emoji": "⛵",
+   "tags": [
+    "village",
+    "family",
+    "friends"
+   ],
+   "rev": "2dd48e3ddb",
+   "file": "books/village-011.json"
+  },
+  {
+   "id": "village-012",
+   "title": "낮아진 탑",
+   "titleEn": "The Tower That Got Shorter",
+   "level": 12,
+   "vocab": 3600,
+   "price": 120,
+   "emoji": "🏗️",
+   "tags": [
+    "village",
+    "work",
+    "friends"
+   ],
+   "rev": "fd32226923",
+   "file": "books/village-012.json"
+  },
+  {
+   "id": "village-013",
+   "title": "내가 보여 줄 장면",
+   "titleEn": "The Clip Jiho Chose",
+   "level": 13,
+   "vocab": 3900,
+   "price": 130,
+   "emoji": "🎥",
+   "tags": [
+    "village",
+    "friends",
+    "work"
+   ],
+   "rev": "d0ec26ce31",
+   "file": "books/village-013.json"
+  },
+  {
+   "id": "village-014",
+   "title": "섞인 두 목소리",
+   "titleEn": "Two Voices on the Same Recording",
+   "level": 14,
+   "vocab": 4200,
+   "price": 140,
+   "emoji": "🎙️",
+   "tags": [
+    "village",
+    "funny",
+    "friends"
+   ],
+   "rev": "6ceae3640a",
+   "file": "books/village-014.json"
+  },
+  {
+   "id": "village-015",
+   "title": "왜 내 손님을 막았어",
+   "titleEn": "Why Did You Stop My Customers?",
+   "level": 15,
+   "vocab": 4500,
+   "price": 150,
+   "emoji": "🧵",
+   "tags": [
+    "village",
+    "family",
+    "work"
+   ],
+   "rev": "5d15c8db23",
+   "file": "books/village-015.json"
+  },
+  {
+   "id": "village-016",
+   "title": "먼저 도착한 바오가 멈춘 곳",
+   "titleEn": "Where Bao Stopped Before the Finish",
+   "level": 16,
+   "vocab": 4800,
+   "price": 160,
+   "emoji": "🏃",
+   "tags": [
+    "village",
+    "friends",
+    "funny"
+   ],
+   "rev": "490cb6f4bf",
+   "file": "books/village-016.json"
+  },
+  {
+   "id": "village-017",
+   "title": "파란 비옷을 입은 토끼",
+   "titleEn": "The Rabbit in the Blue Raincoat",
+   "level": 17,
+   "vocab": 5100,
+   "price": 170,
+   "emoji": "🌧️",
+   "tags": [
+    "village",
+    "funny",
+    "friends"
+   ],
+   "rev": "79b5ff8cea",
+   "file": "books/village-017.json"
+  },
+  {
+   "id": "village-018",
+   "title": "땅 위에 아무것도 없는 화분",
+   "titleEn": "The Pot That Looked Empty",
+   "level": 18,
+   "vocab": 5400,
+   "price": 180,
+   "emoji": "🌱",
+   "tags": [
+    "village",
+    "friends",
+    "work"
+   ],
+   "rev": "f6b9379093",
+   "file": "books/village-018.json"
+  },
+  {
+   "id": "village-019",
+   "title": "혼자서는 옮길 수 없는 상",
+   "titleEn": "The Table Nobody Could Move Alone",
+   "level": 19,
+   "vocab": 5700,
+   "price": 190,
+   "emoji": "🪑",
+   "tags": [
+    "village",
+    "family",
+    "friends"
+   ],
+   "rev": "869fef33b6",
+   "file": "books/village-019.json"
+  },
+  {
+   "id": "village-020",
+   "title": "사라진 줄의 끝에서",
+   "titleEn": "At the End of the Missing Line",
+   "level": 20,
+   "vocab": 6000,
+   "price": 200,
+   "emoji": "🏮",
+   "tags": [
+    "village",
+    "friends",
+    "work"
+   ],
+   "rev": "7179fd5d6c",
+   "file": "books/village-020.json"
   }
  ]
 }
