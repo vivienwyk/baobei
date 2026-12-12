@@ -222,7 +222,7 @@
     "nature",
     "travel"
    ],
-   "rev": "44dfabcef7",
+   "rev": "f167ea1c1a",
    "file": "books/grandmas-village.json"
   },
   {
@@ -350,7 +350,7 @@
     "community",
     "courage"
    ],
-   "rev": "2ced467306",
+   "rev": "fef88abaac",
    "file": "books/kids-who-protect-the-tree.json"
   },
   {
@@ -556,7 +556,7 @@
     "technology",
     "friends"
    ],
-   "rev": "5d4b9646c7",
+   "rev": "8757f4a50a",
    "file": "books/beis-bitcoin-story.json"
   },
   {
@@ -572,7 +572,7 @@
     "technology",
     "problem solving"
    ],
-   "rev": "e4f0cb5143",
+   "rev": "c6188c7fe4",
    "file": "books/how-ai-answers.json"
   },
   {
@@ -684,7 +684,7 @@
     "dreams",
     "work"
    ],
-   "rev": "6dea2fd512",
+   "rev": "5a974856b0",
    "file": "books/two-job-lists.json"
   },
   {
@@ -700,7 +700,7 @@
     "politics",
     "modern"
    ],
-   "rev": "c829698024",
+   "rev": "e6318ea534",
    "file": "books/three-presidential-headlines.json"
   },
   {
@@ -764,7 +764,7 @@
     "family",
     "work"
    ],
-   "rev": "5c69a73d24",
+   "rev": "12304ce73f",
    "file": "books/three-kinds-of-retirement-money.json"
   },
   {
@@ -844,7 +844,7 @@
     "travel",
     "early kingdoms"
    ],
-   "rev": "a803e934d9",
+   "rev": "7efd35855c",
    "file": "books/history-033-hyecho.json"
   },
   {
@@ -940,7 +940,7 @@
     "myths",
     "early kingdoms"
    ],
-   "rev": "b0754da76d",
+   "rev": "d2cd521b2e",
    "file": "books/history-006-dangun.json"
   },
   {
@@ -1084,7 +1084,7 @@
     "war",
     "early kingdoms"
    ],
-   "rev": "31258219b4",
+   "rev": "88d48dba36",
    "file": "books/history-020-jinheung.json"
   },
   {
@@ -1116,7 +1116,7 @@
     "books",
     "Goryeo"
    ],
-   "rev": "33db9241ae",
+   "rev": "13825281aa",
    "file": "books/history-043-iryeon.json"
   },
   {
@@ -1132,7 +1132,7 @@
     "war",
     "early kingdoms"
    ],
-   "rev": "8f720cb6bd",
+   "rev": "1e8b2dad08",
    "file": "books/history-017-eulji.json"
   },
   {
@@ -1228,7 +1228,7 @@
     "war",
     "early kingdoms"
    ],
-   "rev": "70e63f4af0",
+   "rev": "12b080ad28",
    "file": "books/history-023-munmu.json"
   },
   {
@@ -1244,7 +1244,7 @@
     "religion",
     "early kingdoms"
    ],
-   "rev": "44b3d16548",
+   "rev": "e45b6abc33",
    "file": "books/history-026-wonhyo.json"
   },
   {
@@ -1372,7 +1372,7 @@
     "politics",
     "early kingdoms"
    ],
-   "rev": "f1e09a9156",
+   "rev": "1139f5e937",
    "file": "books/history-035-balhae-mun.json"
   },
   {
@@ -1404,7 +1404,7 @@
     "diplomacy",
     "Goryeo"
    ],
-   "rev": "8552fcb6af",
+   "rev": "8195e63e3f",
    "file": "books/history-037-seo-hui.json"
   },
   {
@@ -1420,7 +1420,7 @@
     "war",
     "Goryeo"
    ],
-   "rev": "723c206843",
+   "rev": "0062022694",
    "file": "books/history-038-gang-gam-chan.json"
   },
   {
@@ -1452,7 +1452,7 @@
     "politics",
     "Goryeo"
    ],
-   "rev": "7a4f845d6d",
+   "rev": "6db1045c02",
    "file": "books/history-041-myo-cheong.json"
   },
   {
@@ -1468,7 +1468,7 @@
     "religion",
     "Goryeo"
    ],
-   "rev": "c4d7b0cc54",
+   "rev": "2a1027b4d9",
    "file": "books/history-042-jinul.json"
   },
   {
@@ -1500,7 +1500,7 @@
     "war",
     "Goryeo"
    ],
-   "rev": "0fbc39ad65",
+   "rev": "31085aedd2",
    "file": "books/history-045-choe-yeong.json"
   },
   {
@@ -1516,7 +1516,7 @@
     "writing",
     "Goryeo"
    ],
-   "rev": "36f99cfc9f",
+   "rev": "5a7ad8f595",
    "file": "books/history-046-jeong-mong-ju.json"
   },
   {
@@ -1532,7 +1532,7 @@
     "science",
     "Goryeo"
    ],
-   "rev": "2418a31b66",
+   "rev": "eb68736d16",
    "file": "books/history-047-choe-mu-seon.json"
   },
   {
@@ -1548,7 +1548,7 @@
     "science",
     "Goryeo"
    ],
-   "rev": "bcc2553416",
+   "rev": "be1985e724",
    "file": "books/history-048-mun-ik-jeom.json"
   },
   {
@@ -1564,7 +1564,7 @@
     "politics",
     "Goryeo"
    ],
-   "rev": "3623576c12",
+   "rev": "5523af78ee",
    "file": "books/history-049-manjeok.json"
   },
   {
@@ -1580,7 +1580,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "993d5d7982",
+   "rev": "d872e82bca",
    "file": "books/history-050-yi-seong-gye.json"
   },
   {
@@ -1596,7 +1596,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "2ba4da5d0e",
+   "rev": "71675af7d1",
    "file": "books/history-051-jeong-do-jeon.json"
   },
   {
@@ -1612,7 +1612,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "1b85019777",
+   "rev": "7e7f4e2e74",
    "file": "books/history-052-yi-bang-won.json"
   },
   {
@@ -1628,7 +1628,7 @@
     "money",
     "Joseon"
    ],
-   "rev": "7f08b57dfe",
+   "rev": "6b0d36ee9a",
    "file": "books/history-053-hwang-hui.json"
   },
   {
@@ -1644,7 +1644,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "8cc8ae983b",
+   "rev": "8e6c088673",
    "file": "books/history-054-sejo.json"
   },
   {
@@ -1660,7 +1660,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "83f35b6f6f",
+   "rev": "8a5601df59",
    "file": "books/history-055-danjong.json"
   },
   {
@@ -1676,7 +1676,7 @@
     "writing",
     "Joseon"
    ],
-   "rev": "e5fc7d7845",
+   "rev": "c827159136",
    "file": "books/history-056-seong-sam-mun.json"
   },
   {
@@ -1692,7 +1692,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "4c01accfe1",
+   "rev": "00bcb010b2",
    "file": "books/history-057-yeonsan.json"
   },
   {
@@ -1708,7 +1708,7 @@
     "school",
     "Joseon"
    ],
-   "rev": "1ce8a6be1b",
+   "rev": "d302baa4f2",
    "file": "books/history-058-jo-gwang-jo.json"
   },
   {
@@ -1724,7 +1724,7 @@
     "books",
     "Joseon"
    ],
-   "rev": "1d1a87d748",
+   "rev": "40cf211a1d",
    "file": "books/history-059-yi-hwang.json"
   },
   {
@@ -1740,7 +1740,7 @@
     "books",
     "Joseon"
    ],
-   "rev": "0004d5d70f",
+   "rev": "c1ca60c0fb",
    "file": "books/history-060-yi-i.json"
   },
   {
@@ -1756,7 +1756,7 @@
     "books",
     "Joseon"
    ],
-   "rev": "d15730b68f",
+   "rev": "6e0c94bf0d",
    "file": "books/history-062-ryu-seong-ryong.json"
   },
   {
@@ -1772,7 +1772,7 @@
     "war",
     "Joseon"
    ],
-   "rev": "4173ffa0f8",
+   "rev": "7945f426df",
    "file": "books/history-063-gwak-jae-u.json"
   },
   {
@@ -1788,7 +1788,7 @@
     "diplomacy",
     "Joseon"
    ],
-   "rev": "7fbec86a0a",
+   "rev": "8a2fbf3010",
    "file": "books/history-064-gwanghae.json"
   },
   {
@@ -1804,7 +1804,7 @@
     "writing",
     "Joseon"
    ],
-   "rev": "0114482247",
+   "rev": "dadf595067",
    "file": "books/history-065-hwang-jini.json"
   },
   {
@@ -1820,7 +1820,7 @@
     "money",
     "Joseon"
    ],
-   "rev": "cb074ca142",
+   "rev": "5edd1098ad",
    "file": "books/history-066-yeongjo.json"
   },
   {
@@ -1836,7 +1836,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "b4fab43c5c",
+   "rev": "959500c19b",
    "file": "books/history-067-jeongjo.json"
   },
   {
@@ -1852,7 +1852,7 @@
     "books",
     "Joseon"
    ],
-   "rev": "e85b2e92e6",
+   "rev": "83ec23e8a7",
    "file": "books/history-068-jeong-yak-yong.json"
   },
   {
@@ -1868,7 +1868,7 @@
     "writing",
     "Joseon"
    ],
-   "rev": "088ee44695",
+   "rev": "9861a6921e",
    "file": "books/history-069-heo-nanseolheon.json"
   },
   {
@@ -1884,7 +1884,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "40f9aef87f",
+   "rev": "db3e0fd1cd",
    "file": "books/history-071-daewongun.json"
   },
   {
@@ -1900,7 +1900,7 @@
     "politics",
     "modern"
    ],
-   "rev": "32d0f58c29",
+   "rev": "e1c3839ee4",
    "file": "books/history-072-gojong.json"
   },
   {
@@ -1916,7 +1916,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "09d8d9ecc9",
+   "rev": "703036a306",
    "file": "books/history-073-myeongseong.json"
   },
   {
@@ -1932,7 +1932,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "c0585b1845",
+   "rev": "948ed971a3",
    "file": "books/history-074-jeon-bong-jun.json"
   },
   {
@@ -1948,7 +1948,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "66488e9877",
+   "rev": "0147658dce",
    "file": "books/history-075-kim-ok-gyun.json"
   },
   {
@@ -1964,7 +1964,7 @@
     "writing",
     "modern"
    ],
-   "rev": "a1e6c6dbb6",
+   "rev": "79becc82cb",
    "file": "books/history-076-seo-jae-pil.json"
   },
   {
@@ -1980,7 +1980,7 @@
     "politics",
     "modern"
    ],
-   "rev": "cbc83c91d7",
+   "rev": "519ca1121b",
    "file": "books/history-077-choe-ik-hyeon.json"
   },
   {
@@ -1996,7 +1996,7 @@
     "diplomacy",
     "modern"
    ],
-   "rev": "260d202b41",
+   "rev": "cc8b6246ce",
    "file": "books/history-078-min-yeong-hwan.json"
   },
   {
@@ -2012,7 +2012,7 @@
     "diplomacy",
     "modern"
    ],
-   "rev": "1de0171e26",
+   "rev": "bd7e5de8bb",
    "file": "books/history-079-yi-jun.json"
   },
   {
@@ -2028,7 +2028,7 @@
     "science",
     "Joseon"
    ],
-   "rev": "b337394e84",
+   "rev": "318dacb258",
    "file": "books/history-080-kim-jeong-ho.json"
   },
   {
@@ -2044,7 +2044,7 @@
     "books",
     "modern"
    ],
-   "rev": "34ddc9ae21",
+   "rev": "a10f2e5986",
    "file": "books/history-087-park-eun-sik.json"
   },
   {
@@ -2060,7 +2060,7 @@
     "politics",
     "modern"
    ],
-   "rev": "5d7e2ae9b3",
+   "rev": "6079a98943",
    "file": "books/history-088-son-byeong-hui.json"
   },
   {
@@ -2076,7 +2076,7 @@
     "writing",
     "modern"
    ],
-   "rev": "7c3d160ddb",
+   "rev": "a1103e1364",
    "file": "books/history-089-han-yong-un.json"
   },
   {
@@ -2092,7 +2092,7 @@
     "politics",
     "modern"
    ],
-   "rev": "aba8791208",
+   "rev": "30540a0d90",
    "file": "books/history-003-an-jung-geun.json"
   },
   {
@@ -2108,7 +2108,7 @@
     "politics",
     "modern"
    ],
-   "rev": "f84ddf9393",
+   "rev": "53efe3d939",
    "file": "books/history-004-yu-gwan-sun.json"
   },
   {
@@ -2124,7 +2124,7 @@
     "politics",
     "modern"
    ],
-   "rev": "80be940de2",
+   "rev": "1bebd09d6a",
    "file": "books/history-005-kim-gu.json"
   },
   {
@@ -2140,7 +2140,7 @@
     "politics",
     "modern"
    ],
-   "rev": "422d71dfb0",
+   "rev": "4f39ee458d",
    "file": "books/history-081-an-chang-ho.json"
   },
   {
@@ -2156,7 +2156,7 @@
     "writing",
     "modern"
    ],
-   "rev": "4ff195bc4c",
+   "rev": "1fe0c3008f",
    "file": "books/history-090-yun-dong-ju.json"
   },
   {
@@ -2172,7 +2172,7 @@
     "politics",
     "modern"
    ],
-   "rev": "f3ad07bb55",
+   "rev": "2dea77f85a",
    "file": "books/history-082-yun-bong-gil.json"
   },
   {
@@ -2188,7 +2188,7 @@
     "politics",
     "modern"
    ],
-   "rev": "34dc05a5c1",
+   "rev": "e79addf5e6",
    "file": "books/history-083-yi-bong-chang.json"
   },
   {
@@ -2204,7 +2204,7 @@
     "war",
     "modern"
    ],
-   "rev": "60c69d38ae",
+   "rev": "617afe4452",
    "file": "books/history-084-hong-beom-do.json"
   },
   {
@@ -2220,7 +2220,7 @@
     "war",
     "modern"
    ],
-   "rev": "d57b0d3b1d",
+   "rev": "6d28c31010",
    "file": "books/history-085-kim-jwa-jin.json"
   },
   {
@@ -2236,7 +2236,7 @@
     "writing",
     "modern"
    ],
-   "rev": "26e109d0df",
+   "rev": "3f30baf58b",
    "file": "books/history-086-sin-chae-ho.json"
   },
   {
@@ -2252,7 +2252,7 @@
     "politics",
     "modern"
    ],
-   "rev": "1a6706ac75",
+   "rev": "1867906904",
    "file": "books/history-091-yeo-un-hyeong.json"
   },
   {
@@ -2268,7 +2268,7 @@
     "school",
     "modern"
    ],
-   "rev": "5d795ab4b7",
+   "rev": "6c37a2101e",
    "file": "books/history-092-kim-maria.json"
   },
   {
@@ -2284,7 +2284,7 @@
     "school",
     "modern"
    ],
-   "rev": "2d414a5975",
+   "rev": "c9016e25e3",
    "file": "books/history-093-yi-hoe-yeong.json"
   },
   {
@@ -2300,7 +2300,7 @@
     "politics",
     "modern"
    ],
-   "rev": "8abf048dad",
+   "rev": "a2167620f0",
    "file": "books/history-094-yi-seung-man.json"
   },
   {
@@ -2316,7 +2316,7 @@
     "politics",
     "modern"
    ],
-   "rev": "477263fdeb",
+   "rev": "625f31584f",
    "file": "books/history-100-jeon-tae-il.json"
   },
   {
@@ -2332,7 +2332,7 @@
     "politics",
     "modern"
    ],
-   "rev": "7b21d279f9",
+   "rev": "e82eff068d",
    "file": "books/history-095-park-chung-hee.json"
   },
   {
@@ -2348,7 +2348,7 @@
     "politics",
     "modern"
    ],
-   "rev": "66379e0312",
+   "rev": "c2bfcd83d1",
    "file": "books/history-096-chun-doo-hwan.json"
   },
   {
@@ -2364,7 +2364,7 @@
     "politics",
     "modern"
    ],
-   "rev": "a6770bf68f",
+   "rev": "7c09202f1a",
    "file": "books/history-097-kim-dae-jung.json"
   },
   {
@@ -2380,7 +2380,7 @@
     "politics",
     "modern"
    ],
-   "rev": "61f772cf3f",
+   "rev": "036b0247bd",
    "file": "books/history-098-roh-moo-hyun.json"
   },
   {
@@ -2396,7 +2396,7 @@
     "money",
     "modern"
    ],
-   "rev": "427781b399",
+   "rev": "c95e9b1b2b",
    "file": "books/history-099-jeong-ju-yeong.json"
   },
   {
