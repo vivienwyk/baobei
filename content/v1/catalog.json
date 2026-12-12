@@ -2398,6 +2398,310 @@
    ],
    "rev": "427781b399",
    "file": "books/history-099-jeong-ju-yeong.json"
+  },
+  {
+   "id": "history-101-era-map",
+   "title": "신라에서 조선까지",
+   "titleEn": "From Silla to Joseon",
+   "level": 1,
+   "vocab": 300,
+   "price": 10,
+   "emoji": "🗺️",
+   "tags": [
+    "history",
+    "politics",
+    "early kingdoms"
+   ],
+   "rev": "126cdad899",
+   "file": "books/history-101-era-map.json"
+  },
+  {
+   "id": "history-102-three-kingdoms",
+   "title": "고구려, 백제, 신라",
+   "titleEn": "Goguryeo, Baekje, and Silla",
+   "level": 2,
+   "vocab": 600,
+   "price": 20,
+   "emoji": "🏰",
+   "tags": [
+    "history",
+    "politics",
+    "early kingdoms"
+   ],
+   "rev": "ae33cde4f2",
+   "file": "books/history-102-three-kingdoms.json"
+  },
+  {
+   "id": "history-103-silla-balhae",
+   "title": "남쪽의 신라, 북쪽의 발해",
+   "titleEn": "Silla in the South, Balhae in the North",
+   "level": 3,
+   "vocab": 900,
+   "price": 30,
+   "emoji": "🧭",
+   "tags": [
+    "history",
+    "diplomacy",
+    "early kingdoms"
+   ],
+   "rev": "714e5d51e7",
+   "file": "books/history-103-silla-balhae.json"
+  },
+  {
+   "id": "history-104-goryeo-begins",
+   "title": "신라에서 고려로",
+   "titleEn": "From Silla to Goryeo",
+   "level": 4,
+   "vocab": 1200,
+   "price": 40,
+   "emoji": "🏯",
+   "tags": [
+    "history",
+    "politics",
+    "Goryeo"
+   ],
+   "rev": "f784c17e03",
+   "file": "books/history-104-goryeo-begins.json"
+  },
+  {
+   "id": "history-105-goryeo-trade",
+   "title": "개경으로 온 배와 그릇",
+   "titleEn": "Ships and Ceramics in Goryeo",
+   "level": 5,
+   "vocab": 1500,
+   "price": 50,
+   "emoji": "⛵",
+   "tags": [
+    "history",
+    "money",
+    "Goryeo"
+   ],
+   "rev": "07713ffec1",
+   "file": "books/history-105-goryeo-trade.json"
+  },
+  {
+   "id": "history-106-goryeo-and-mongols",
+   "title": "강화도로 간 고려",
+   "titleEn": "Goryeo on Ganghwa Island",
+   "level": 6,
+   "vocab": 1800,
+   "price": 60,
+   "emoji": "🌊",
+   "tags": [
+    "history",
+    "war",
+    "Goryeo"
+   ],
+   "rev": "3487c0b211",
+   "file": "books/history-106-goryeo-and-mongols.json"
+  },
+  {
+   "id": "history-107-joseon-and-hangeul",
+   "title": "한양과 새 글자",
+   "titleEn": "Hanyang and a New Alphabet",
+   "level": 7,
+   "vocab": 2100,
+   "price": 70,
+   "emoji": "✍️",
+   "tags": [
+    "history",
+    "writing",
+    "Joseon"
+   ],
+   "rev": "18334582f2",
+   "file": "books/history-107-joseon-and-hangeul.json"
+  },
+  {
+   "id": "history-108-joseon-status",
+   "title": "조선에서 태어난 자리",
+   "titleEn": "Birth and Status in Joseon",
+   "level": 8,
+   "vocab": 2400,
+   "price": 80,
+   "emoji": "📜",
+   "tags": [
+    "history",
+    "politics",
+    "Joseon"
+   ],
+   "rev": "97adc3be63",
+   "file": "books/history-108-joseon-status.json"
+  },
+  {
+   "id": "history-109-joseon-between-wars",
+   "title": "일본과 청나라 사이의 조선",
+   "titleEn": "Joseon Between Japan and Qing China",
+   "level": 9,
+   "vocab": 2700,
+   "price": 90,
+   "emoji": "🛡️",
+   "tags": [
+    "history",
+    "diplomacy",
+    "Joseon"
+   ],
+   "rev": "322f7126fa",
+   "file": "books/history-109-joseon-between-wars.json"
+  },
+  {
+   "id": "history-110-joseon-fields-and-markets",
+   "title": "논에서 시장까지",
+   "titleEn": "From Rice Fields to Markets",
+   "level": 10,
+   "vocab": 3000,
+   "price": 100,
+   "emoji": "🌾",
+   "tags": [
+    "history",
+    "money",
+    "Joseon"
+   ],
+   "rev": "effbe92c17",
+   "file": "books/history-110-joseon-fields-and-markets.json"
+  },
+  {
+   "id": "history-111-joseon-home-and-table",
+   "title": "조선의 방과 밥상",
+   "titleEn": "Rooms and Meals in Joseon",
+   "level": 11,
+   "vocab": 3300,
+   "price": 110,
+   "emoji": "🍚",
+   "tags": [
+    "history",
+    "science",
+    "Joseon"
+   ],
+   "rev": "4c4a6bac92",
+   "file": "books/history-111-joseon-home-and-table.json"
+  },
+  {
+   "id": "history-112-joseon-opens-ports",
+   "title": "조선이 문을 연 바다",
+   "titleEn": "The Ports That Opened Joseon",
+   "level": 12,
+   "vocab": 3600,
+   "price": 120,
+   "emoji": "⚓",
+   "tags": [
+    "history",
+    "diplomacy",
+    "Joseon"
+   ],
+   "rev": "61a699dff7",
+   "file": "books/history-112-joseon-opens-ports.json"
+  },
+  {
+   "id": "history-113-korean-empire",
+   "title": "조선의 왕에서 대한제국의 황제로",
+   "titleEn": "From King of Joseon to Emperor of Korea",
+   "level": 13,
+   "vocab": 3900,
+   "price": 130,
+   "emoji": "🚃",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "81d4914cc1",
+   "file": "books/history-113-korean-empire.json"
+  },
+  {
+   "id": "history-114-colonial-korea",
+   "title": "일제강점기의 학교와 거리",
+   "titleEn": "Schools and Streets Under Japanese Rule",
+   "level": 14,
+   "vocab": 4200,
+   "price": 140,
+   "emoji": "📰",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "3b132f7897",
+   "file": "books/history-114-colonial-korea.json"
+  },
+  {
+   "id": "history-115-liberation-and-division",
+   "title": "해방에서 정전까지",
+   "titleEn": "From Liberation to the Armistice",
+   "level": 15,
+   "vocab": 4500,
+   "price": 150,
+   "emoji": "🕊️",
+   "tags": [
+    "history",
+    "war",
+    "modern"
+   ],
+   "rev": "1014b2f552",
+   "file": "books/history-115-liberation-and-division.json"
+  },
+  {
+   "id": "history-116-factories-and-exports",
+   "title": "공장에서 세계 시장으로",
+   "titleEn": "From the Factory to the World Market",
+   "level": 16,
+   "vocab": 4800,
+   "price": 160,
+   "emoji": "🏭",
+   "tags": [
+    "history",
+    "money",
+    "modern"
+   ],
+   "rev": "cf2c6cf374",
+   "file": "books/history-116-factories-and-exports.json"
+  },
+  {
+   "id": "history-117-from-april-to-june",
+   "title": "4월에서 6월까지, 직접 뽑는 대통령",
+   "titleEn": "From April to June: Electing a President Directly",
+   "level": 17,
+   "vocab": 5100,
+   "price": 170,
+   "emoji": "🗳️",
+   "tags": [
+    "history",
+    "politics",
+    "modern"
+   ],
+   "rev": "6f44b0f44a",
+   "file": "books/history-117-from-april-to-june.json"
+  },
+  {
+   "id": "history-118-apartment-kitchens",
+   "title": "골목집에서 아파트까지",
+   "titleEn": "From Alley Houses to Apartments",
+   "level": 18,
+   "vocab": 5400,
+   "price": 180,
+   "emoji": "🏢",
+   "tags": [
+    "history",
+    "science",
+    "modern"
+   ],
+   "rev": "0e1acd4ebc",
+   "file": "books/history-118-apartment-kitchens.json"
+  },
+  {
+   "id": "history-119-south-korea-world",
+   "title": "남북과 바깥 세계",
+   "titleEn": "The Two Koreas and the Wider World",
+   "level": 19,
+   "vocab": 5700,
+   "price": 190,
+   "emoji": "🌏",
+   "tags": [
+    "history",
+    "diplomacy",
+    "modern"
+   ],
+   "rev": "834db575ff",
+   "file": "books/history-119-south-korea-world.json"
   }
  ]
 }
