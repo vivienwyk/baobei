@@ -2716,7 +2716,7 @@
     "funny",
     "family"
    ],
-   "rev": "a6c82bc51d",
+   "rev": "255b49e457",
    "file": "books/village-001.json"
   },
   {
@@ -2732,7 +2732,7 @@
     "funny",
     "friends"
    ],
-   "rev": "1bfa675c29",
+   "rev": "14b07c8619",
    "file": "books/village-002.json"
   },
   {
@@ -2748,7 +2748,7 @@
     "funny",
     "work"
    ],
-   "rev": "3ea7fda67b",
+   "rev": "66697f4d78",
    "file": "books/village-003.json"
   },
   {
@@ -2764,7 +2764,7 @@
     "funny",
     "friends"
    ],
-   "rev": "e0cd25a985",
+   "rev": "00f23b154c",
    "file": "books/village-004.json"
   },
   {
@@ -2780,7 +2780,7 @@
     "friends",
     "work"
    ],
-   "rev": "16bf5d8898",
+   "rev": "4facf49052",
    "file": "books/village-005.json"
   },
   {
@@ -2796,7 +2796,7 @@
     "funny",
     "friends"
    ],
-   "rev": "c2e1bd3ac3",
+   "rev": "e5a148a5ce",
    "file": "books/village-006.json"
   },
   {
@@ -2812,7 +2812,7 @@
     "funny",
     "work"
    ],
-   "rev": "a6f3012b1c",
+   "rev": "be029044f4",
    "file": "books/village-007.json"
   },
   {
@@ -2828,7 +2828,7 @@
     "friends",
     "work"
    ],
-   "rev": "9df9958b1d",
+   "rev": "49a489162c",
    "file": "books/village-008.json"
   },
   {
@@ -2844,7 +2844,7 @@
     "friends",
     "work"
    ],
-   "rev": "0f84f39b00",
+   "rev": "570e2ec308",
    "file": "books/village-009.json"
   },
   {
@@ -2860,7 +2860,7 @@
     "work",
     "friends"
    ],
-   "rev": "f5759511a4",
+   "rev": "b879a89c7c",
    "file": "books/village-010.json"
   },
   {
@@ -2876,7 +2876,7 @@
     "family",
     "friends"
    ],
-   "rev": "2dd48e3ddb",
+   "rev": "80c72e5de3",
    "file": "books/village-011.json"
   },
   {
@@ -2892,7 +2892,7 @@
     "work",
     "friends"
    ],
-   "rev": "fd32226923",
+   "rev": "db4b8edb3e",
    "file": "books/village-012.json"
   },
   {
@@ -2908,7 +2908,7 @@
     "friends",
     "work"
    ],
-   "rev": "d0ec26ce31",
+   "rev": "4a2f86005e",
    "file": "books/village-013.json"
   },
   {
@@ -2924,7 +2924,7 @@
     "funny",
     "friends"
    ],
-   "rev": "6ceae3640a",
+   "rev": "e9410721c8",
    "file": "books/village-014.json"
   },
   {
@@ -2940,7 +2940,7 @@
     "family",
     "work"
    ],
-   "rev": "5d15c8db23",
+   "rev": "99aa7dc09f",
    "file": "books/village-015.json"
   },
   {
@@ -2956,7 +2956,7 @@
     "friends",
     "funny"
    ],
-   "rev": "490cb6f4bf",
+   "rev": "923040cc12",
    "file": "books/village-016.json"
   },
   {
@@ -2972,7 +2972,7 @@
     "funny",
     "friends"
    ],
-   "rev": "79b5ff8cea",
+   "rev": "0e6dc63cef",
    "file": "books/village-017.json"
   },
   {
@@ -2988,7 +2988,7 @@
     "friends",
     "work"
    ],
-   "rev": "f6b9379093",
+   "rev": "4b291a5526",
    "file": "books/village-018.json"
   },
   {
@@ -3004,7 +3004,7 @@
     "family",
     "friends"
    ],
-   "rev": "869fef33b6",
+   "rev": "bcdbc7ea1e",
    "file": "books/village-019.json"
   },
   {
@@ -3020,7 +3020,7 @@
     "friends",
     "work"
    ],
-   "rev": "7179fd5d6c",
+   "rev": "2fbaddc191",
    "file": "books/village-020.json"
   }
  ]
