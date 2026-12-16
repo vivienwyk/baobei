@@ -540,7 +540,7 @@
     "Hangeul",
     "Joseon"
    ],
-   "rev": "36bff1db87",
+   "rev": "12013ed789",
    "file": "books/the-story-of-hangeul.json"
   },
   {
@@ -556,7 +556,7 @@
     "technology",
     "friends"
    ],
-   "rev": "69ae9579f2",
+   "rev": "d784d7793e",
    "file": "books/beis-bitcoin-story.json"
   },
   {
@@ -604,7 +604,7 @@
     "teamwork",
     "dreams"
    ],
-   "rev": "ce27c7eb3f",
+   "rev": "7dde76559b",
    "file": "books/bts-path.json"
   },
   {
@@ -620,7 +620,7 @@
     "teamwork",
     "culture"
    ],
-   "rev": "4880f8ff51",
+   "rev": "15d72705b0",
    "file": "books/blackpink-path.json"
   },
   {
@@ -1708,7 +1708,7 @@
     "school",
     "Joseon"
    ],
-   "rev": "6eeeb113cc",
+   "rev": "a95ded8890",
    "file": "books/history-058-jo-gwang-jo.json"
   },
   {
@@ -1724,7 +1724,7 @@
     "books",
     "Joseon"
    ],
-   "rev": "dd9bb40cb7",
+   "rev": "e0e13a4039",
    "file": "books/history-059-yi-hwang.json"
   },
   {
@@ -1756,7 +1756,7 @@
     "books",
     "Joseon"
    ],
-   "rev": "3d3fc25204",
+   "rev": "72179e5b43",
    "file": "books/history-062-ryu-seong-ryong.json"
   },
   {
@@ -1804,7 +1804,7 @@
     "writing",
     "Joseon"
    ],
-   "rev": "4a3a327f23",
+   "rev": "2a341349df",
    "file": "books/history-065-hwang-jini.json"
   },
   {
@@ -1820,7 +1820,7 @@
     "money",
     "Joseon"
    ],
-   "rev": "fe49d7f148",
+   "rev": "115466f8c8",
    "file": "books/history-066-yeongjo.json"
   },
   {
@@ -1836,7 +1836,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "f8ac5e0207",
+   "rev": "84315dfe21",
    "file": "books/history-067-jeongjo.json"
   },
   {
@@ -1868,7 +1868,7 @@
     "writing",
     "Joseon"
    ],
-   "rev": "1ef2be1961",
+   "rev": "f3d5e7b1ab",
    "file": "books/history-069-heo-nanseolheon.json"
   },
   {
@@ -1932,7 +1932,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "b4df663ae9",
+   "rev": "b794fe592a",
    "file": "books/history-074-jeon-bong-jun.json"
   },
   {
@@ -1948,7 +1948,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "9221faf67f",
+   "rev": "b1ec04abc8",
    "file": "books/history-075-kim-ok-gyun.json"
   },
   {
@@ -1996,7 +1996,7 @@
     "diplomacy",
     "modern"
    ],
-   "rev": "cff8e0a69a",
+   "rev": "2d6ea57cb7",
    "file": "books/history-078-min-yeong-hwan.json"
   },
   {
@@ -2012,7 +2012,7 @@
     "diplomacy",
     "modern"
    ],
-   "rev": "e89b26e064",
+   "rev": "f5f1fe5a52",
    "file": "books/history-079-yi-jun.json"
   },
   {
@@ -2028,7 +2028,7 @@
     "science",
     "Joseon"
    ],
-   "rev": "9baeb177a3",
+   "rev": "f7481a1588",
    "file": "books/history-080-kim-jeong-ho.json"
   },
   {
@@ -2044,7 +2044,7 @@
     "books",
     "modern"
    ],
-   "rev": "a3176e7ca2",
+   "rev": "034915eb17",
    "file": "books/history-087-park-eun-sik.json"
   },
   {
@@ -2396,7 +2396,7 @@
     "money",
     "modern"
    ],
-   "rev": "23122ca078",
+   "rev": "e3ef86fd51",
    "file": "books/history-099-jeong-ju-yeong.json"
   },
   {
@@ -2476,7 +2476,7 @@
     "money",
     "Goryeo"
    ],
-   "rev": "e6ebc55f71",
+   "rev": "fb75997559",
    "file": "books/history-105-goryeo-trade.json"
   },
   {
@@ -2492,7 +2492,7 @@
     "war",
     "Goryeo"
    ],
-   "rev": "e1aa882f14",
+   "rev": "cddd2378ce",
    "file": "books/history-106-goryeo-and-mongols.json"
   },
   {
@@ -2508,7 +2508,7 @@
     "writing",
     "Joseon"
    ],
-   "rev": "6fb7496e5e",
+   "rev": "e3c007dda8",
    "file": "books/history-107-joseon-and-hangeul.json"
   },
   {
@@ -2524,7 +2524,7 @@
     "politics",
     "Joseon"
    ],
-   "rev": "6183d68068",
+   "rev": "ac80768071",
    "file": "books/history-108-joseon-status.json"
   },
   {
@@ -2540,7 +2540,7 @@
     "diplomacy",
     "Joseon"
    ],
-   "rev": "29923611f0",
+   "rev": "2933c836bf",
    "file": "books/history-109-joseon-between-wars.json"
   },
   {
@@ -2556,7 +2556,7 @@
     "money",
     "Joseon"
    ],
-   "rev": "c445a6c37a",
+   "rev": "781cc16c69",
    "file": "books/history-110-joseon-fields-and-markets.json"
   },
   {
@@ -2572,7 +2572,7 @@
     "science",
     "Joseon"
    ],
-   "rev": "5be370179e",
+   "rev": "ae9b8455b1",
    "file": "books/history-111-joseon-home-and-table.json"
   },
   {
@@ -2588,7 +2588,7 @@
     "diplomacy",
     "Joseon"
    ],
-   "rev": "0522f5c3a9",
+   "rev": "6d9426e93c",
    "file": "books/history-112-joseon-opens-ports.json"
   },
   {
@@ -2604,7 +2604,7 @@
     "politics",
     "modern"
    ],
-   "rev": "6d67a5f4ff",
+   "rev": "641423ad6d",
    "file": "books/history-113-korean-empire.json"
   },
   {
@@ -2620,7 +2620,7 @@
     "politics",
     "modern"
    ],
-   "rev": "a1862ce4c5",
+   "rev": "bb62514dce",
    "file": "books/history-114-colonial-korea.json"
   },
   {
@@ -2636,7 +2636,7 @@
     "war",
     "modern"
    ],
-   "rev": "5fafc529af",
+   "rev": "917d2a8b3d",
    "file": "books/history-115-liberation-and-division.json"
   },
   {
@@ -2652,7 +2652,7 @@
     "money",
     "modern"
    ],
-   "rev": "7f92f2a011",
+   "rev": "d848f32018",
    "file": "books/history-116-factories-and-exports.json"
   },
   {
@@ -2668,7 +2668,7 @@
     "politics",
     "modern"
    ],
-   "rev": "6bfd5b020f",
+   "rev": "faa2404ba5",
    "file": "books/history-117-from-april-to-june.json"
   },
   {
@@ -2684,7 +2684,7 @@
     "science",
     "modern"
    ],
-   "rev": "6244c4d634",
+   "rev": "d29d959bd9",
    "file": "books/history-118-apartment-kitchens.json"
   },
   {
@@ -2700,7 +2700,7 @@
     "diplomacy",
     "modern"
    ],
-   "rev": "547d950527",
+   "rev": "3dec51d7c9",
    "file": "books/history-119-south-korea-world.json"
   },
   {
@@ -2732,7 +2732,7 @@
     "funny",
     "friends"
    ],
-   "rev": "7098b0bd14",
+   "rev": "bc43240471",
    "file": "books/village-002.json"
   },
   {
@@ -2748,7 +2748,7 @@
     "funny",
     "work"
    ],
-   "rev": "8ad75b69c5",
+   "rev": "f59301e10f",
    "file": "books/village-003.json"
   },
   {
@@ -2764,7 +2764,7 @@
     "funny",
     "friends"
    ],
-   "rev": "0908103ae7",
+   "rev": "b55d9bda16",
    "file": "books/village-004.json"
   },
   {
@@ -2780,7 +2780,7 @@
     "friends",
     "work"
    ],
-   "rev": "df8af8f872",
+   "rev": "fbf82717ba",
    "file": "books/village-005.json"
   },
   {
@@ -2796,7 +2796,7 @@
     "funny",
     "friends"
    ],
-   "rev": "44199a9ff8",
+   "rev": "db51f371b1",
    "file": "books/village-006.json"
   },
   {
@@ -2812,7 +2812,7 @@
     "funny",
     "work"
    ],
-   "rev": "6f97be32d7",
+   "rev": "42635015a0",
    "file": "books/village-007.json"
   },
   {
@@ -2828,7 +2828,7 @@
     "friends",
     "work"
    ],
-   "rev": "01c5748fee",
+   "rev": "124d599fc4",
    "file": "books/village-008.json"
   },
   {
@@ -2844,7 +2844,7 @@
     "friends",
     "work"
    ],
-   "rev": "5c9b1aa8ab",
+   "rev": "aa8db3afa4",
    "file": "books/village-009.json"
   },
   {
@@ -2860,7 +2860,7 @@
     "work",
     "friends"
    ],
-   "rev": "9a6a5bc33e",
+   "rev": "552bba9820",
    "file": "books/village-010.json"
   },
   {
@@ -2876,7 +2876,7 @@
     "family",
     "friends"
    ],
-   "rev": "050e4afcfd",
+   "rev": "f274e1e526",
    "file": "books/village-011.json"
   },
   {
@@ -2892,7 +2892,7 @@
     "work",
     "friends"
    ],
-   "rev": "f566793224",
+   "rev": "d60a652bce",
    "file": "books/village-012.json"
   },
   {
@@ -2908,7 +2908,7 @@
     "friends",
     "work"
    ],
-   "rev": "b4e7cd8d54",
+   "rev": "d53a3d9707",
    "file": "books/village-013.json"
   },
   {
@@ -2924,7 +2924,7 @@
     "funny",
     "friends"
    ],
-   "rev": "357298a7ef",
+   "rev": "d0a34b9857",
    "file": "books/village-014.json"
   },
   {
@@ -2940,7 +2940,7 @@
     "family",
     "work"
    ],
-   "rev": "aa1a78780f",
+   "rev": "06691224d2",
    "file": "books/village-015.json"
   },
   {
@@ -2956,7 +2956,7 @@
     "friends",
     "funny"
    ],
-   "rev": "14fcd31cab",
+   "rev": "d170bbfd9c",
    "file": "books/village-016.json"
   },
   {
@@ -2972,7 +2972,7 @@
     "funny",
     "friends"
    ],
-   "rev": "5645b3a662",
+   "rev": "bc1e32f6d8",
    "file": "books/village-017.json"
   },
   {
@@ -2988,7 +2988,7 @@
     "friends",
     "work"
    ],
-   "rev": "c01c0ad628",
+   "rev": "eb43ce9bb7",
    "file": "books/village-018.json"
   },
   {
@@ -3004,7 +3004,7 @@
     "family",
     "friends"
    ],
-   "rev": "e592de3368",
+   "rev": "73a9e3ed04",
    "file": "books/village-019.json"
   },
   {
@@ -3020,7 +3020,7 @@
     "friends",
     "work"
    ],
-   "rev": "b41e26ce5a",
+   "rev": "6737ac6d27",
    "file": "books/village-020.json"
   }
  ]
