@@ -556,7 +556,7 @@
     "technology",
     "friends"
    ],
-   "rev": "73b35564f6",
+   "rev": "98bcd1623d",
    "file": "books/beis-bitcoin-story.json"
   },
   {
@@ -604,7 +604,7 @@
     "teamwork",
     "dreams"
    ],
-   "rev": "bea1666699",
+   "rev": "3a9943b2bd",
    "file": "books/bts-path.json"
   },
   {
@@ -620,7 +620,7 @@
     "teamwork",
     "culture"
    ],
-   "rev": "df9fa6fc7a",
+   "rev": "b6293bb961",
    "file": "books/blackpink-path.json"
   },
   {
@@ -1132,7 +1132,7 @@
     "war",
     "early kingdoms"
    ],
-   "rev": "3d64603e10",
+   "rev": "bca5bb720f",
    "file": "books/history-017-eulji.json"
   },
   {
@@ -1148,7 +1148,7 @@
     "war",
     "early kingdoms"
    ],
-   "rev": "0165cc3d03",
+   "rev": "8bc38e1ec8",
    "file": "books/history-018-yeon.json"
   },
   {
@@ -1164,7 +1164,7 @@
     "war",
     "early kingdoms"
    ],
-   "rev": "619e51d4da",
+   "rev": "1085b0fcad",
    "file": "books/history-022-kim-yu-sin.json"
   },
   {
@@ -1180,7 +1180,7 @@
     "war",
     "early kingdoms"
    ],
-   "rev": "09ad361688",
+   "rev": "337b4777f7",
    "file": "books/history-024-gyebaek.json"
   },
   {
@@ -1196,7 +1196,7 @@
     "war",
     "early kingdoms"
    ],
-   "rev": "72f8977e3c",
+   "rev": "a6cf1c2c04",
    "file": "books/history-025-uija.json"
   },
   {
@@ -1212,7 +1212,7 @@
     "diplomacy",
     "early kingdoms"
    ],
-   "rev": "71d5d79af5",
+   "rev": "c372315a1a",
    "file": "books/history-021-kim-chun-chu.json"
   },
   {
@@ -1228,7 +1228,7 @@
     "war",
     "early kingdoms"
    ],
-   "rev": "48a31e08c9",
+   "rev": "6a61513ac7",
    "file": "books/history-023-munmu.json"
   },
   {
@@ -1260,7 +1260,7 @@
     "religion",
     "early kingdoms"
    ],
-   "rev": "c7712afebc",
+   "rev": "32df38b7ea",
    "file": "books/history-027-uisang.json"
   },
   {
@@ -1276,7 +1276,7 @@
     "religion",
     "early kingdoms"
    ],
-   "rev": "a9f212e5b8",
+   "rev": "473550a2a1",
    "file": "books/history-034-kim-daeseong.json"
   },
   {
@@ -2476,7 +2476,7 @@
     "money",
     "Goryeo"
    ],
-   "rev": "8c7b6503c4",
+   "rev": "b0caa332d4",
    "file": "books/history-105-goryeo-trade.json"
   },
   {
@@ -2492,7 +2492,7 @@
     "war",
     "Goryeo"
    ],
-   "rev": "4fd2479a8b",
+   "rev": "1db57fa1a8",
    "file": "books/history-106-goryeo-and-mongols.json"
   },
   {
@@ -2780,7 +2780,7 @@
     "friends",
     "work"
    ],
-   "rev": "827749c90c",
+   "rev": "bc73c4128a",
    "file": "books/village-005.json"
   },
   {
