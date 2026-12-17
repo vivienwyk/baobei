@@ -1,681 +1,681 @@
 {
- "words": "4917661f50",
- "intros": "76cfda556f",
+ "words": "3b5d966301",
+ "intros": "eee1ac5639",
  "books": {
   "bao-and-bei": {
-   "rev": "706d915d91",
+   "rev": "a745b5ecaa",
    "title": "小寶和小貝"
   },
   "first-day-at-school": {
-   "rev": "9320cbe7d8",
+   "rev": "c289dd0ab6",
    "title": "小貝上學的第一天"
   },
   "the-book-world": {
-   "rev": "358ae40991",
+   "rev": "c5043f29b0",
    "title": "書裡的世界"
   },
   "snow-day": {
-   "rev": "9ab98ac91c",
+   "rev": "4071cde4f8",
    "title": "下雪天"
   },
   "market-day": {
-   "rev": "2acc50ed1e",
+   "rev": "1c9be8e41c",
    "title": "小寶去市場"
   },
   "beis-computer": {
-   "rev": "5fff2beef4",
+   "rev": "2e374215db",
    "title": "小貝的電腦"
   },
   "a-note-to-a-friend": {
-   "rev": "5388a08f9b",
+   "rev": "3b67165901",
    "title": "寫給朋友的信"
   },
   "bao-exercises": {
-   "rev": "9a5cc5581b",
+   "rev": "80eb7cc118",
    "title": "小寶去運動"
   },
   "the-way-home": {
-   "rev": "7f6527853f",
+   "rev": "deb72c69e4",
    "title": "回家的路"
   },
   "the-teachers-story": {
-   "rev": "899ec02739",
+   "rev": "b4d76c2fab",
    "title": "老師講的故事"
   },
   "building-a-house": {
-   "rev": "3673cb5ce0",
+   "rev": "b30170fb03",
    "title": "蓋房子的日子"
   },
   "whats-your-name": {
-   "rev": "e74ad640da",
+   "rev": "19819e5ece",
    "title": "你叫什麼名字？"
   },
   "bei-waits": {
-   "rev": "f54abd407a",
+   "rev": "19b1a71350",
    "title": "等待的小貝"
   },
   "grandmas-village": {
-   "rev": "c53661faa0",
+   "rev": "08af544c63",
    "title": "奶奶的村子"
   },
   "a-day-at-the-sea": {
-   "rev": "cdfdd984bd",
+   "rev": "3b4f42aeeb",
    "title": "去海邊的那一天"
   },
   "a-rainy-day-song": {
-   "rev": "cce6e9769e",
+   "rev": "ea1c003a1b",
    "title": "下雨天的歌"
   },
   "beis-little-sibling": {
-   "rev": "0a0a01ef02",
+   "rev": "3ea4f51447",
    "title": "小貝的弟弟"
   },
   "baos-dream": {
-   "rev": "66422c2d52",
+   "rev": "885f154b07",
    "title": "小寶的夢想"
   },
   "the-drawing-contest": {
-   "rev": "c5a026ebce",
+   "rev": "982e78294f",
    "title": "畫畫比賽"
   },
   "cooking-with-dad": {
-   "rev": "af3cabaed0",
+   "rev": "6661e56bea",
    "title": "和爸爸一起做飯"
   },
   "the-first-movie": {
-   "rev": "a5d6dbc0c4",
+   "rev": "8a189382cc",
    "title": "第一次看電影"
   },
   "kids-who-protect-the-tree": {
-   "rev": "808a10b08d",
+   "rev": "135fdf7b34",
    "title": "守護大樹的孩子們"
   },
   "bei-wants-to-go-to-space": {
-   "rev": "cdab752bfa",
+   "rev": "e71cfe6c29",
    "title": "想去太空的小貝"
   },
   "the-sound-at-night": {
-   "rev": "1e02a665c3",
+   "rev": "acfb44f567",
    "title": "夜裡的聲音"
   },
   "bao-goes-too-early": {
-   "rev": "72afc4a3ad",
+   "rev": "2891d523e8",
    "title": "去得太早的小寶"
   },
   "money-in-a-book": {
-   "rev": "ed900b44ba",
+   "rev": "6b8f094eb2",
    "title": "書裡的錢"
   },
   "teacher-bao": {
-   "rev": "fdbed43b2a",
+   "rev": "cfd5ee0df5",
    "title": "小寶老師"
   },
   "snowman-bao": {
-   "rev": "9da411de81",
+   "rev": "846188d745",
    "title": "雪人小寶"
   },
   "bao-drinks-coffee": {
-   "rev": "8d0221474a",
+   "rev": "08ad9e9e09",
    "title": "小寶喝咖啡"
   },
   "the-talking-tree": {
-   "rev": "e150f46ca7",
+   "rev": "545beb3826",
    "title": "會說話的樹"
   },
   "bao-in-dads-clothes": {
-   "rev": "4f21bf7a56",
+   "rev": "da77f3e951",
    "title": "穿爸爸衣服的小寶"
   },
   "the-wrong-number": {
-   "rev": "4e16eb653b",
+   "rev": "67f0fbb6b9",
    "title": "打錯的電話"
   },
   "the-singing-contest": {
-   "rev": "ea036417a7",
+   "rev": "6e3dba2ed6",
    "title": "唱歌比賽"
   },
   "the-story-of-hangeul": {
-   "rev": "7ccf474a42",
+   "rev": "141f52c921",
    "title": "韓文的故事"
   },
   "beis-bitcoin-story": {
-   "rev": "0ac2e3234a",
+   "rev": "7449d6c51e",
    "title": "小貝的比特幣故事"
   },
   "how-ai-answers": {
-   "rev": "47009a2c3e",
+   "rev": "924774e880",
    "title": "人工智慧是怎麼回答問題的？"
   },
   "why-kimchi-is-common": {
-   "rev": "dd761f6403",
+   "rev": "7802d9dcf6",
    "title": "韓國人為什麼常吃泡菜？"
   },
   "bts-path": {
-   "rev": "3d456e037e",
+   "rev": "024770498c",
    "title": "怎樣才能加入防彈少年團那樣的團體？"
   },
   "blackpink-path": {
-   "rev": "ed9600c2b3",
+   "rev": "627ba32717",
    "title": "BLACKPINK的故事"
   },
   "choosing-cosmetic-surgery": {
-   "rev": "d1b51820cd",
+   "rev": "0fc7f3d051",
    "title": "整形手術怎麼選？"
   },
   "how-k-dramas-are-made": {
-   "rev": "c15f98b1c5",
+   "rev": "1048e3553d",
    "title": "韓劇是怎麼拍出來的？"
   },
   "a-time-for-a-family": {
-   "rev": "4c0c47e136",
+   "rev": "e6b1fe264a",
    "title": "晚上6點誰去接？"
   },
   "two-job-lists": {
-   "rev": "dfd831fa71",
+   "rev": "50dbc43f4a",
    "title": "職業與職場"
   },
   "three-presidential-headlines": {
-   "rev": "29fec4ac92",
+   "rev": "a319b78008",
    "title": "總統離任的那一天"
   },
   "two-lines-on-a-map": {
-   "rev": "2310a92748",
+   "rev": "56c9617d99",
    "title": "地圖上的兩條線"
   },
   "a-school-open-day": {
-   "rev": "c78942f44a",
+   "rev": "6d0476aad2",
    "title": "參觀兩所學校的那一天"
   },
   "a-bill-at-the-clinic": {
-   "rev": "f1bc0f1a9a",
+   "rev": "e0375e2659",
    "title": "在醫院拿到的單子"
   },
   "three-kinds-of-retirement-money": {
-   "rev": "0d25bed693",
+   "rev": "f23dd0b632",
    "title": "志浩的三個問題"
   },
   "the-key-to-a-new-home": {
-   "rev": "b7064806c4",
+   "rev": "da46789d5e",
    "title": "新家的鑰匙"
   },
   "coffee-after-the-rain": {
-   "rev": "14aee45a19",
+   "rev": "53bd16e663",
    "title": "雨天的初次見面"
   },
   "history-002-sejong": {
-   "rev": "e2e8e11348",
+   "rev": "5c57ef46a6",
    "title": "世宗與韓文"
   },
   "history-061-heo-jun": {
-   "rev": "de946de1ff",
+   "rev": "4100750930",
    "title": "許浚的書"
   },
   "history-033-hyecho": {
-   "rev": "cc302659e2",
+   "rev": "c053bb49b9",
    "title": "慧超去過的地方"
   },
   "history-010-shin-saimdang": {
-   "rev": "87b03d089f",
+   "rev": "927f18c564",
    "title": "錢上的申師任堂"
   },
   "history-001-yi-sun-sin": {
-   "rev": "3a3ef78c55",
+   "rev": "305904cbc3",
    "title": "李舜臣寫下的文字"
   },
   "history-007-wang-geon": {
-   "rev": "8b90546592",
+   "rev": "4843d8587c",
    "title": "王建建立的國家"
   },
   "history-030-dae-joyeong": {
-   "rev": "0cef2b76ec",
+   "rev": "746a7fb95c",
    "title": "大祚榮與渤海"
   },
   "history-070-kim-hong-do": {
-   "rev": "4a46eeec17",
+   "rev": "a0fce498af",
    "title": "金弘道的畫"
   },
   "history-006-dangun": {
-   "rev": "325d88c857",
+   "rev": "3d9599b1e7",
    "title": "檀君與熊的故事"
   },
   "history-011-jumong": {
-   "rev": "6415924629",
+   "rev": "6d0e3fbcbe",
    "title": "渡河的朱蒙"
   },
   "history-012-onjo": {
-   "rev": "41d0e3cac4",
+   "rev": "995cffc5b7",
    "title": "溫祚找到的土地"
   },
   "history-013-hyeokgeose": {
-   "rev": "7485e34d8d",
+   "rev": "d0ec507609",
    "title": "朴赫居世與六個村子"
   },
   "history-014-suro": {
-   "rev": "a09703bb51",
+   "rev": "83517f665d",
    "title": "金首露與天上來的卵"
   },
   "history-008-gwanggaeto": {
-   "rev": "d25f1107b8",
+   "rev": "b530e5cba7",
    "title": "留在石頭上的廣開土大王的故事"
   },
   "history-015-geunchogo": {
-   "rev": "f5da63d94f",
+   "rev": "2469aa1ed2",
    "title": "近肖古王與海上之路"
   },
   "history-016-jangsu": {
-   "rev": "39fcd6fe36",
+   "rev": "79b75a580b",
    "title": "長壽王遷移的都城"
   },
   "history-019-seondeok": {
-   "rev": "35ce182f0b",
+   "rev": "1a474d56ff",
    "title": "善德女王與瞻星台"
   },
   "history-020-jinheung": {
-   "rev": "01d75c86e6",
+   "rev": "e021cce4d7",
    "title": "在北漢山遇見真興王"
   },
   "history-040-kim-busik": {
-   "rev": "eb4c7cfafe",
+   "rev": "7e8429c953",
    "title": "金富軾的史書"
   },
   "history-043-iryeon": {
-   "rev": "17b3e3094e",
+   "rev": "e2ad967323",
    "title": "一然寫下的故事"
   },
   "history-017-eulji": {
-   "rev": "a6f408fda5",
+   "rev": "ba36d8f1d4",
    "title": "乙支文德與薩水"
   },
   "history-018-yeon": {
-   "rev": "dce7dd0b11",
+   "rev": "004c8cbd2f",
    "title": "淵蓋蘇文與高句麗的兩場爭鬥"
   },
   "history-022-kim-yu-sin": {
-   "rev": "c2013e7f9c",
+   "rev": "2cb472636b",
    "title": "金庾信走過的路"
   },
   "history-024-gyebaek": {
-   "rev": "76aae4d77a",
+   "rev": "ea6d2545f1",
    "title": "階伯守衛的路"
   },
   "history-025-uija": {
-   "rev": "010c790c5e",
+   "rev": "f5b3e15b79",
    "title": "義慈王的開始與結局"
   },
   "history-021-kim-chun-chu": {
-   "rev": "4695753afc",
+   "rev": "834a17c969",
    "title": "金春秋的兩個名字"
   },
   "history-023-munmu": {
-   "rev": "866211d87b",
+   "rev": "988d9ea0f7",
    "title": "文武王與大海"
   },
   "history-026-wonhyo": {
-   "rev": "151ea1c82a",
+   "rev": "f51bdd19a3",
    "title": "元曉喝下的水"
   },
   "history-027-uisang": {
-   "rev": "21dfca92d8",
+   "rev": "ba7ea95223",
    "title": "義湘畫的一條線"
   },
   "history-034-kim-daeseong": {
-   "rev": "ffa6d8218d",
+   "rev": "651b45af26",
    "title": "金大城與兩座聖地"
   },
   "history-009-jang-yeong-sil": {
-   "rev": "5ab0f8b9ce",
+   "rev": "05928de5f2",
    "title": "蔣英實的水力時鐘"
   },
   "history-028-jang-bogo": {
-   "rev": "2a18aaa783",
+   "rev": "bc8c992a31",
    "title": "張保皋守護的海路"
   },
   "history-029-choe-chi-won": {
-   "rev": "c31bf19f19",
+   "rev": "415383d1fd",
    "title": "崔致遠留下的文章"
   },
   "history-031-gungye": {
-   "rev": "fcfee079d2",
+   "rev": "2a38736def",
    "title": "弓裔的國家和三個名字"
   },
   "history-032-gyeonhwon": {
-   "rev": "83d35a6bdb",
+   "rev": "2df929542f",
    "title": "甄萱換了陣營"
   },
   "history-035-balhae-mun": {
-   "rev": "5fcce06b18",
+   "rev": "0895dc94d7",
    "title": "渤海文王遷移的都城"
   },
   "history-036-gwangjong": {
-   "rev": "6e488ff3bd",
+   "rev": "7b6f603b04",
    "title": "光宗帶來的兩項改變"
   },
   "history-037-seo-hui": {
-   "rev": "61775ecbc2",
+   "rev": "10062e8aef",
    "title": "徐熙找到的路"
   },
   "history-038-gang-gam-chan": {
-   "rev": "2b1810352d",
+   "rev": "c5d29a6fb8",
    "title": "姜邯贊和兩個年份"
   },
   "history-039-yun-gwan": {
-   "rev": "89eba1142d",
+   "rev": "e195f95b68",
    "title": "尹瓘和九座城"
   },
   "history-041-myo-cheong": {
-   "rev": "79d8e79deb",
+   "rev": "7861f98a3e",
    "title": "妙清和兩座城市"
   },
   "history-042-jinul": {
-   "rev": "49b3bdac27",
+   "rev": "4ca15c7c99",
    "title": "知訥的兩種修行"
   },
   "history-044-gongmin": {
-   "rev": "cdd866c93b",
+   "rev": "f51b056c52",
    "title": "恭愍王和兩項改變"
   },
   "history-045-choe-yeong": {
-   "rev": "c317a78bc5",
+   "rev": "ecdb390735",
    "title": "崔瑩和回師的軍隊"
   },
   "history-046-jeong-mong-ju": {
-   "rev": "5b29780666",
+   "rev": "0f4b215720",
    "title": "鄭夢周想守護的東西"
   },
   "history-047-choe-mu-seon": {
-   "rev": "d83c56396f",
+   "rev": "09694d5102",
    "title": "崔茂宣和鎮浦之戰的準備"
   },
   "history-048-mun-ik-jeom": {
-   "rev": "ffae302204",
+   "rev": "0de76f509b",
    "title": "從文益漸的種子到衣服"
   },
   "history-049-manjeok": {
-   "rev": "54c0956792",
+   "rev": "78e0f58ddf",
    "title": "萬積追求的自由"
   },
   "history-050-yi-seong-gye": {
-   "rev": "f324c102b4",
+   "rev": "ccb18f8303",
    "title": "李成桂走過的兩條路"
   },
   "history-051-jeong-do-jeon": {
-   "rev": "f35046a6ce",
+   "rev": "0aba6d6417",
    "title": "鄭道傳與新國家的事務"
   },
   "history-052-yi-bang-won": {
-   "rev": "a609fc848a",
+   "rev": "7686fbd740",
    "title": "李芳遠與小木牌"
   },
   "history-053-hwang-hui": {
-   "rev": "9d22e28705",
+   "rev": "16f4398cac",
    "title": "黃喜擔當的工作"
   },
   "history-054-sejo": {
-   "rev": "314c0dfc47",
+   "rev": "6793d2f9af",
    "title": "世祖與兩件物品"
   },
   "history-055-danjong": {
-   "rev": "27f64200c6",
+   "rev": "9e0f68be84",
    "title": "端宗離開的那條江"
   },
   "history-056-seong-sam-mun": {
-   "rev": "332310f555",
+   "rev": "71b29c885e",
    "title": "兩份紀錄中的成三問"
   },
   "history-057-yeonsan": {
-   "rev": "3b6e4d19b2",
+   "rev": "93124f4acb",
    "title": "燕山君這個名字"
   },
   "history-058-jo-gwang-jo": {
-   "rev": "e92754650a",
+   "rev": "ed05242bc5",
    "title": "趙光祖改變的考試"
   },
   "history-059-yi-hwang": {
-   "rev": "3de1d84354",
+   "rev": "e6555f3e3c",
    "title": "李滉獻給國王的圖"
   },
   "history-060-yi-i": {
-   "rev": "cf298ab115",
+   "rev": "496d43292c",
    "title": "李珥寫的兩篇文章"
   },
   "history-062-ryu-seong-ryong": {
-   "rev": "2fce1a1b7c",
+   "rev": "1aef7796dc",
    "title": "柳成龍在戰後寫的書"
   },
   "history-063-gwak-jae-u": {
-   "rev": "651b5f4393",
+   "rev": "df8d9436fd",
    "title": "郭再祐與江邊的村莊"
   },
   "history-064-gwanghae": {
-   "rev": "9a62541d3c",
+   "rev": "a0757291bf",
    "title": "夾在兩國之間的光海君"
   },
   "history-065-hwang-jini": {
-   "rev": "a61e3c6307",
+   "rev": "5d2bf5a1f4",
    "title": "黃真伊與漫長的冬夜"
   },
   "history-066-yeongjo": {
-   "rev": "cc8c83adf0",
+   "rev": "da659d39bd",
    "title": "英祖與一匹布的差別"
   },
   "history-067-jeongjo": {
-   "rev": "fd5f7254b6",
+   "rev": "2498d3e4a6",
    "title": "正祖與城牆上的路"
   },
   "history-068-jeong-yak-yong": {
-   "rev": "374bd3ea0c",
+   "rev": "6d8d9ff484",
    "title": "丁若鏞與海邊的書"
   },
   "history-069-heo-nanseolheon": {
-   "rev": "fdb00969e7",
+   "rev": "10649bf253",
    "title": "許蘭雪軒的詩走過的路"
   },
   "history-071-daewongun": {
-   "rev": "9939dfd7ec",
+   "rev": "44f72ff32e",
    "title": "興宣大院君與重建的門"
   },
   "history-072-gojong": {
-   "rev": "3ff9a0675b",
+   "rev": "a2c71aa9e1",
    "title": "高宗與國家的兩個名字"
   },
   "history-073-myeongseong": {
-   "rev": "9556c7ae60",
+   "rev": "f5616156ff",
    "title": "明成皇后與一個時代的記錄"
   },
   "history-074-jeon-bong-jun": {
-   "rev": "17715fbda9",
+   "rev": "51ecd1b4f9",
    "title": "全琫準與地圖上的三個地方"
   },
   "history-075-kim-ok-gyun": {
-   "rev": "559ac75cd5",
+   "rev": "8c6deffdfa",
    "title": "金玉均想要改變的國家"
   },
   "history-076-seo-jae-pil": {
-   "rev": "f4747e76e3",
+   "rev": "0750fad954",
    "title": "徐載弼和雙語報紙"
   },
   "history-077-choe-ik-hyeon": {
-   "rev": "217b9e51f6",
+   "rev": "9ac062900b",
    "title": "崔益鉉的上疏和海那邊的島"
   },
   "history-078-min-yeong-hwan": {
-   "rev": "484f07c027",
+   "rev": "78cabd98ba",
    "title": "閔泳煥和國家的聲音"
   },
   "history-079-yi-jun": {
-   "rev": "f7c089d806",
+   "rev": "a88996a28a",
    "title": "李儁和會場外的聲音"
   },
   "history-080-kim-jeong-ho": {
-   "rev": "2ddf00b750",
+   "rev": "aa1609c024",
    "title": "金正浩和能折疊的地圖"
   },
   "history-087-park-eun-sik": {
-   "rev": "5ff5a9d999",
+   "rev": "9477dcb7cf",
    "title": "朴殷植留下的兩部紀錄"
   },
   "history-088-son-byeong-hui": {
-   "rev": "c20b4b7c72",
+   "rev": "1d8f171932",
    "title": "孫秉熙和共同簽下的名字"
   },
   "history-089-han-yong-un": {
-   "rev": "15973cd836",
+   "rev": "f501111311",
    "title": "韓龍雲和兩種聲音"
   },
   "history-003-an-jung-geun": {
-   "rev": "881155d23d",
+   "rev": "fec097cfec",
    "title": "安重根和最後的書桌"
   },
   "history-004-yu-gwan-sun": {
-   "rev": "f1e03dd21c",
+   "rev": "b3320efa3a",
    "title": "柳寬順回到的市集"
   },
   "history-005-kim-gu": {
-   "rev": "afd93f3402",
+   "rev": "eb9e6e3c5f",
    "title": "金九和地圖上的路"
   },
   "history-081-an-chang-ho": {
-   "rev": "5fb7c6a09c",
+   "rev": "388e43f01b",
    "title": "安昌浩和三個地方的教室"
   },
   "history-090-yun-dong-ju": {
-   "rev": "8129dc5283",
+   "rev": "628981f45c",
    "title": "尹東柱交付的詩"
   },
   "history-082-yun-bong-gil": {
-   "rev": "5cad395500",
+   "rev": "c8abf10229",
    "title": "尹奉吉的兩個工作地"
   },
   "history-083-yi-bong-chang": {
-   "rev": "b2a6da71b9",
+   "rev": "998b8d7f3c",
    "title": "李奉昌和兩個國家的車站"
   },
   "history-084-hong-beom-do": {
-   "rev": "db8453d452",
+   "rev": "587220dca7",
    "title": "洪範圖離開的地方和回來的地方"
   },
   "history-085-kim-jwa-jin": {
-   "rev": "aca2e2ec54",
+   "rev": "6555e6c5fd",
    "title": "金佐鎮和青山里之後的學校"
   },
   "history-086-sin-chae-ho": {
-   "rev": "cb2de07194",
+   "rev": "19316ef260",
    "title": "申采浩與報紙背後的歷史"
   },
   "history-091-yeo-un-hyeong": {
-   "rev": "b2ace2e8d8",
+   "rev": "9354f1825a",
    "title": "呂運亨與同坐一桌的位置"
   },
   "history-092-kim-maria": {
-   "rev": "703529aaeb",
+   "rev": "9d681f0e30",
    "title": "金瑪麗亞與大海彼岸的教室"
   },
   "history-093-yi-hoe-yeong": {
-   "rev": "1615a17ab0",
+   "rev": "aab725d4f1",
    "title": "李會榮離家創辦的學校"
   },
   "history-094-yi-seung-man": {
-   "rev": "e69c71f43a",
+   "rev": "02ec223d08",
    "title": "李承晚與選舉總統的方法"
   },
   "history-100-jeon-tae-il": {
-   "rev": "549915ff5e",
+   "rev": "811f923e87",
    "title": "全泰壹工作的一天"
   },
   "history-095-park-chung-hee": {
-   "rev": "8cba6c2343",
+   "rev": "a87324c270",
    "title": "朴正熙時代的兩份紀錄"
   },
   "history-096-chun-doo-hwan": {
-   "rev": "14a63a6453",
+   "rev": "fac78afebb",
    "title": "全斗煥時代的照片與判決"
   },
   "history-097-kim-dae-jung": {
-   "rev": "8221e03ca3",
+   "rev": "ead9bca9bf",
    "title": "金大中的信和兩把椅子"
   },
   "history-098-roh-moo-hyun": {
-   "rev": "fdf2e74ce2",
+   "rev": "f6987f84d1",
    "title": "盧武鉉和讓總統停職的投票"
   },
   "history-099-jeong-ju-yeong": {
-   "rev": "8602c190bb",
+   "rev": "7d6f40ebca",
    "title": "鄭周永和即將造出船的海邊"
   },
   "history-101-era-map": {
-   "rev": "8a01430b3d",
+   "rev": "2b09512143",
    "title": "從新羅到朝鮮"
   },
   "history-102-three-kingdoms": {
-   "rev": "f8bdf6f071",
+   "rev": "92e8b82030",
    "title": "高句麗、百濟、新羅"
   },
   "history-103-silla-balhae": {
-   "rev": "ace594920e",
+   "rev": "1aa9eef329",
    "title": "南方的新羅，北方的渤海"
   },
   "history-104-goryeo-begins": {
-   "rev": "d8ccc6a407",
+   "rev": "4bcd5d67d5",
    "title": "從新羅到高麗"
   },
   "history-105-goryeo-trade": {
-   "rev": "5d6cc0513d",
+   "rev": "3b8bb8011a",
    "title": "來到開京的船和器皿"
   },
   "history-106-goryeo-and-mongols": {
-   "rev": "f8f19ccc53",
+   "rev": "30a0c41c38",
    "title": "遷到江華島的高麗"
   },
   "history-107-joseon-and-hangeul": {
-   "rev": "77a8dabcb5",
+   "rev": "312871e7dd",
    "title": "漢陽與新文字"
   },
   "history-108-joseon-status": {
-   "rev": "6ffee38150",
+   "rev": "80f60b3ba0",
    "title": "在朝鮮出生的身分"
   },
   "history-109-joseon-between-wars": {
-   "rev": "5520c6d4bd",
+   "rev": "7dd3164ac4",
    "title": "夾在日本和清朝之間的朝鮮"
   },
   "history-110-joseon-fields-and-markets": {
-   "rev": "f474cede54",
+   "rev": "bc16fd3d08",
    "title": "從水田到市場"
   },
   "history-111-joseon-home-and-table": {
-   "rev": "4292a68788",
+   "rev": "30c5bf6e72",
    "title": "朝鮮的房間與飯桌"
   },
   "history-112-joseon-opens-ports": {
-   "rev": "2d77fbbb94",
+   "rev": "fd8d77cf65",
    "title": "朝鮮打開門戶的海洋"
   },
   "history-113-korean-empire": {
-   "rev": "d1b1ce7641",
+   "rev": "0acf8a8bee",
    "title": "從朝鮮國王到大韓帝國皇帝"
   },
   "history-114-colonial-korea": {
-   "rev": "225a08a69b",
+   "rev": "f5e386ac49",
    "title": "日本殖民統治時期的學校與街道"
   },
   "history-115-liberation-and-division": {
-   "rev": "aba32677ba",
+   "rev": "16ddb1b5e7",
    "title": "從光復到停戰"
   },
   "history-116-factories-and-exports": {
-   "rev": "ee3e0d71bf",
+   "rev": "09a50a8529",
    "title": "從工廠到世界市場"
   },
   "history-117-from-april-to-june": {
-   "rev": "593985f77c",
+   "rev": "232b6ed0b4",
    "title": "從4月到6月，直接選出的總統"
   },
   "history-118-apartment-kitchens": {
-   "rev": "b8656f6530",
+   "rev": "e7fc6a19a0",
    "title": "從巷弄房子到公寓"
   },
   "history-119-south-korea-world": {
-   "rev": "3e1cb48d47",
+   "rev": "fa0cb9673e",
    "title": "南北韓與外面的世界"
   }
  }

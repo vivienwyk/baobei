@@ -1,121 +1,121 @@
 {
- "words": "206d2c5a08",
- "intros": "d6c934629e",
+ "words": "0264b61ca5",
+ "intros": "b2207a82ef",
  "books": {
   "bao-and-bei": {
-   "rev": "1ad738e1f1",
+   "rev": "52d6fea1db",
    "title": "バオとベイ"
   },
   "first-day-at-school": {
-   "rev": "c8ef00f5b8",
+   "rev": "0062272980",
    "title": "学校に行ったベイ"
   },
   "the-book-world": {
-   "rev": "688827a512",
+   "rev": "0b8c416aaf",
    "title": "本の中の世界"
   },
   "snow-day": {
-   "rev": "dd4022cc75",
+   "rev": "1ddbe96c90",
    "title": "雪の降る日"
   },
   "market-day": {
-   "rev": "726779673d",
+   "rev": "b9de918ed8",
    "title": "市場に行ったバオ"
   },
   "beis-computer": {
-   "rev": "cc475437b0",
+   "rev": "98cf7522b3",
    "title": "ベイのコンピューター"
   },
   "a-note-to-a-friend": {
-   "rev": "80a4f437df",
+   "rev": "49593dc839",
    "title": "友達に書いた手紙"
   },
   "bao-exercises": {
-   "rev": "84debfa41b",
+   "rev": "8d9b004f7e",
    "title": "運動するバオ"
   },
   "the-way-home": {
-   "rev": "a9f9f1a185",
+   "rev": "897ed402f6",
    "title": "家に帰る道"
   },
   "the-teachers-story": {
-   "rev": "a8d3a1a677",
+   "rev": "62c262b365",
    "title": "先生のお話"
   },
   "building-a-house": {
-   "rev": "109a32f89f",
+   "rev": "bfa12433f8",
    "title": "家を建てる日"
   },
   "whats-your-name": {
-   "rev": "884154c62d",
+   "rev": "72ee8cf801",
    "title": "名前は何ですか？"
   },
   "bei-waits": {
-   "rev": "b05af47616",
+   "rev": "5b5ccbee91",
    "title": "待っているベイ"
   },
   "grandmas-village": {
-   "rev": "524002f2c7",
+   "rev": "7396751411",
    "title": "おばあさんの村"
   },
   "a-day-at-the-sea": {
-   "rev": "12362d9fca",
+   "rev": "3264b1ae3a",
    "title": "海に行った日"
   },
   "a-rainy-day-song": {
-   "rev": "e4a9bea445",
+   "rev": "ddba1f2d6a",
    "title": "雨の日の歌"
   },
   "beis-little-sibling": {
-   "rev": "47860b1a7d",
+   "rev": "0856e073e3",
    "title": "ベイの弟"
   },
   "baos-dream": {
-   "rev": "d6d7cd0d49",
+   "rev": "e00ade87d9",
    "title": "バオの夢"
   },
   "the-drawing-contest": {
-   "rev": "ee6bf71aee",
+   "rev": "659714ac58",
    "title": "絵のコンテスト"
   },
   "cooking-with-dad": {
-   "rev": "afe4497c63",
+   "rev": "203b2ceb4e",
    "title": "お父さんと料理"
   },
   "the-first-movie": {
-   "rev": "9cf0d4f242",
+   "rev": "6ca3aa96ee",
    "title": "初めて見た映画"
   },
   "kids-who-protect-the-tree": {
-   "rev": "a40a58f0f0",
+   "rev": "43fdfe55ec",
    "title": "木を守る子どもたち"
   },
   "bei-wants-to-go-to-space": {
-   "rev": "3af65351d8",
+   "rev": "d3be8284b0",
    "title": "宇宙に行きたいベイ"
   },
   "the-sound-at-night": {
-   "rev": "fdfc5d847c",
+   "rev": "88a15d1031",
    "title": "夜の音"
   },
   "bao-goes-too-early": {
-   "rev": "d86732edb6",
+   "rev": "e9fedd68b0",
    "title": "早すぎたバオ"
   },
   "money-in-a-book": {
-   "rev": "567b910f27",
+   "rev": "395cc8232d",
    "title": "本の中のお金"
   },
   "teacher-bao": {
-   "rev": "50995833bc",
+   "rev": "f3336623f1",
    "title": "バオ先生"
   },
   "snowman-bao": {
-   "rev": "2a3469228b",
+   "rev": "6e8629252e",
    "title": "雪だるまのバオ"
   },
   "bao-drinks-coffee": {
-   "rev": "41ff0cd3f3",
+   "rev": "0925a36242",
    "title": "コーヒーを飲んだバオ"
   },
   "the-talking-tree": {
@@ -123,559 +123,559 @@
    "title": "話す木"
   },
   "bao-in-dads-clothes": {
-   "rev": "8811125e9a",
+   "rev": "3ecc0ebba7",
    "title": "お父さんの服を着たバオ"
   },
   "the-wrong-number": {
-   "rev": "513714c051",
+   "rev": "8dec122057",
    "title": "まちがい電話"
   },
   "the-singing-contest": {
-   "rev": "77a1795ab6",
+   "rev": "49f9388acf",
    "title": "歌の大会"
   },
   "the-story-of-hangeul": {
-   "rev": "470ae49799",
+   "rev": "99dc973ba6",
    "title": "ハングルのお話"
   },
   "beis-bitcoin-story": {
-   "rev": "66fc4d0807",
+   "rev": "698c302994",
    "title": "ベイのビットコインのお話"
   },
   "how-ai-answers": {
-   "rev": "60845a8c13",
+   "rev": "0c4cd44b50",
    "title": "AIはどうやって答えるの？"
   },
   "why-kimchi-is-common": {
-   "rev": "744515cd71",
+   "rev": "d008b2bc17",
    "title": "韓国ではどうしてキムチをよく食べるの？"
   },
   "bts-path": {
-   "rev": "ad67c7da5d",
+   "rev": "98843d4cf4",
    "title": "BTSのようなチームに入るには？"
   },
   "blackpink-path": {
-   "rev": "5b6b23004c",
+   "rev": "edb648d7cb",
    "title": "BLACKPINKのお話"
   },
   "choosing-cosmetic-surgery": {
-   "rev": "c0efb587e0",
+   "rev": "723cf7632c",
    "title": "美容整形はどうやって選ぶの？"
   },
   "how-k-dramas-are-made": {
-   "rev": "4e24ca444e",
+   "rev": "e041d89053",
    "title": "韓国ドラマはどうやって作るの？"
   },
   "a-time-for-a-family": {
-   "rev": "68baf959a2",
+   "rev": "1066c329b5",
    "title": "夕方6時にだれが行く？"
   },
   "two-job-lists": {
-   "rev": "785d774c35",
+   "rev": "ba421eeb14",
    "title": "職業と職場"
   },
   "three-presidential-headlines": {
-   "rev": "306b441c3f",
+   "rev": "3ceafa1833",
    "title": "大統領が座を去った日"
   },
   "two-lines-on-a-map": {
-   "rev": "9491c2a354",
+   "rev": "343d59de47",
    "title": "地図の上の二本の線"
   },
   "a-school-open-day": {
-   "rev": "6be324acdb",
+   "rev": "25fe77a466",
    "title": "二つの学校を見た日"
   },
   "a-bill-at-the-clinic": {
-   "rev": "ef36cadda5",
+   "rev": "8a8c012db0",
    "title": "病院でもらった紙"
   },
   "three-kinds-of-retirement-money": {
-   "rev": "a43e5a728d",
+   "rev": "0603819965",
    "title": "ジホの三つの質問"
   },
   "the-key-to-a-new-home": {
-   "rev": "5ea44b5774",
+   "rev": "1b273da1bf",
    "title": "新しい家の鍵"
   },
   "coffee-after-the-rain": {
-   "rev": "51cce16e95",
+   "rev": "61200989b2",
    "title": "雨の日の初めての出会い"
   },
   "history-002-sejong": {
-   "rev": "580d399e67",
+   "rev": "e69eb8c4a4",
    "title": "世宗とハングル"
   },
   "history-061-heo-jun": {
-   "rev": "442b95a2ea",
+   "rev": "d30e830327",
    "title": "許浚の本"
   },
   "history-033-hyecho": {
-   "rev": "48fef9db6c",
+   "rev": "4bf697211c",
    "title": "慧超が行った所"
   },
   "history-010-shin-saimdang": {
-   "rev": "76c76cddca",
+   "rev": "0d71ba35fe",
    "title": "お札の中の申師任堂"
   },
   "history-001-yi-sun-sin": {
-   "rev": "c64b79ba64",
+   "rev": "86e555c8b4",
    "title": "李舜臣が書いた文章"
   },
   "history-007-wang-geon": {
-   "rev": "c47786969a",
+   "rev": "2528a2db16",
    "title": "王建が建てた国"
   },
   "history-030-dae-joyeong": {
-   "rev": "50201d7eeb",
+   "rev": "56cd09e7e9",
    "title": "大祚栄と渤海"
   },
   "history-070-kim-hong-do": {
-   "rev": "332c7f8219",
+   "rev": "0006b17dab",
    "title": "金弘道の絵"
   },
   "history-006-dangun": {
-   "rev": "e42890e061",
+   "rev": "eb0b42a26f",
    "title": "檀君と熊の話"
   },
   "history-011-jumong": {
-   "rev": "681bc50054",
+   "rev": "16ade653c3",
    "title": "川を渡った朱蒙"
   },
   "history-012-onjo": {
-   "rev": "834811bc4c",
+   "rev": "6a0a7ab769",
    "title": "温祚が見つけた土地"
   },
   "history-013-hyeokgeose": {
-   "rev": "01da3c571b",
+   "rev": "47e591fa0e",
    "title": "朴赫居世と六つの村"
   },
   "history-014-suro": {
-   "rev": "18575e4949",
+   "rev": "5bb8a5ebbd",
    "title": "金首露と空から来た卵"
   },
   "history-008-gwanggaeto": {
-   "rev": "a727f4ff4a",
+   "rev": "9c3c03043f",
    "title": "石に残った広開土王の話"
   },
   "history-015-geunchogo": {
-   "rev": "f7e1505804",
+   "rev": "e5e4c4a566",
    "title": "近肖古王と海の道"
   },
   "history-016-jangsu": {
-   "rev": "0d85df857c",
+   "rev": "68c81fff9a",
    "title": "長寿王が移した都"
   },
   "history-019-seondeok": {
-   "rev": "53f4d488ba",
+   "rev": "b298d817a3",
    "title": "善徳女王と瞻星台"
   },
   "history-020-jinheung": {
-   "rev": "2d8050e7c4",
+   "rev": "6d24de5dac",
    "title": "北漢山で出会った真興王"
   },
   "history-040-kim-busik": {
-   "rev": "235fc76c5f",
+   "rev": "4caa7333a1",
    "title": "金富軾の歴史書"
   },
   "history-043-iryeon": {
-   "rev": "7c05a7bb0d",
+   "rev": "56761aaaf4",
    "title": "一然が書いた話"
   },
   "history-017-eulji": {
-   "rev": "47ef618927",
+   "rev": "f3b826f649",
    "title": "乙支文徳と薩水"
   },
   "history-018-yeon": {
-   "rev": "51fec4f6b5",
+   "rev": "6b15e09927",
    "title": "淵蓋蘇文と高句麗の二つの戦い"
   },
   "history-022-kim-yu-sin": {
-   "rev": "e7af79ff78",
+   "rev": "f71ecf4320",
    "title": "金庾信が歩んだ道"
   },
   "history-024-gyebaek": {
-   "rev": "4c36d1636a",
+   "rev": "7eeda7c11c",
    "title": "階伯が守った道"
   },
   "history-025-uija": {
-   "rev": "dba35d7807",
+   "rev": "4a366c9675",
    "title": "義慈王のはじまりと終わり"
   },
   "history-021-kim-chun-chu": {
-   "rev": "f7002a902e",
+   "rev": "fd45547fa8",
    "title": "金春秋の二つの名前"
   },
   "history-023-munmu": {
-   "rev": "6decaa701d",
+   "rev": "3c08918d19",
    "title": "文武王と海"
   },
   "history-026-wonhyo": {
-   "rev": "c1482f2ff4",
+   "rev": "e707be11ac",
    "title": "元暁が飲んだ水"
   },
   "history-027-uisang": {
-   "rev": "9b97d47418",
+   "rev": "2192bff40b",
    "title": "義湘が描いた一本の線"
   },
   "history-034-kim-daeseong": {
-   "rev": "603c9a72f7",
+   "rev": "dc0d4e8c36",
    "title": "金大城と二つの場所"
   },
   "history-009-jang-yeong-sil": {
-   "rev": "8f0ce28c20",
+   "rev": "c9663c3c89",
    "title": "蒋英実の水で動く時計"
   },
   "history-028-jang-bogo": {
-   "rev": "da2786663c",
+   "rev": "7359f3506a",
    "title": "張保皐が守った海の道"
   },
   "history-029-choe-chi-won": {
-   "rev": "b5fac656e7",
+   "rev": "335d34ead2",
    "title": "崔致遠が残した文章"
   },
   "history-031-gungye": {
-   "rev": "1a61f26b4e",
+   "rev": "1c266a81ac",
    "title": "弓裔の国と三つの名前"
   },
   "history-032-gyeonhwon": {
-   "rev": "cbe27017fe",
+   "rev": "a3e7aa1050",
    "title": "甄萱が変えた陣営"
   },
   "history-035-balhae-mun": {
-   "rev": "dfbfac3121",
+   "rev": "2165c3cf93",
    "title": "渤海の文王が移した都"
   },
   "history-036-gwangjong": {
-   "rev": "4b2d10f789",
+   "rev": "cf840be2b9",
    "title": "光宗が変えた二つのこと"
   },
   "history-037-seo-hui": {
-   "rev": "912bfb66bd",
+   "rev": "395662a1ad",
    "title": "徐熙が見つけた道"
   },
   "history-038-gang-gam-chan": {
-   "rev": "f32a6ebd84",
+   "rev": "8a121c8ad7",
    "title": "姜邯賛と二つの年"
   },
   "history-039-yun-gwan": {
-   "rev": "cc7c0b2235",
+   "rev": "4f0cb2ea2a",
    "title": "尹瓘と九つの城"
   },
   "history-041-myo-cheong": {
-   "rev": "1ed91b692b",
+   "rev": "dd5a9b2f4e",
    "title": "妙清と二つの都市"
   },
   "history-042-jinul": {
-   "rev": "154994add4",
+   "rev": "ca57f9c860",
    "title": "知訥の二つの学び"
   },
   "history-044-gongmin": {
-   "rev": "5cb1df9053",
+   "rev": "a44af76418",
    "title": "恭愍王と二つの変化"
   },
   "history-045-choe-yeong": {
-   "rev": "65088ab006",
+   "rev": "3f020383f0",
    "title": "崔瑩と引き返した軍隊"
   },
   "history-046-jeong-mong-ju": {
-   "rev": "bda8fe82aa",
+   "rev": "1d84ac1b32",
    "title": "鄭夢周が守ろうとしたもの"
   },
   "history-047-choe-mu-seon": {
-   "rev": "146418739c",
+   "rev": "d6b9a58bc9",
    "title": "崔茂宣と鎮浦への備え"
   },
   "history-048-mun-ik-jeom": {
-   "rev": "0d680f2667",
+   "rev": "6f8ff9c3c4",
    "title": "文益漸の種から服まで"
   },
   "history-049-manjeok": {
-   "rev": "e0546a2f88",
+   "rev": "46fc64f921",
    "title": "万積が求めた自由"
   },
   "history-050-yi-seong-gye": {
-   "rev": "5bddf3e0c4",
+   "rev": "d741688862",
    "title": "李成桂が歩いた二つの道"
   },
   "history-051-jeong-do-jeon": {
-   "rev": "f5b6691d95",
+   "rev": "64057cf467",
    "title": "鄭道伝と新しい国の仕事"
   },
   "history-052-yi-bang-won": {
-   "rev": "bd8a5e6ed0",
+   "rev": "e8159a0aca",
    "title": "李芳遠と小さな木片"
   },
   "history-053-hwang-hui": {
-   "rev": "374a36f81d",
+   "rev": "cf3077e00f",
    "title": "黄喜が担った仕事"
   },
   "history-054-sejo": {
-   "rev": "d2ad7e9c9c",
+   "rev": "1df7ca9bf8",
    "title": "世祖と二つの品"
   },
   "history-055-danjong": {
-   "rev": "d7f67c116e",
+   "rev": "4f12f8c965",
    "title": "端宗が去った川"
   },
   "history-056-seong-sam-mun": {
-   "rev": "21e6e548f7",
+   "rev": "fc21cc973c",
    "title": "二つの記録の中の成三問"
   },
   "history-057-yeonsan": {
-   "rev": "fd8b7ca947",
+   "rev": "61d421c4da",
    "title": "燕山君という名前"
   },
   "history-058-jo-gwang-jo": {
-   "rev": "6a5fe3549d",
+   "rev": "f9e53ddf31",
    "title": "趙光祖が変えた試験"
   },
   "history-059-yi-hwang": {
-   "rev": "690a7cb723",
+   "rev": "a90402b77f",
    "title": "李滉が王に贈った図"
   },
   "history-060-yi-i": {
-   "rev": "088df18436",
+   "rev": "014be00174",
    "title": "李珥が書いた二つの文章"
   },
   "history-062-ryu-seong-ryong": {
-   "rev": "39fa536e89",
+   "rev": "94b8c3c02b",
    "title": "柳成龍が戦争の後に書いた本"
   },
   "history-063-gwak-jae-u": {
-   "rev": "346075a77d",
+   "rev": "50860b4cff",
    "title": "郭再祐と川辺の村"
   },
   "history-064-gwanghae": {
-   "rev": "1c1675d558",
+   "rev": "59167c8d22",
    "title": "光海君と二つの国のあいだ"
   },
   "history-065-hwang-jini": {
-   "rev": "5f1f6880b5",
+   "rev": "9e19e03b03",
    "title": "黄真伊と長い冬の夜"
   },
   "history-066-yeongjo": {
-   "rev": "755aeba150",
+   "rev": "9b03a0091f",
    "title": "英祖と布一疋の違い"
   },
   "history-067-jeongjo": {
-   "rev": "c2f68185b1",
+   "rev": "acfe0ea02d",
    "title": "正祖と城壁の上の道"
   },
   "history-068-jeong-yak-yong": {
-   "rev": "36eed79c68",
+   "rev": "1efdfff9bd",
    "title": "丁若鏞と海辺の本"
   },
   "history-069-heo-nanseolheon": {
-   "rev": "a27511c73a",
+   "rev": "32694eb2db",
    "title": "許蘭雪軒の詩がたどった道"
   },
   "history-071-daewongun": {
-   "rev": "2c5baa7202",
+   "rev": "79bd56f5df",
    "title": "興宣大院君と建て直された門"
   },
   "history-072-gojong": {
-   "rev": "08cf8c5ddd",
+   "rev": "9871153a93",
    "title": "高宗と国の二つの名前"
   },
   "history-073-myeongseong": {
-   "rev": "9ba2259776",
+   "rev": "c6f1e742c0",
    "title": "明成皇后とひとつの時代の記録"
   },
   "history-074-jeon-bong-jun": {
-   "rev": "47c15be753",
+   "rev": "6dfa1d5810",
    "title": "全琫準と地図の上の三つの場所"
   },
   "history-075-kim-ok-gyun": {
-   "rev": "61c3e8c74a",
+   "rev": "f43f482638",
    "title": "金玉均が変えようとした国"
   },
   "history-076-seo-jae-pil": {
-   "rev": "6374284643",
+   "rev": "3b7a53d9d4",
    "title": "徐載弼と二つの言葉の新聞"
   },
   "history-077-choe-ik-hyeon": {
-   "rev": "39ddf55581",
+   "rev": "a2840a4df5",
    "title": "崔益鉉の文と海の向こうの島"
   },
   "history-078-min-yeong-hwan": {
-   "rev": "179bdab670",
+   "rev": "cdcfa59dca",
    "title": "閔泳煥と国の声"
   },
   "history-079-yi-jun": {
-   "rev": "39e8a506d6",
+   "rev": "a49cb97084",
    "title": "李儁と会議場の外の声"
   },
   "history-080-kim-jeong-ho": {
-   "rev": "5408c29593",
+   "rev": "e6e68cd34c",
    "title": "金正浩と折りたためる地図"
   },
   "history-087-park-eun-sik": {
-   "rev": "914287df08",
+   "rev": "8a7c4df07f",
    "title": "朴殷植が残した二つの記録"
   },
   "history-088-son-byeong-hui": {
-   "rev": "f52f4f7bdc",
+   "rev": "658b879c22",
    "title": "孫秉熙とともに書いた名前"
   },
   "history-089-han-yong-un": {
-   "rev": "fc50d09828",
+   "rev": "a8704e5ca2",
    "title": "韓龍雲と二つの声"
   },
   "history-003-an-jung-geun": {
-   "rev": "5d8e6a448c",
+   "rev": "aef5069773",
    "title": "安重根と最後の机"
   },
   "history-004-yu-gwan-sun": {
-   "rev": "85799c4207",
+   "rev": "1a24ac12f9",
    "title": "柳寛順が帰ってきた市場"
   },
   "history-005-kim-gu": {
-   "rev": "c1fae2cb13",
+   "rev": "6f0899cee3",
    "title": "金九と地図の上の道"
   },
   "history-081-an-chang-ho": {
-   "rev": "2b6b360f46",
+   "rev": "e8a0299833",
    "title": "安昌浩と三つの教室"
   },
   "history-090-yun-dong-ju": {
-   "rev": "7c8c85d05d",
+   "rev": "637c18a378",
    "title": "尹東柱が手渡した詩"
   },
   "history-082-yun-bong-gil": {
-   "rev": "2aea8a1412",
+   "rev": "606c33b2b1",
    "title": "尹奉吉の二つの仕事場"
   },
   "history-083-yi-bong-chang": {
-   "rev": "90763e0310",
+   "rev": "ef6835fab1",
    "title": "李奉昌と二つの国の駅"
   },
   "history-084-hong-beom-do": {
-   "rev": "f029978e1d",
+   "rev": "d42d440c78",
    "title": "洪範図が去った場所と帰ってきた場所"
   },
   "history-085-kim-jwa-jin": {
-   "rev": "aaae32713c",
+   "rev": "6312dd561f",
    "title": "金佐鎮と青山里のあとの学校"
   },
   "history-086-sin-chae-ho": {
-   "rev": "9c06c4f1c3",
+   "rev": "db3795d51c",
    "title": "申采浩と新聞の後ろの歴史"
   },
   "history-091-yeo-un-hyeong": {
-   "rev": "68d2461b7d",
+   "rev": "0e76e77564",
    "title": "呂運亨とともに座る場所"
   },
   "history-092-kim-maria": {
-   "rev": "768440c5cd",
+   "rev": "c131067dc8",
    "title": "金マリアと海の向こうの教室"
   },
   "history-093-yi-hoe-yeong": {
-   "rev": "fc24280f1f",
+   "rev": "32d3d932cf",
    "title": "李会栄が家を離れて建てた学校"
   },
   "history-094-yi-seung-man": {
-   "rev": "f923f864dc",
+   "rev": "70946694ca",
    "title": "李承晩と大統領の選び方"
   },
   "history-100-jeon-tae-il": {
-   "rev": "d175947c0c",
+   "rev": "3451bd19ea",
    "title": "全泰壱が働いた一日"
   },
   "history-095-park-chung-hee": {
-   "rev": "25c32b7443",
+   "rev": "d0a92724c7",
    "title": "朴正熙の時代の二つの記録"
   },
   "history-096-chun-doo-hwan": {
-   "rev": "7fde540ae3",
+   "rev": "c989857f08",
    "title": "全斗煥の時代の写真と判決"
   },
   "history-097-kim-dae-jung": {
-   "rev": "2e2451c70c",
+   "rev": "4ef3773bf7",
    "title": "金大中の手紙と二つの椅子"
   },
   "history-098-roh-moo-hyun": {
-   "rev": "e844c4d024",
+   "rev": "de9bc5cb47",
    "title": "盧武鉉と大統領を止めた票"
   },
   "history-099-jeong-ju-yeong": {
-   "rev": "399398571b",
+   "rev": "5c079a7297",
    "title": "鄭周永と船が生まれる海辺"
   },
   "history-101-era-map": {
-   "rev": "9b140e7c59",
+   "rev": "127df0ad35",
    "title": "新羅から朝鮮まで"
   },
   "history-102-three-kingdoms": {
-   "rev": "96c0e20c81",
+   "rev": "dceb026a2c",
    "title": "高句麗、百済、新羅"
   },
   "history-103-silla-balhae": {
-   "rev": "6a272ef0d1",
+   "rev": "ffe98f4bab",
    "title": "南の新羅、北の渤海"
   },
   "history-104-goryeo-begins": {
-   "rev": "96702adf0c",
+   "rev": "cd09aa30d6",
    "title": "新羅から高麗へ"
   },
   "history-105-goryeo-trade": {
-   "rev": "30ef7ac390",
+   "rev": "13ce8e71c8",
    "title": "開京に来た船と器"
   },
   "history-106-goryeo-and-mongols": {
-   "rev": "73c538c9ba",
+   "rev": "6783d4d841",
    "title": "江華島へ移った高麗"
   },
   "history-107-joseon-and-hangeul": {
-   "rev": "0dabe95ec9",
+   "rev": "ca3ff5915f",
    "title": "漢陽と新しい文字"
   },
   "history-108-joseon-status": {
-   "rev": "76d4b1001a",
+   "rev": "23cdea01c9",
    "title": "朝鮮で生まれた身分"
   },
   "history-109-joseon-between-wars": {
-   "rev": "7549d3ec74",
+   "rev": "93459f0778",
    "title": "日本と清のあいだの朝鮮"
   },
   "history-110-joseon-fields-and-markets": {
-   "rev": "6361868e33",
+   "rev": "8cea6845a6",
    "title": "田んぼから市場まで"
   },
   "history-111-joseon-home-and-table": {
-   "rev": "3fcafdecb0",
+   "rev": "0f20d234b7",
    "title": "朝鮮の部屋と食卓"
   },
   "history-112-joseon-opens-ports": {
-   "rev": "b0503e0bac",
+   "rev": "9260712d81",
    "title": "朝鮮が開いた海"
   },
   "history-113-korean-empire": {
-   "rev": "258acb3e80",
+   "rev": "7aa4618c07",
    "title": "朝鮮の王から大韓帝国の皇帝へ"
   },
   "history-114-colonial-korea": {
-   "rev": "179c36e78a",
+   "rev": "17d5db9374",
    "title": "日本の植民地時代の学校と街"
   },
   "history-115-liberation-and-division": {
-   "rev": "5302dbe5a0",
+   "rev": "1c810d776f",
    "title": "解放から休戦まで"
   },
   "history-116-factories-and-exports": {
-   "rev": "6d284c880c",
+   "rev": "a16f085ad4",
    "title": "工場から世界の市場へ"
   },
   "history-117-from-april-to-june": {
-   "rev": "0c9ba813a4",
+   "rev": "2009ab9c8e",
    "title": "4月から6月まで、直接選ぶ大統領"
   },
   "history-118-apartment-kitchens": {
-   "rev": "2f2a579b23",
+   "rev": "8f2ac2c1ea",
    "title": "路地の家からアパートまで"
   },
   "history-119-south-korea-world": {
-   "rev": "d079f32348",
+   "rev": "ba6fffd3d6",
    "title": "南北と外の世界"
   }
  }
