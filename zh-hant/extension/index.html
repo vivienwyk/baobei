@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baobei Chrome 擴充功能：用 Netflix、Disney+ 和 YouTube 學語言</title>
+<meta name="description" content="雙字幕，點一下查單字，查過的字會安排複習。支援學韓語、日語、德語和英語。">
+<meta property="og:title" content="Baobei Chrome 擴充功能：用 Netflix、Disney+ 和 YouTube 學語言">
+<meta property="og:description" content="雙字幕，點一下查單字，查過的字會安排複習。支援學韓語、日語、德語和英語。">
+<meta property="og:image" content="https://baobeilanguages.com/img/ext/icon.png">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="../../img/ext/icon.png">
+<link rel="apple-touch-icon" href="../../img/ext/icon.png">
+<link rel="canonical" href="https://baobeilanguages.com/zh-hant/extension/">
+<link rel="alternate" hreflang="en" href="https://baobeilanguages.com/extension/">
+<link rel="alternate" hreflang="de" href="https://baobeilanguages.com/de/extension/">
+<link rel="alternate" hreflang="zh-Hans" href="https://baobeilanguages.com/zh-hans/extension/">
+<link rel="alternate" hreflang="zh-Hant" href="https://baobeilanguages.com/zh-hant/extension/">
+<link rel="alternate" hreflang="ja" href="https://baobeilanguages.com/ja/extension/">
+<link rel="alternate" hreflang="x-default" href="https://baobeilanguages.com/extension/">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="logo" href="../"><img src="../../img/icon.png" alt=""><b>Baobei</b></a>
+  <nav>
+    <a href="../korean/">學韓語</a>
+    <a href="../extension/" aria-current="page">Chrome 擴充功能</a>
+    <a href="#support">支援</a>
+  </nav>
+  <details class="lang">
+    <summary aria-label="語言"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.95a15.7 15.7 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.9 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.84 2h2.95c.32 1.25.78 2.45 1.38 3.56A8 8 0 0 1 5.1 16zm2.95-8H5.1a8 8 0 0 1 4.33-3.56A15.7 15.7 0 0 0 8.05 8zM12 19.96A14.1 14.1 0 0 1 10.09 16h3.82A14.1 14.1 0 0 1 12 19.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>繁體中文</span></summary>
+    <ul>
+      <li><a href="../../extension/" lang="en" hreflang="en" data-lang="en">English</a></li>
+      <li><a href="../../de/extension/" lang="de" hreflang="de" data-lang="de">Deutsch</a></li>
+      <li><a href="../../zh-hans/extension/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-Hans">简体中文</a></li>
+      <li><a href="../../zh-hant/extension/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-Hant" aria-current="true">繁體中文</a></li>
+      <li><a href="../../ja/extension/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li>
+    </ul>
+  </details>
+</header>
+
+<section class="wrap hero">
+  <div>
+    <h1>用<span>喜歡的內容</span><wbr>學語言</h1>
+    <p class="lead">看雙字幕，點單字看意思，之後再複習。支援學韓語、日語、德語和英語。</p>
+    <div class="buttons">
+      <span class="soon">即將在 Chrome 線上應用程式商店上架</span>
+      <a class="second" href="https://baobei-chromeextension.web.app/">開啟學習頁</a>
+    </div>
+    <p class="note">擴充功能要在電腦的 Chrome 裡使用。在手機上，可以用瀏覽器開啟學習頁。</p>
+  </div>
+  <div class="demo" role="img" aria-label="範例：韓語字幕、翻譯，以及點擊的單字的意思">
+    <div class="word"><b lang="ko">행복하다</b><span>幸福</span></div>
+    <p class="line" lang="ko">오늘은 정말 <mark>행복해요</mark>.</p>
+    <p class="tr">我今天真的很幸福。</p>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2>在哪裡可以用</h2>
+  <p>開啟下面的網站，再啟用 Baobei。需要帳號的網站，請用你自己的帳號。</p>
+  <div class="places">
+    <a href="https://www.netflix.com/" target="_blank" rel="noopener">Netflix<span aria-hidden="true">↗</span></a>
+    <a href="https://www.disneyplus.com/" target="_blank" rel="noopener">Disney+<span aria-hidden="true">↗</span></a>
+    <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube<span aria-hidden="true">↗</span></a>
+  </div>
+  <p>一般網頁，以及你自己的 EPUB 和 PDF 書也可以用。</p>
+</section>
+
+<section class="wrap section">
+  <h2>可以學的語言</h2>
+  <ul class="flags">
+    <li><img src="../../img/ext/flag-ko.png" alt="" width="64" height="64">韓語</li>
+    <li><img src="../../img/ext/flag-ja.png" alt="" width="64" height="64">日語</li>
+    <li><img src="../../img/ext/flag-de.png" alt="" width="64" height="64">德語</li>
+    <li><img src="../../img/ext/flag-en.png" alt="" width="64" height="64">英語</li>
+  </ul>
+</section>
+
+<section class="wrap section" id="features">
+  <h2>怎麼用</h2>
+  <div class="features">
+    <div class="feature">
+      <div class="emoji">💬</div>
+      <h3>雙字幕</h3>
+      <p>同時看到正在學的語言和你自己的語言。</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">👆</div>
+      <h3>點一下查單字</h3>
+      <p>不用離開影片，就能看到讀音和意思。</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">🔁</div>
+      <h3>再也不用手動做 Anki 卡片</h3>
+      <p>查過的字會連同句子一起儲存。內建間隔重複，到時間就自動拿出來複習。</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">📖</div>
+      <h3>讀書</h3>
+      <p>開啟你自己的 EPUB 和 PDF 書，邊讀邊查。</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">🎙️</div>
+      <h3>配音成你想學的語言</h3>
+      <p>不管影片原聲是什麼語言，都能用韓語、日語、德語或英語配音來聽，並配上對應的字幕。</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">🐰</div>
+      <h3>免費開始</h3>
+      <p>字幕、詞典、單字本和複習免費。AI 功能和多裝置同步需要會員。</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section faq" id="support">
+  <h2>說明</h2>
+  <p>發現問題、有建議或需要協助？請寫信到 <a href="mailto:support@baobeilanguages.com">support@baobeilanguages.com</a>。常見問題：</p>
+  <details>
+    <summary>一定要有 Netflix 或 Disney+ 嗎？</summary>
+    <p>只有想用它們的影集來學才需要。Baobei 本身不提供影集。你也可以用 YouTube、網頁和自己的書。</p>
+  </details>
+  <details>
+    <summary>所有影片都能配音嗎？</summary>
+    <p>Netflix、Disney+ 和 YouTube 上有字幕的影片幾乎都可以，字幕是什麼語言都行。沒有字幕時，Baobei 可以聽原聲來做字幕：這是會員功能，支援大多數主要語言。YouTube Shorts 和嵌在其他網站裡的影片暫時不行。</p>
+  </details>
+  <details>
+    <summary>手機上能用嗎？</summary>
+    <p>擴充功能要在電腦的 Chrome 裡使用。學習頁可以在手機瀏覽器裡開啟，用來複習和讀書。</p>
+  </details>
+  <details>
+    <summary>學習頁裡會有同樣的單字嗎？</summary>
+    <p>會員可以：在兩邊登入同一個 Google 帳號就行。沒有會員時，單字只留在儲存它們的那個瀏覽器裡。</p>
+  </details>
+</section>
+
+<section class="wrap">
+  <div class="cross">
+    <img src="../../img/icon.png" alt="" width="72" height="72">
+    <div>
+      <h2>韓語零基礎？</h2>
+      <p>用我們免費的 iPhone 和 iPad App，從韓文字母開始，用圖片和小故事學第一批單字。</p>
+      <a href="../korean/">看看學韓語 App →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Baobei Languages</span>
+    <a href="https://baobei-chromeextension.web.app/privacy">隱私權政策：Chrome 擴充功能</a>
+    <a href="mailto:support@baobeilanguages.com">聯絡我們</a>
+    <p>Netflix、Disney+、YouTube、Chrome 和 Anki 是其各自所有者的商標。Baobei 與這些公司無關，也未獲得其認可。</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll("[data-lang]").forEach(function (a) {
+  a.addEventListener("click", function () {
+    try { localStorage.setItem("lang", a.getAttribute("data-lang")); } catch (e) {}
+  });
+});
+document.addEventListener("click", function (e) {
+  var m = document.querySelector(".lang[open]");
+  if (m && !m.contains(e.target)) m.removeAttribute("open");
+});
+</script>
+</body>
+</html>

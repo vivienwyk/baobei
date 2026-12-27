@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  var dirs = {"de": "de/", "ja": "ja/", "zh-Hans": "zh-hans/", "zh-Hant": "zh-hant/"};
+  var pick = null;
+  if (/[?&]lang=en(&|$)/.test(location.search)) return; // 从插件点过来, 插件的界面是英语(或网站没有的语言)
+  try { pick = localStorage.getItem("lang"); } catch (e) {}
+  if (!pick) {
+    var list = navigator.languages || [navigator.language || ""];
+    for (var i = 0; i < list.length && !pick; i++) {
+      var l = String(list[i]).toLowerCase();
+      if (l.indexOf("en") === 0) pick = "en";
+      else if (l.indexOf("de") === 0) pick = "de";
+      else if (l.indexOf("ja") === 0) pick = "ja";
+      else if (l.indexOf("zh") === 0) pick = /hant|-tw|-hk|-mo/.test(l) ? "zh-Hant" : "zh-Hans";
+    }
+  }
+  if (pick && dirs[pick]) location.replace("../" + dirs[pick] + "extension/" + location.hash);
+})();
+</script>
+<title>Baobei for Chrome: learn from Netflix, Disney+ and YouTube</title>
+<meta name="description" content="Two subtitles at once, word meanings with one click, and reviews of the words you looked up. For Korean, Japanese, German and English.">
+<meta property="og:title" content="Baobei for Chrome: learn from Netflix, Disney+ and YouTube">
+<meta property="og:description" content="Two subtitles at once, word meanings with one click, and reviews of the words you looked up. For Korean, Japanese, German and English.">
+<meta property="og:image" content="https://baobeilanguages.com/img/ext/icon.png">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="../img/ext/icon.png">
+<link rel="apple-touch-icon" href="../img/ext/icon.png">
+<link rel="canonical" href="https://baobeilanguages.com/extension/">
+<link rel="alternate" hreflang="en" href="https://baobeilanguages.com/extension/">
+<link rel="alternate" hreflang="de" href="https://baobeilanguages.com/de/extension/">
+<link rel="alternate" hreflang="zh-Hans" href="https://baobeilanguages.com/zh-hans/extension/">
+<link rel="alternate" hreflang="zh-Hant" href="https://baobeilanguages.com/zh-hant/extension/">
+<link rel="alternate" hreflang="ja" href="https://baobeilanguages.com/ja/extension/">
+<link rel="alternate" hreflang="x-default" href="https://baobeilanguages.com/extension/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="logo" href="../"><img src="../img/icon.png" alt=""><b>Baobei</b></a>
+  <nav>
+    <a href="../korean/">Learn Korean</a>
+    <a href="../extension/" aria-current="page">Chrome Extension</a>
+    <a href="#support">Support</a>
+  </nav>
+  <details class="lang">
+    <summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.95a15.7 15.7 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.9 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.84 2h2.95c.32 1.25.78 2.45 1.38 3.56A8 8 0 0 1 5.1 16zm2.95-8H5.1a8 8 0 0 1 4.33-3.56A15.7 15.7 0 0 0 8.05 8zM12 19.96A14.1 14.1 0 0 1 10.09 16h3.82A14.1 14.1 0 0 1 12 19.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>English</span></summary>
+    <ul>
+      <li><a href="../extension/" lang="en" hreflang="en" data-lang="en" aria-current="true">English</a></li>
+      <li><a href="../de/extension/" lang="de" hreflang="de" data-lang="de">Deutsch</a></li>
+      <li><a href="../zh-hans/extension/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-Hans">简体中文</a></li>
+      <li><a href="../zh-hant/extension/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li>
+      <li><a href="../ja/extension/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li>
+    </ul>
+  </details>
+</header>
+
+<section class="wrap hero">
+  <div>
+    <h1>Learn from <span>what you love</span></h1>
+    <p class="lead">Watch with two subtitles, click any word to see what it means, and review it later. For Korean, Japanese, German and English.</p>
+    <div class="buttons">
+      <span class="soon">Coming soon to the Chrome Web Store</span>
+      <a class="second" href="https://baobei-chromeextension.web.app/">Open the learning page</a>
+    </div>
+    <p class="note">The extension runs in Chrome on a computer. On a phone, you can use the learning page in your browser.</p>
+  </div>
+  <div class="demo" role="img" aria-label="Example: a Korean subtitle with its translation and the meaning of a clicked word">
+    <div class="word"><b lang="ko">행복하다</b><span>to be happy</span></div>
+    <p class="line" lang="ko">오늘은 정말 <mark>행복해요</mark>.</p>
+    <p class="tr">I’m really happy today.</p>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2>Where it works</h2>
+  <p>Open one of these and turn on Baobei. You need your own account where the service asks for one.</p>
+  <div class="places">
+    <a href="https://www.netflix.com/" target="_blank" rel="noopener">Netflix<span aria-hidden="true">↗</span></a>
+    <a href="https://www.disneyplus.com/" target="_blank" rel="noopener">Disney+<span aria-hidden="true">↗</span></a>
+    <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube<span aria-hidden="true">↗</span></a>
+  </div>
+  <p>It also works on ordinary web pages, and with your own EPUB and PDF books.</p>
+</section>
+
+<section class="wrap section">
+  <h2>Languages you can learn</h2>
+  <ul class="flags">
+    <li><img src="../img/ext/flag-ko.png" alt="" width="64" height="64">Korean</li>
+    <li><img src="../img/ext/flag-ja.png" alt="" width="64" height="64">Japanese</li>
+    <li><img src="../img/ext/flag-de.png" alt="" width="64" height="64">German</li>
+    <li><img src="../img/ext/flag-en.png" alt="" width="64" height="64">English</li>
+  </ul>
+</section>
+
+<section class="wrap section" id="features">
+  <h2>How it works</h2>
+  <div class="features">
+    <div class="feature">
+      <div class="emoji">💬</div>
+      <h3>Two subtitles</h3>
+      <p>See the language you are learning and your own language at the same time.</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">👆</div>
+      <h3>Click any word</h3>
+      <p>Get the reading and the meaning without leaving the video.</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">🔁</div>
+      <h3>No more making Anki cards by hand</h3>
+      <p>Words you look up are saved with their sentence. Spaced repetition is built in, so each word comes back at the right time.</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">📖</div>
+      <h3>Read books</h3>
+      <p>Open your own EPUB and PDF books and look up words as you read.</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">🎙️</div>
+      <h3>Dub it into the language you learn</h3>
+      <p>Whatever language a video was made in, hear it in Korean, Japanese, German or English, with matching subtitles.</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">🐰</div>
+      <h3>Free to start</h3>
+      <p>Subtitles, dictionary, word list and review are free. AI features and sync between devices are for members.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section faq" id="support">
+  <h2>Support</h2>
+  <p>Found a bug, have an idea, or need help? Email <a href="mailto:support@baobeilanguages.com">support@baobeilanguages.com</a>. Answers to common questions:</p>
+  <details>
+    <summary>Do I need Netflix or Disney+?</summary>
+    <p>Only if you want to learn from their shows. Baobei does not include any shows. You can also use YouTube, web pages and your own books.</p>
+  </details>
+  <details>
+    <summary>Can every video be dubbed?</summary>
+    <p>Almost every video on Netflix, Disney+ and YouTube that has subtitles, in any language. If there are none, Baobei can listen to the original sound and make them. That is for members and works for most major languages. YouTube Shorts and videos embedded in other sites can’t be dubbed yet.</p>
+  </details>
+  <details>
+    <summary>Can I use it on my phone?</summary>
+    <p>The extension needs Chrome on a computer. The learning page works in your phone’s browser, for reviewing and reading books.</p>
+  </details>
+  <details>
+    <summary>Will I see the same words on the learning page?</summary>
+    <p>With a membership, yes: sign in with the same Google account in both places. Without one, your words stay in the browser where you saved them.</p>
+  </details>
+</section>
+
+<section class="wrap">
+  <div class="cross">
+    <img src="../img/icon.png" alt="" width="72" height="72">
+    <div>
+      <h2>New to Korean?</h2>
+      <p>Learn Hangeul and your first words with pictures and short stories in our free app for iPhone and iPad.</p>
+      <a href="../korean/">See Baobei: Learn Korean →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Baobei Languages</span>
+    <a href="https://baobei-chromeextension.web.app/privacy">Privacy: Chrome Extension</a>
+    <a href="mailto:support@baobeilanguages.com">Contact</a>
+    <p>Netflix, Disney+, YouTube, Chrome and Anki are trademarks of their owners. Baobei is not affiliated with or endorsed by them.</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll("[data-lang]").forEach(function (a) {
+  a.addEventListener("click", function () {
+    try { localStorage.setItem("lang", a.getAttribute("data-lang")); } catch (e) {}
+  });
+});
+document.addEventListener("click", function (e) {
+  var m = document.querySelector(".lang[open]");
+  if (m && !m.contains(e.target)) m.removeAttribute("open");
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baobei Chrome 拡張機能：Netflix、Disney+、YouTube で学ぶ</title>
+<meta name="description" content="2 つの字幕、クリックで単語の意味、調べた単語の復習。韓国語・日本語・ドイツ語・英語に対応。">
+<meta property="og:title" content="Baobei Chrome 拡張機能：Netflix、Disney+、YouTube で学ぶ">
+<meta property="og:description" content="2 つの字幕、クリックで単語の意味、調べた単語の復習。韓国語・日本語・ドイツ語・英語に対応。">
+<meta property="og:image" content="https://baobeilanguages.com/img/ext/icon.png">
+<meta property="og:locale" content="ja_JP">
+<link rel="icon" href="../../img/ext/icon.png">
+<link rel="apple-touch-icon" href="../../img/ext/icon.png">
+<link rel="canonical" href="https://baobeilanguages.com/ja/extension/">
+<link rel="alternate" hreflang="en" href="https://baobeilanguages.com/extension/">
+<link rel="alternate" hreflang="de" href="https://baobeilanguages.com/de/extension/">
+<link rel="alternate" hreflang="zh-Hans" href="https://baobeilanguages.com/zh-hans/extension/">
+<link rel="alternate" hreflang="zh-Hant" href="https://baobeilanguages.com/zh-hant/extension/">
+<link rel="alternate" hreflang="ja" href="https://baobeilanguages.com/ja/extension/">
+<link rel="alternate" hreflang="x-default" href="https://baobeilanguages.com/extension/">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="logo" href="../"><img src="../../img/icon.png" alt=""><b>Baobei</b></a>
+  <nav>
+    <a href="../korean/">韓国語を学ぶ</a>
+    <a href="../extension/" aria-current="page">Chrome 拡張機能</a>
+    <a href="#support">サポート</a>
+  </nav>
+  <details class="lang">
+    <summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.95a15.7 15.7 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.9 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.84 2h2.95c.32 1.25.78 2.45 1.38 3.56A8 8 0 0 1 5.1 16zm2.95-8H5.1a8 8 0 0 1 4.33-3.56A15.7 15.7 0 0 0 8.05 8zM12 19.96A14.1 14.1 0 0 1 10.09 16h3.82A14.1 14.1 0 0 1 12 19.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>日本語</span></summary>
+    <ul>
+      <li><a href="../../extension/" lang="en" hreflang="en" data-lang="en">English</a></li>
+      <li><a href="../../de/extension/" lang="de" hreflang="de" data-lang="de">Deutsch</a></li>
+      <li><a href="../../zh-hans/extension/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-Hans">简体中文</a></li>
+      <li><a href="../../zh-hant/extension/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li>
+      <li><a href="../../ja/extension/" lang="ja" hreflang="ja" data-lang="ja" aria-current="true">日本語</a></li>
+    </ul>
+  </details>
+</header>
+
+<section class="wrap hero">
+  <div>
+    <h1><span>好きなもの</span>で<wbr>ことばを<wbr>学ぼう</h1>
+    <p class="lead">2 つの字幕で見て、単語をクリックして意味を確認し、あとで復習。韓国語・日本語・ドイツ語・英語に対応しています。</p>
+    <div class="buttons">
+      <span class="soon">Chrome ウェブストアで近日公開</span>
+      <a class="second" href="https://baobei-chromeextension.web.app/">学習ページを開く</a>
+    </div>
+    <p class="note">拡張機能はパソコンの Chrome で動きます。スマートフォンでは、ブラウザで学習ページを使えます。</p>
+  </div>
+  <div class="demo" role="img" aria-label="例：韓国語の字幕と翻訳、クリックした単語の意味">
+    <div class="word"><b lang="ko">행복하다</b><span>幸せだ</span></div>
+    <p class="line" lang="ko">오늘은 정말 <mark>행복해요</mark>.</p>
+    <p class="tr">今日は本当に幸せです。</p>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2>使える場所</h2>
+  <p>次のサイトを開いて、Baobei をオンにします。アカウントが必要なサイトでは、ご自分のアカウントをお使いください。</p>
+  <div class="places">
+    <a href="https://www.netflix.com/" target="_blank" rel="noopener">Netflix<span aria-hidden="true">↗</span></a>
+    <a href="https://www.disneyplus.com/" target="_blank" rel="noopener">Disney+<span aria-hidden="true">↗</span></a>
+    <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube<span aria-hidden="true">↗</span></a>
+  </div>
+  <p>ふつうのウェブページや、お手持ちの EPUB・PDF の本でも使えます。</p>
+</section>
+
+<section class="wrap section">
+  <h2>学べる言語</h2>
+  <ul class="flags">
+    <li><img src="../../img/ext/flag-ko.png" alt="" width="64" height="64">韓国語</li>
+    <li><img src="../../img/ext/flag-ja.png" alt="" width="64" height="64">日本語</li>
+    <li><img src="../../img/ext/flag-de.png" alt="" width="64" height="64">ドイツ語</li>
+    <li><img src="../../img/ext/flag-en.png" alt="" width="64" height="64">英語</li>
+  </ul>
+</section>
+
+<section class="wrap section" id="features">
+  <h2>使い方</h2>
+  <div class="features">
+    <div class="feature">
+      <div class="emoji">💬</div>
+      <h3>2 つの字幕</h3>
+      <p>学んでいる言語と自分の言語を同時に見られます。</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">👆</div>
+      <h3>単語をクリック</h3>
+      <p>動画を離れずに、読み方と意味がわかります。</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">🔁</div>
+      <h3>Anki カードの手作りはもう不要</h3>
+      <p>調べた単語は文と一緒に保存されます。間隔反復の機能を内蔵しているので、ちょうどよい時期に復習に出てきます。</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">📖</div>
+      <h3>本を読む</h3>
+      <p>お手持ちの EPUB・PDF の本を開いて、読みながら単語を調べられます。</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">🎙️</div>
+      <h3>学びたい言語に吹き替え</h3>
+      <p>元の音声が何語の動画でも、韓国語・日本語・ドイツ語・英語の吹き替えと、それに合った字幕で楽しめます。</p>
+    </div>
+    <div class="feature">
+      <div class="emoji">🐰</div>
+      <h3>無料で始められる</h3>
+      <p>字幕、辞書、単語帳、復習は無料です。AI 機能と端末間の同期はメンバー向けです。</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section faq" id="support">
+  <h2>サポート</h2>
+  <p>不具合の報告、ご意見、ご質問は <a href="mailto:support@baobeilanguages.com">support@baobeilanguages.com</a> までメールでどうぞ。よくある質問：</p>
+  <details>
+    <summary>Netflix や Disney+ は必要ですか？</summary>
+    <p>それぞれの作品で学びたい場合だけ必要です。Baobei に作品は含まれていません。YouTube やウェブページ、お手持ちの本でも使えます。</p>
+  </details>
+  <details>
+    <summary>どの動画でも吹き替えできますか？</summary>
+    <p>Netflix、Disney+、YouTube の字幕のある動画なら、字幕が何語でも、ほとんど対応しています。字幕がない場合は、Baobei が元の音声を聞いて字幕を作れます。これはメンバー向けで、主要な言語の多くに対応しています。YouTube ショートと、ほかのサイトに埋め込まれた動画にはまだ対応していません。</p>
+  </details>
+  <details>
+    <summary>スマートフォンで使えますか？</summary>
+    <p>拡張機能にはパソコンの Chrome が必要です。学習ページはスマートフォンのブラウザでも開け、復習や読書に使えます。</p>
+  </details>
+  <details>
+    <summary>学習ページにも同じ単語が出ますか？</summary>
+    <p>メンバーの方は、両方で同じ Google アカウントにログインすれば出ます。メンバーでない場合、単語は保存したブラウザにだけ残ります。</p>
+  </details>
+</section>
+
+<section class="wrap">
+  <div class="cross">
+    <img src="../../img/icon.png" alt="" width="72" height="72">
+    <div>
+      <h2>韓国語ははじめて？</h2>
+      <p>iPhone・iPad の無料アプリで、ハングルとはじめての単語を絵と短いお話で学べます。</p>
+      <a href="../korean/">韓国語アプリを見る →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Baobei Languages</span>
+    <a href="https://baobei-chromeextension.web.app/privacy">プライバシー：Chrome 拡張機能</a>
+    <a href="mailto:support@baobeilanguages.com">お問い合わせ</a>
+    <p>Netflix、Disney+、YouTube、Chrome、Anki は各所有者の商標です。Baobei はこれらの企業と提携しておらず、承認も受けていません。</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll("[data-lang]").forEach(function (a) {
+  a.addEventListener("click", function () {
+    try { localStorage.setItem("lang", a.getAttribute("data-lang")); } catch (e) {}
+  });
+});
+document.addEventListener("click", function (e) {
+  var m = document.querySelector(".lang[open]");
+  if (m && !m.contains(e.target)) m.removeAttribute("open");
+});
+</script>
+</body>
+</html>
